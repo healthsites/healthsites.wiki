@@ -1,10 +1,20 @@
 # Location input source and validation score
 
-1. Exported from OSM - 1
-1. Upload of validated third party data - 4
-1. User uploaded data - 1
-1. User uploaded data validated by location owner - 5
+We need to establish a simple validation method for the first iteration. We will be using locations added to the standbytaskforce spreadsheet. 
 
+The simlpest method seems to be: 
+1. Location exported from OSM - 1
+1. Upload of the standbytaskforce (STF) spreadsheet - 2
+1. Validation of the location by an authorised STF user. - 3
+
+1. User uploaded location - 1
+1. Exported from OSM - 2
+1. Location uploaded by a user was validated by another user - 3
+1. Upload of validated third party data - 4 (standbytaskforce spreadsheet)
+1. Location validated by location owner - 5
+1. Location validated by authorised third party user - 5
+
+Tim's method includes the valuable time element 
 
 This information is considered: 
 current 

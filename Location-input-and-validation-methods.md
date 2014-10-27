@@ -4,9 +4,24 @@ We need to establish a simple validation method for the first iteration. We will
 
 The simlpest method seems to be: 
 
+## Simple method
+
 1. Location exported from OSM - 1
 1. Upload source = standbytaskforce (STF) spreadsheet - 2
 1. Validation of the location by an authorised STF user. - 3
+
+## Tims method
+
+This information is considered: 
+current 
+because:
+* it was recently edited
+* it was manually verified by a trusted user (@RedCross)
+* it has been verified using social harvesting
+* 13 people have verified its existence in the last 3 months
+* 222 people have verified its existence in the last year
+
+## Other possibilities
 
 1. User uploaded location - 1
 1. Exported from OSM - 2
@@ -17,12 +32,5 @@ The simlpest method seems to be:
 
 Tim's method includes the valuable time element 
 
-This information is considered: 
-current 
-because:
-* it was recently edited
-* it was manually verified by a trusted user (@RedCross)
-* it has been verified using social harvesting
-* 13 people have verified its existence in the last 3 months
-* 222 people have verified its existence in the last year
+
 

@@ -3,8 +3,9 @@
 We need to establish a simple validation method for the first iteration. We will be using locations added to the standbytaskforce spreadsheet. 
 
 The simlpest method seems to be: 
+
 1. Location exported from OSM - 1
-1. Upload of the standbytaskforce (STF) spreadsheet - 2
+1. Upload source = standbytaskforce (STF) spreadsheet - 2
 1. Validation of the location by an authorised STF user. - 3
 
 1. User uploaded location - 1

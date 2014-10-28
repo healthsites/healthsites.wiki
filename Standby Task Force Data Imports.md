@@ -9,7 +9,7 @@ Healthsite Attribute | Name in source data | To be imported?
  | Status | N	
  | Verified | N	
  | Date | N
- | Centre ID | **Y**
+ uuid| Centre ID | **Y**
  | Center | **Y**
  | Type | **Y**
  | Activity | **Y**

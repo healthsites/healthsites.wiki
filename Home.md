@@ -23,4 +23,8 @@ In this model:
 
 In order to import data into the data model, you need to provide a conceptual mapping between the source dataset and the Healthsites domain (group) schema.
 
-* [[Health Sites Location Data|Standby-Task-Force-Data-Imports]] 
+## Healthsite mappings
+
+* [[Standby task force|Standby-Task-Force-Data-Imports]] 
+
+## Sanitation data mappings

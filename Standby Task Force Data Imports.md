@@ -10,9 +10,9 @@ Healthsite Attribute | Name in source data | To be imported?
  | Verified | N	
  | Date | N
  uuid| Centre ID | **Y**
- | Center | **Y**
- | Type | **Y**
- | Activity | **Y**
+name | Center | **Y**
+ identifiers| Type | **Y**
+ properties| Activity | **Y**
  | Org | N
  | Capacity (N) | N
  | Equipment (R.A.G) | N
@@ -31,9 +31,9 @@ Healthsite Attribute | Name in source data | To be imported?
  | Adm1 ID	District | N
  | Adm2 ID	Place | N
  | Adm3 | N
- | Lat | **Y**
- | Long | **Y**
- | Address | **Y**
- | Clinic Website | **Y**
- | Location in OSM	Notes | **Y**
- | Source of info	 | **Y**
+ coordinates| Lat | **Y**
+ coordinates| Long | **Y**
+ address| Address | **Y**
+ URL| Clinic Website | **Y**
+OSM node ID | Location in OSM	Notes | **Y**
+source of info | Source of info	 | **Y**

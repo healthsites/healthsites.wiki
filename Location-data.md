@@ -4,7 +4,6 @@ This page lists sources of location data that will be imported into healthsites
 
 Field | Required?
 ------|-----------
-
 Country	| N
 Status | N	
 Verified | N	

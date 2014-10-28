@@ -1,4 +1,21 @@
 Welcome to the healthsites wiki!
 
+Healthsites is a framework for capturing, publishing and sharing critical health and sanitation related data to help make these facilities more accessible and relevant to the communities they serve. Our framework does not limit our endeavours to these domains and in the future we plan to support additional domains where it is helpful in humanitarian work.
 
-Presentation: https://docs.google.com/a/kartoza.com/presentation/d/1k28qBQvidXUA7tyst2JvJ-zNsw_TB7huNcABq6ohCT8/edit#slide=id.g4df62a017_05
+# Overview
+
+For an overview of this project see this [Presentation](https://docs.google.com/a/kartoza.com/presentation/d/1k28qBQvidXUA7tyst2JvJ-zNsw_TB7huNcABq6ohCT8/edit#slide=id.g4df62a017_05)
+
+# Data model
+
+We use a key value store to provide a conceptual model like this (subject to revision):
+
+![](https://s3-eu-west-1.amazonaws.com/uploads-eu.hipchat.com/35909/249333/MdyVkj0zSz8GVLj/models.png)
+
+In this model:
+
+* A **group** defines a domain (e.g. 'clinics')
+* The list of properties that can be configured for a particular domain are defined in the **attributes** table.
+* The list of spatial entities that are related to a domain are store in the **locality** table.
+* A **value** defines the particular state for a given attribute for a single locality.
+

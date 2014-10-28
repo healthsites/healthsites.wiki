@@ -1,6 +1,5 @@
 This page lists sources of location data that will be imported into healthsites
 
-* - required field
 
 Field | Required?
 ------|-----------

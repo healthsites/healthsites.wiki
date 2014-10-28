@@ -35,4 +35,4 @@ Adm3
 *Location in OSM	Notes	
 *Source of info	
 
-(https://docs.google.com/spreadsheets/d/1paoIpHiYo7dy_dnf_luUSfowWDwNAWwS3z4GHL2J7Rc/edit?usp=sharing)
+[Source data](https://docs.google.com/spreadsheets/d/1paoIpHiYo7dy_dnf_luUSfowWDwNAWwS3z4GHL2J7Rc/edit?usp=sharing)

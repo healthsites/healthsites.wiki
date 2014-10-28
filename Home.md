@@ -25,6 +25,8 @@ In order to import data into the data model, you need to provide a conceptual ma
 
 ## Healthsite mappings
 
+We are using http://facilityregistry.org/ to guide the development of our healthsite model
+
 * [[Standby task force|Standby-Task-Force-Data-Imports]] 
 
 ## Sanitation data mappings

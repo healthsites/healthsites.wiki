@@ -8,6 +8,20 @@ South Africa Health Facilities Loading
 
 Healthsite Attribute | Name in source data | To be imported?
 --------|------|-----------
+ | _num | Yes
+ | _widgetName | No
+ | _source | No
+ | _resultNumber | No
+url | _pageUrl | Yes
+name | name | Yes
+services | services | Yes
+physical_address | physical_address | Yes
+contact_details | contact_details | Yes
+ | gps | No
+ | lat_string | No
+ | lon_string | No
+geom | lat | Yes
+geom | lon | Yes
 
 # Mapping JSON
 

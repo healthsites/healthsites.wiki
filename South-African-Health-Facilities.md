@@ -8,7 +8,7 @@ South Africa Health Facilities Loading
 
 Healthsite Attribute | Name in source data | To be imported?
 --------|------|-----------
- | _num | Yes
+upstream_id | _num | Yes
  | _widgetName | No
  | _source | No
  | _resultNumber | No

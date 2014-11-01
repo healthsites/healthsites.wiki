@@ -19,6 +19,10 @@ In this model:
 * The list of spatial entities that are related to a domain are store in the **locality** table.
 * A **value** defines the particular state for a given attribute for a single locality.
 
+# Data sources
+
+Please see [Data Sources](Data-Sources) for a comprehensive list of imported data sources.
+
 # Conceptual mappings
 
 In order to import data into the data model, you need to provide a conceptual mapping between the source dataset and the Healthsites domain (group) schema.

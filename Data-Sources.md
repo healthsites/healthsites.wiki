@@ -7,11 +7,12 @@ This page lists all the raw data sources that we have identified that can be imp
 
 # Domain: Health
 
-Source | Status
--------|--------
+Source | Status | Import Page
+-------|--------|-------------
 [Brc Maps Team - Ebola](https://github.com/BrcMapsTeam/Ebola_2014_West_Africa_geojsons) | Under review
-[West Africa Data](https://docs.google.com/spreadsheets/d/1paoIpHiYo7dy_dnf_luUSfowWDwNAWwS3z4GHL2J7Rc/edit?usp=sharing) | Under Review
-[South Africa](https://docs.google.com/spreadsheets/d/12bCBvLiX2h9vJyYLVCnq9en5qeLaDvpSxm4SsAV_xlo/edit?usp=sharing) | Imported
+[West Africa Data] | [Guinea-Data-Import](Guinea-Data-Import)
+(https://docs.google.com/spreadsheets/d/1paoIpHiYo7dy_dnf_luUSfowWDwNAWwS3z4GHL2J7Rc/edit?usp=sharing) | Under Review |
+[South Africa](https://docs.google.com/spreadsheets/d/12bCBvLiX2h9vJyYLVCnq9en5qeLaDvpSxm4SsAV_xlo/edit?usp=sharing) | Imported |
 
 # Domain: Sanitation
 

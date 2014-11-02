@@ -6,8 +6,8 @@ Sierra Leone Facilities Loading
 
 # Concept Mappings
 
-Healthsite Attribute | Name in source data | To be imported?
---------|------|-----------
+validation | Healthsite Attribute | Name in source data | To be imported?
+-------|--------|------|-----------
 compulsory |	country | no
 optional | Status |no
 optional |Verified |no

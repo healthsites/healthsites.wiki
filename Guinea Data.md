@@ -1,4 +1,4 @@
-Guinea Facilities Loading
+Sierra Leone Facilities Loading
 
 # Source
 
@@ -17,8 +17,8 @@ Validation | Name in source data | Healthsite Attribute |  To be imported?
 other | Country | | no
 other | Status | | no
 other |Verified | | no
-other | Date| Date entered | no
-mandatory |Date  modified|Date_modified (system to generate) | yes
+other | Date| date_entered | no
+mandatory |Date  modified|date_modified (system to generate) | yes
 other |Centre ID| | no
 mandatory|Center|name	|yes
 core |Type	|type|yes
@@ -46,11 +46,11 @@ other |Adm3| |no
 mandatory 	|Lat| geom|yes
 mandatory  	|Long| geom|yes
 core |	Address|physical_address| yes
-core |Contact Person| | no
-core  |	Phone_Fax|contact_details | yes
-core|Cellph provider | contact_detail2	|yes
-core | Email| contact_detail3 |yes
-core | Clinic Website|url	 |yes
+other |Contact Person| | no
+core  |	Phone_Fax|phone | yes
+core|Cellph provider | mobile	|yes
+core | Email| email |yes
+core | Clinic Website|clinic_url	 |yes
 other | Location in OSM | | no
 other | Notes | | no
 mandatory| Source of info | upstream_id	 | yes
@@ -66,15 +66,14 @@ mandatory| Source of info | upstream_id	 | yes
     "datetime": ["datetime"],
     "attributes": {
         "services": "Activity",
-        "contact_details": "Phone_Fax",
-        "contact_detail2": "Cellph provider",
-        "contact_detail3": "Email",
+        "phone": "Phone_Fax",
+        "mobile": "Cellph provider",
+        "email": "Email",
         "physical_address": "Address",
         "name": "Centre",
         "url": "Clinic Website",
         "type": "Type",
         "services": "Activity",
-        "url": "Clinic Website",
 
     }
 }

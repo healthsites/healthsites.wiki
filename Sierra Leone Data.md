@@ -71,7 +71,7 @@ mandatory| Source of info | upstream_id	 | yes
         "email": "Email",
         "physical_address": "Address",
         "name": "Centre",
-        "clinic_url": "Clinic Website",
+        "url": "Clinic Website",
         "type": "Type",
         "services": "Activity",
 

@@ -46,7 +46,7 @@ other |Adm3| |no
 mandatory 	|Lat| geom|yes
 mandatory  	|Long| geom|yes
 core |	Address|physical_address| yes
-core |Contact Person| | no
+other |Contact Person| | no
 core  |	Phone_Fax|phone | yes
 core|Cellph provider | mobile	|yes
 core | Email| email |yes

@@ -62,10 +62,10 @@ upstream_id	| Source of info | yes
         "contact_detail3": "Email",
         "physical_address": "Address",
         "name": "Centre",
-        "url": "Clinic Website"
-        "type": "Type"
-        "services": "Activity"
-        "url": "Clinic Website"
+        "url": "Clinic Website",
+        "type": "Type",
+        "services": "Activity",
+        "url": "Clinic Website",
 
     }
 }

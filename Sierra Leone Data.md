@@ -8,7 +8,7 @@ Sierra Leone Facilities Loading
 
 Healthsite Attribute | Name in source data | To be imported?
 --------|------|-----------
-upstream_id |	standbytaskforce* | yes
+ |	country | no
 	| Status |no
 	|Verified |no
 	|Date|no

@@ -6,55 +6,63 @@ Liberia Facilities Loading
 
 # Concept Mappings
 
-Healthsite Attribute | Name in source data | To be imported?
---------|------|-----------
- |	country | no
-	| Status |no
-	|Verified |no
-	|Date|no
-	|Centre ID|no
-name	|Center|yes
-type	|Type|yes
-services|	Activity| yes
-	|Org|no
-	|Capacity (N)|no
-	|Equipment (R.A.G)|no
-	|Staff (N)|no
-	|Doctors|no
-	|Nurses|no
-	|Isolation Facility|no
-	|PPE|no
-	|Burial Site|no
-	|Water|no
-	|Power|no
-	|Comm.|no
-	|Date open|no
-	|Date closed|no
-	|Province|no
-	|Adm1 ID|no
-	|District|no
-	|Adm2 ID|no
-	|Place|no
-	|Adm3|no
-geom	|Lat|yes
-geom	|Long|yes
-physical_address|	Address| yes
-	|Contact Person| no
-contact_details |	Phone_Fax | yes
-contact_detail2	|Cellph provider|yes
-contact_detail3	|Email|yes
-url	| Clinic Website |yes
-	| Location in OSM | no
-	| Notes | no
-upstream_id	| Source of info | yes
+Data import validation rules:
 
-# Mapping JSON - AMEND*
+* mandatory - don't import data unless data present
+* core - optional but import if available
+* other - don't import
+
+Validation | Name in source data | Healthsite Attribute |  To be imported?
+-------|--------|------|-----------
+other | country | | no
+other | Status | | no
+other |Verified | | no
+other |Date entered| Date| no
+mandatory |Date  modified|Date_modified (system to generate) | yes
+other |Centre ID| | no
+mandatory|name	|Center|yes
+core |type	|Type|yes
+core |services|	Activity| yes
+other |Org| | no
+other |Capacity (N)| |no
+other |Equipment (R.A.G)| |no
+other |Staff (N)| |no
+other |Doctors| |no
+other |Nurses| |no
+other |Isolation Facility| |no
+other |PPE| |no
+other |Burial Site| |no
+other |Water| |no
+other |Power| |no
+other |Comm.| |no
+other |Date open| |no
+other |Date closed| |no
+other |Province| |no
+other |Adm1 ID| |no
+other |District| |no
+other |Adm2 ID| |no
+other |Place| |no
+other |Adm3| |no
+mandatory | geom	|Lat|yes
+mandatory  | geom	|Long|yes
+core |physical_address|	Address| yes
+core |Contact Person| | no
+core |contact_details |	Phone_Fax | yes
+core|contact_detail2	|Cellph provider|yes
+core |contact_detail3	|Email|yes
+core |url	| Clinic Website |yes
+other | Location in OSM | | no
+other | Notes | | no
+mandatory | upstream_id	| Source of info | yes
+
+# Mapping JSON 
 
 ```json
 {
     "uuid": "uuid",
     "upstream_id": "Source of info",
     "geom": ["Long", "Lat"],
+    "datetime": ["datetime"],
     "attributes": {
         "services": "Activity",
         "contact_details": "Phone_Fax",

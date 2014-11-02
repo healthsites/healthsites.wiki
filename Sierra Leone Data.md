@@ -6,7 +6,13 @@ Sierra Leone Facilities Loading
 
 # Concept Mappings
 
-validation | Name in source data | Healthsite Attribute |  To be imported?
+Data import validation rules:
+
+* mandatory - don't import data unless data present
+* core - optional but import if available
+* other - don't import
+
+Validation | Name in source data | Healthsite Attribute |  To be imported?
 -------|--------|------|-----------
 other | country | | no
 other | Status | | no

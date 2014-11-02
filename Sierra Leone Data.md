@@ -11,8 +11,8 @@ validation | Name in source data | Healthsite Attribute |  To be imported?
 optional | country | | no
 optional | Status | | no
 optional |Verified | | no
-compulsory |Date entered| | yes
-compulsory |Date  modified| | yes
+compulsory |Date entered| Date| yes
+compulsory |Date  modified|Date_modified | yes
 optional |Centre ID| | no
 compulsory|name	|Center|yes
 optional |type	|Type|yes

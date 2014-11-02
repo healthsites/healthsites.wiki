@@ -12,7 +12,7 @@ other | country | | no
 other | Status | | no
 other |Verified | | no
 other |Date entered| Date| yes
-*compulsory |Date  modified|Date_modified | yes
+compulsory |Date  modified|Date_modified (system to generate) | yes
 other |Centre ID| | no
 compulsory|name	|Center|yes
 core |type	|Type|yes

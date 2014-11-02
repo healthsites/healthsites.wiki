@@ -1,5 +1,5 @@
 # Mandatory
-validation | Name in source data | Healthsite Attribute |  To be imported?
+validation | Healthsite Attribute | Name in source data  |  To be imported?
 -------|--------|------|-----------
 mandatory |Date  modified|Date_modified (system to generate) | yes
 mandatory|name	|Center|yes
@@ -8,7 +8,7 @@ mandatory  | geom	|Long|yes
 mandatory | upstream_id	| Source of info | yes
  
 # Core
-validation | Name in source data | Healthsite Attribute |  To be imported?
+validation  | Healthsite Attribute | Name in source data |   To be imported?
 -------|--------|------|-----------
 core |type	|Type|yes
 core |services|	Activity| yes
@@ -20,7 +20,7 @@ core |contact_detail3	|Email|yes
 core |url	| Clinic Website |yes
 
 # Other
-validation | Name in source data | Healthsite Attribute |  To be imported?
+validation | Healthsite Attribute | Name in source data |   To be imported?
 -------|--------|------|-----------
 other | country | | no
 other | Status | | no

@@ -1,4 +1,6 @@
 # Mandatory
+validation | Name in source data | Healthsite Attribute |  To be imported?
+-------|--------|------|-----------
 mandatory |Date  modified|Date_modified (system to generate) | yes
 mandatory|name	|Center|yes
 mandatory | geom	|Lat|yes

@@ -14,15 +14,15 @@ Data import validation rules:
 
 Validation | Name in source data | Healthsite Attribute |  To be imported?
 -------|--------|------|-----------
-other | country | | no
+other | Country | | no
 other | Status | | no
 other |Verified | | no
-other |Date entered| Date| no
+other | Date| Date entered | no
 mandatory |Date  modified|Date_modified (system to generate) | yes
 other |Centre ID| | no
-mandatory|name	|Center|yes
-core |type	|Type|yes
-core |services|	Activity| yes
+mandatory|Center|name	|yes
+core |Type	|type|yes
+core |	Activity| services| yes
 other |Org| | no
 other |Capacity (N)| |no
 other |Equipment (R.A.G)| |no
@@ -43,17 +43,18 @@ other |District| |no
 other |Adm2 ID| |no
 other |Place| |no
 other |Adm3| |no
-mandatory | geom	|Lat|yes
-mandatory  | geom	|Long|yes
-core |physical_address|	Address| yes
+mandatory 	|Lat| geom|yes
+mandatory  	|Long| geom|yes
+core |	Address|physical_address| yes
 core |Contact Person| | no
-core |contact_details |	Phone_Fax | yes
-core|contact_detail2	|Cellph provider|yes
-core |contact_detail3	|Email|yes
-core |url	| Clinic Website |yes
+core  |	Phone_Fax|contact_details | yes
+core|Cellph provider | contact_detail2	|yes
+core | Email| contact_detail3 |yes
+core | Clinic Website|url	 |yes
 other | Location in OSM | | no
 other | Notes | | no
 mandatory | upstream_id	| Source of info | yes
+
 
 # Mapping JSON 
 

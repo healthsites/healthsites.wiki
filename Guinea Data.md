@@ -53,7 +53,7 @@ core | Email| contact_detail3 |yes
 core | Clinic Website|url	 |yes
 other | Location in OSM | | no
 other | Notes | | no
-mandatory | upstream_id	| Source of info | yes
+mandatory| Source of info | upstream_id	 | yes
 
 
 # Mapping JSON 

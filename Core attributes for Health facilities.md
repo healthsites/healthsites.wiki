@@ -1,5 +1,11 @@
 # Mandatory
-validation | Healthsite Attribute | Name in source data  |  To be imported?
+
+Data import validation rules:
+mandatory - don't import data unless data present
+core - optional but import if available
+other - don't import
+
+Validation | Healthsite Attribute | Name in source data  |  To be imported?
 -------|--------|------|-----------
 mandatory |Date  modified|Date_modified (system to generate) | yes
 mandatory|name	|Center|yes

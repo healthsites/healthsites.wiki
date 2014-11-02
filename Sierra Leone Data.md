@@ -8,20 +8,45 @@ Sierra Leone Facilities Loading
 
 Healthsite Attribute | Name in source data | To be imported?
 --------|------|-----------
-upstream_id | _num | Yes
- | _widgetName | No
- | _source | No
- | _resultNumber | No
-url | _pageUrl | Yes
-name | name | Yes
-services | services | Yes
-physical_address | physical_address | Yes
-contact_details | contact_details | Yes
- | gps | No
- | lat_string | No
- | lon_string | No
-geom | lat | Yes
-geom | lon | Yes
+upstream_id |	standbytaskforce* | yes
+	| Status |
+	|Verified |
+	|Date|
+	|Centre ID|
+name	|Center|yes
+	|Type|
+services|	Activity| yes
+	|Org|
+	|Capacity (N)|
+	|Equipment (R.A.G)|
+	|Staff (N)|
+	|Doctors|
+	|Nurses|
+	|Isolation Facility|
+	|PPE|
+	|Burial Site|
+	|Water|
+	|Power|
+	|Comm.|
+	|Date open|
+	|Date closed|
+	|Province|
+	|Adm1 ID|
+	|District|
+	|Adm2 ID|
+	|Place|
+	|Adm3|
+geom	|Lat|yes
+geom	|Long|yes
+physical_address|	Address| yes
+	|Contact Person| no
+contact_details |	Phone_Fax 
+	|Cellph provider|
+contact_details	|Email|
+url	| Clinic Website |
+	| Location in OSM | no
+	| Notes | no
+	| Source of info | no
 
 # Mapping JSON
 

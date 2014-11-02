@@ -40,10 +40,10 @@ geom	|Lat|yes
 geom	|Long|yes
 physical_address|	Address| yes
 	|Contact Person| no
-contact_details |	Phone_Fax 
-contact_detail2	|Cellph provider|no
-contact_detail3	|Email|
-url	| Clinic Website |
+contact_details |	Phone_Fax | yes
+contact_detail2	|Cellph provider|yes
+contact_detail3	|Email|yes
+url	| Clinic Website |yes
 	| Location in OSM | no
 	| Notes | no
 upstream_id	| Source of info | yes

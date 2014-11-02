@@ -14,7 +14,7 @@ Healthsite Attribute | Name in source data | To be imported?
 	|Date|no
 	|Centre ID|no
 name	|Center|yes
-	|Type|
+type	|Type|yes
 services|	Activity| yes
 	|Org|no
 	|Capacity (N)|no

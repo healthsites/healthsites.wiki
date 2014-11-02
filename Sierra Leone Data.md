@@ -56,6 +56,7 @@ mandatory | upstream_id	| Source of info | yes
     "uuid": "uuid",
     "upstream_id": "Source of info",
     "geom": ["Long", "Lat"],
+    "datetime": ["datetime"],
     "attributes": {
         "services": "Activity",
         "contact_details": "Phone_Fax",

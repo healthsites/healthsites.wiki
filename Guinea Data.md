@@ -50,7 +50,7 @@ other |Contact Person| | no
 core  |	Phone_Fax|phone | yes
 core|Cellph provider | mobile	|yes
 core | Email| email |yes
-core | Clinic Website|clinic_url	 |yes
+core | Clinic Website|url	 |yes
 other | Location in OSM | | no
 other | Notes | | no
 mandatory| Source of info | upstream_id	 | yes

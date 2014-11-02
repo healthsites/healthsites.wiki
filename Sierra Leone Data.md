@@ -46,7 +46,7 @@ contact_details	|Email|
 url	| Clinic Website |
 	| Location in OSM | no
 	| Notes | no
-	| Source of info | no
+upstream_id	| Source of info | yes
 
 # Mapping JSON - AMEND*
 

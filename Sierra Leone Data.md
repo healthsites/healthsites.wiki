@@ -40,7 +40,7 @@ geom	|Lat|yes
 geom	|Long|yes
 physical_address|	Address| yes
 	|Contact Person| no
-contact_detail1 |	Phone_Fax 
+contact_details |	Phone_Fax 
 contact_detail2	|Cellph provider|no
 contact_detail3	|Email|
 url	| Clinic Website |
@@ -53,14 +53,20 @@ upstream_id	| Source of info | yes
 ```json
 {
     "uuid": "uuid",
-    "upstream_id": "_num",
-    "geom": ["lon", "lat"],
+    "upstream_id": "Source of info",
+    "geom": ["Long", "Lat"],
     "attributes": {
-        "services": "services",
-        "contact_details": "contact_details",
-        "physical_address": "physical_address",
-        "name": "name",
-        "url": "_pageUrl"
+        "services": "Activity",
+        "contact_details": "Phone_Fax",
+        "contact_detail2": "Cellph provider",
+        "contact_detail3": "Email",
+        "physical_address": "Address",
+        "name": "Centre",
+        "url": "Clinic Website"
+        "type": "Type"
+        "services": "Activity"
+        "url": "Clinic Website"
+
     }
 }
 ```

@@ -8,46 +8,46 @@ Sierra Leone Facilities Loading
 
 validation | Name in source data | Healthsite Attribute |  To be imported?
 -------|--------|------|-----------
-optional | country | | no
-optional | Status | | no
-optional |Verified | | no
-compulsory |Date entered| Date| yes
-compulsory |Date  modified|Date_modified | yes
-optional |Centre ID| | no
+other | country | | no
+other | Status | | no
+other |Verified | | no
+other |Date entered| Date| yes
+*compulsory |Date  modified|Date_modified | yes
+other |Centre ID| | no
 compulsory|name	|Center|yes
-optional |type	|Type|yes
-optional |services|	Activity| yes
-optional |Org| | no
-optional |Capacity (N)| |no
-optional |Equipment (R.A.G)| |no
-optional |Staff (N)| |no
-optional |Doctors| |no
-optional |Nurses| |no
-optional |Isolation Facility| |no
-optional |PPE| |no
-optional |Burial Site| |no
-optional |Water| |no
-optional |Power| |no
-optional |Comm.| |no
-optional |Date open| |no
-optional |Date closed| |no
-optional |Province| |no
-optional |Adm1 ID| |no
-optional |District| |no
-optional |Adm2 ID| |no
-optional |Place| |no
-optional |Adm3| |no
-compulsory| geom	|Lat|yes
-compulsory | geom	|Long|yes
-optional |physical_address|	Address| yes
-optional |Contact Person| | no
-optional |contact_details |	Phone_Fax | yes
-optional |contact_detail2	|Cellph provider|yes
-optional |contact_detail3	|Email|yes
-optional |url	| Clinic Website |yes
-optional| Location in OSM | | no
-optional| Notes | | no
-compulsory | upstream_id	| Source of info | yes
+core |type	|Type|yes
+core |services|	Activity| yes
+other |Org| | no
+other |Capacity (N)| |no
+other |Equipment (R.A.G)| |no
+other |Staff (N)| |no
+other |Doctors| |no
+other |Nurses| |no
+other |Isolation Facility| |no
+other |PPE| |no
+other |Burial Site| |no
+other |Water| |no
+other |Power| |no
+other |Comm.| |no
+other |Date open| |no
+other |Date closed| |no
+other |Province| |no
+other |Adm1 ID| |no
+other |District| |no
+other |Adm2 ID| |no
+other |Place| |no
+other |Adm3| |no
+mandatory | geom	|Lat|yes
+mandatory  | geom	|Long|yes
+core |physical_address|	Address| yes
+core |Contact Person| | no
+core |contact_details |	Phone_Fax | yes
+core|contact_detail2	|Cellph provider|yes
+core |contact_detail3	|Email|yes
+core |url	| Clinic Website |yes
+other | Location in OSM | | no
+other | Notes | | no
+mandatory | upstream_id	| Source of info | yes
 
 # Mapping JSON - AMEND*
 

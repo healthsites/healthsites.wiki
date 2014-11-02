@@ -8,6 +8,8 @@ mandatory  | geom	|Long|yes
 mandatory | upstream_id	| Source of info | yes
  
 # Core
+validation | Name in source data | Healthsite Attribute |  To be imported?
+-------|--------|------|-----------
 core |type	|Type|yes
 core |services|	Activity| yes
 core |physical_address|	Address| yes

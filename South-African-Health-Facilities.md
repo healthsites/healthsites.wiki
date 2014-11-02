@@ -14,8 +14,6 @@ Data import validation rules:
 
 Validation | Name in source data | Healthsite Attribute |  To be imported?
 -------|--------|------|-----------
-
-
 other| _num	|-----------|no
 other| _widgetName|-----------|no	
 other| _source|-----------|no
@@ -24,7 +22,7 @@ mandatory| _pageUrl | upstream_id	 | yes
 mandatory| name	|name	| yes
 core| serices| services	| yes
 core| physical_address	|physical_address| yes
-core| contact_details	| contact_details | yes (strip 'Primary Number:  0' ADD '+27' >31 332 2111)
+core| contact_details	| contact_details | yes 
 core| lat|geom|yes	
 core| lon|geom|yes
 

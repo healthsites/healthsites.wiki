@@ -6,46 +6,46 @@ Sierra Leone Facilities Loading
 
 # Concept Mappings
 
-validation | Healthsite Attribute | Name in source data | To be imported?
+validation | Name in source data | Healthsite Attribute |  To be imported?
 -------|--------|------|-----------
-compulsory |	country | no
-optional | Status |no
-optional |Verified |no
-compulsory |Date|no
-optional |Centre ID|no
+optional | country | | no
+optional | Status | | no
+optional |Verified | | no
+compulsory |Date| | yes
+optional |Centre ID| | no
 compulsory|name	|Center|yes
 optional |type	|Type|yes
 optional |services|	Activity| yes
-optional |Org|no
-optional |Capacity (N)|no
-optional |Equipment (R.A.G)|no
-optional |Staff (N)|no
-optional |Doctors|no
-optional |Nurses|no
-optional |Isolation Facility|no
-optional |PPE|no
-optional |Burial Site|no
-optional |Water|no
-optional |Power|no
-optional |Comm.|no
-optional |Date open|no
-optional |Date closed|no
-optional |Province|no
-optional |Adm1 ID|no
-optional |District|no
-optional |Adm2 ID|no
-optional |Place|no
-optional |Adm3|no
+optional |Org| | no
+optional |Capacity (N)| |no
+optional |Equipment (R.A.G)| |no
+optional |Staff (N)| |no
+optional |Doctors| |no
+optional |Nurses| |no
+optional |Isolation Facility| |no
+optional |PPE| |no
+optional |Burial Site| |no
+optional |Water| |no
+optional |Power| |no
+optional |Comm.| |no
+optional |Date open| |no
+optional |Date closed| |no
+optional |Province| |no
+optional |Adm1 ID| |no
+optional |District| |no
+optional |Adm2 ID| |no
+optional |Place| |no
+optional |Adm3| |no
 compulsory| geom	|Lat|yes
 compulsory | geom	|Long|yes
 optional |physical_address|	Address| yes
-optional |Contact Person| no
+optional |Contact Person| | no
 optional |contact_details |	Phone_Fax | yes
 optional |contact_detail2	|Cellph provider|yes
 optional |contact_detail3	|Email|yes
 optional |url	| Clinic Website |yes
-optional| Location in OSM | no
-optional| Notes | no
+optional| Location in OSM | | no
+optional| Notes | | no
 compulsory | upstream_id	| Source of info | yes
 
 # Mapping JSON - AMEND*

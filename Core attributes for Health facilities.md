@@ -25,7 +25,7 @@ validation | Name in source data | Healthsite Attribute |  To be imported?
 other | country | | no
 other | Status | | no
 other |Verified | | no
-other |Date entered| Date| yes
+other |Date entered| Date| no
 other |Centre ID| | no
 other |Org| | no
 other |Capacity (N)| |no

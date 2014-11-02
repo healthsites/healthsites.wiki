@@ -40,9 +40,9 @@ geom	|Lat|yes
 geom	|Long|yes
 physical_address|	Address| yes
 	|Contact Person| no
-contact_details |	Phone_Fax 
-	|Cellph provider|no
-contact_details	|Email|
+contact_detail1 |	Phone_Fax 
+contact_detail2	|Cellph provider|no
+contact_detail3	|Email|
 url	| Clinic Website |
 	| Location in OSM | no
 	| Notes | no

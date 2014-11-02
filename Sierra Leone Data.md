@@ -9,46 +9,46 @@ Sierra Leone Facilities Loading
 Healthsite Attribute | Name in source data | To be imported?
 --------|------|-----------
 upstream_id |	standbytaskforce* | yes
-	| Status |
-	|Verified |
-	|Date|
-	|Centre ID|
+	| Status |no
+	|Verified |no
+	|Date|no
+	|Centre ID|no
 name	|Center|yes
 	|Type|
 services|	Activity| yes
-	|Org|
-	|Capacity (N)|
-	|Equipment (R.A.G)|
-	|Staff (N)|
-	|Doctors|
-	|Nurses|
-	|Isolation Facility|
-	|PPE|
-	|Burial Site|
-	|Water|
-	|Power|
-	|Comm.|
-	|Date open|
-	|Date closed|
-	|Province|
-	|Adm1 ID|
-	|District|
-	|Adm2 ID|
-	|Place|
-	|Adm3|
+	|Org|no
+	|Capacity (N)|no
+	|Equipment (R.A.G)|no
+	|Staff (N)|no
+	|Doctors|no
+	|Nurses|no
+	|Isolation Facility|no
+	|PPE|no
+	|Burial Site|no
+	|Water|no
+	|Power|no
+	|Comm.|no
+	|Date open|no
+	|Date closed|no
+	|Province|no
+	|Adm1 ID|no
+	|District|no
+	|Adm2 ID|no
+	|Place|no
+	|Adm3|no
 geom	|Lat|yes
 geom	|Long|yes
 physical_address|	Address| yes
 	|Contact Person| no
 contact_details |	Phone_Fax 
-	|Cellph provider|
+	|Cellph provider|no
 contact_details	|Email|
 url	| Clinic Website |
 	| Location in OSM | no
 	| Notes | no
 	| Source of info | no
 
-# Mapping JSON
+# Mapping JSON - AMEND*
 
 ```json
 {
@@ -64,7 +64,7 @@ url	| Clinic Website |
     }
 }
 ```
-# Management Command
+# Management Command  - AMEND*
 
 ```bash
 scripts/manage.sh import_csv Health testsource /home/web/data_for_import/sa-health-sites.csv /home/web/data_for_import/sa-health-sites.json

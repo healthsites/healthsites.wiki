@@ -22,30 +22,30 @@ core |url	| Clinic Website |yes
 # Other
 validation | Healthsite Attribute | Name in source data |   To be imported?
 -------|--------|------|-----------
-other | country | | no
-other | Status | | no
-other |Verified | | no
-other |Date entered| Date| no
-other |Centre ID| | no
-other |Org| | no
-other |Capacity (N)| |no
-other |Equipment (R.A.G)| |no
-other |Staff (N)| |no
-other |Doctors| |no
-other |Nurses| |no
-other |Isolation Facility| |no
-other |PPE| |no
-other |Burial Site| |no
-other |Water| |no
-other |Power| |no
-other |Comm.| |no
-other |Date open| |no
-other |Date closed| |no
-other |Province| |no
-other |Adm1 ID| |no
-other |District| |no
-other |Adm2 ID| |no
-other |Place| |no
-other |Adm3| |no
-other | Location in OSM | | no
-other | Notes | | no
+other |  | country| no
+other |  |Status| no
+other | | Verified| no
+other |Date | Date entered| no
+other || Centre ID| no
+other ||Org| no
+other ||Capacity (N) |no
+other ||Equipment (R.A.G) |no
+other || Staff (N)|no
+other ||Doctors |no
+other || Nurses|no
+other || Isolation Facility|no
+other || PPE|no
+other || Burial Site|no
+other ||Water |no
+other ||Power |no
+other ||Comm. |no
+other ||Date open |no
+other ||Date closed |no
+other ||Province |no
+other ||Adm1 ID |no
+other ||District |no
+other ||Adm2 ID |no
+other || Place|no
+other || Adm3|no
+other |  |Location in OSM | no
+other |  | Notes| no

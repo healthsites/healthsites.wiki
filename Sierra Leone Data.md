@@ -12,9 +12,9 @@ other | country | | no
 other | Status | | no
 other |Verified | | no
 other |Date entered| Date| yes
-compulsory |Date  modified|Date_modified (system to generate) | yes
+mandatory |Date  modified|Date_modified (system to generate) | yes
 other |Centre ID| | no
-compulsory|name	|Center|yes
+mandatory|name	|Center|yes
 core |type	|Type|yes
 core |services|	Activity| yes
 other |Org| | no

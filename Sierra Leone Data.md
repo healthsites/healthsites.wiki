@@ -74,7 +74,6 @@ mandatory| Source of info | upstream_id	 | yes
         "clinic_url": "Clinic Website",
         "type": "Type",
         "services": "Activity",
-        "url": "Clinic Website",
 
     }
 }

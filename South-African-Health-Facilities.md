@@ -6,22 +6,28 @@ South Africa Health Facilities Loading
 
 # Concept Mappings
 
-Healthsite Attribute | Name in source data | To be imported?
---------|------|-----------
-upstream_id | _num | Yes
- | _widgetName | No
- | _source | No
- | _resultNumber | No
-url | _pageUrl | Yes
-name | name | Yes
-services | services | Yes
-physical_address | physical_address | Yes
-contact_details | contact_details | Yes
- | gps | No
- | lat_string | No
- | lon_string | No
-geom | lat | Yes
-geom | lon | Yes
+Data import validation rules:
+
+* mandatory - don't import data unless data present
+* core - optional but import if available
+* other - don't import
+
+Validation | Name in source data | Healthsite Attribute |  To be imported?
+-------|--------|------|-----------
+
+
+other| _num	|-----------|no
+other| _widgetName|-----------|no	
+other| _source|-----------|no
+other| _resultNumber |-----------|no
+mandatory| _pageUrl | upstream_id	 | yes
+mandatory| name	|name	| yes
+core| serices| services	| yes
+core| physical_address	|physical_address| yes
+core| contact_details	| contact_details | yes (strip 'Primary Number:  0' ADD '+27' >31 332 2111)
+core| lat|geom|yes	
+core| lon|geom|yes
+
 
 # Mapping JSON
 

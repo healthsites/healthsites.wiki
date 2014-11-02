@@ -49,7 +49,7 @@ other | Location in OSM | | no
 other | Notes | | no
 mandatory | upstream_id	| Source of info | yes
 
-# Mapping JSON - AMEND*
+# Mapping JSON 
 
 ```json
 {

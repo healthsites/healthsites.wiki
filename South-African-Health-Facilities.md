@@ -20,7 +20,7 @@ other| _source|-----------|no
 other| _resultNumber |-----------|no
 mandatory| _pageUrl | upstream_id	 | yes
 mandatory| name	|name	| yes
-core| serices| services	| yes
+core| services| services	| yes
 core| physical_address	|physical_address| yes
 core| contact_details	| contact_details | yes (strip 'Primary Number:  0' ADD '+27' >31 332 2111)
 mandatory| lat|geom|yes	

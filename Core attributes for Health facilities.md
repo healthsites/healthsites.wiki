@@ -20,9 +20,9 @@ core |type	|Type|yes
 core |services|	Activity| yes
 core |physical_address|	Address| yes
 core |Contact Person| | no
-core |contact_details |	Phone_Fax | yes
-core|contact_detail2	|Cellph provider|yes
-core |contact_detail3	|Email|yes
+core |phone |	Phone_Fax | yes
+core|mobile	|Cellph provider|yes
+core |email	|Email|yes
 core |url	| Clinic Website |yes
 
 # Other

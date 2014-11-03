@@ -73,7 +73,6 @@ mandatory| Source of info | upstream_id	 | yes
         "name": "Centre",
         "url": "Clinic Website",
         "type": "Type",
-        "services": "Activity",
 
     }
 }

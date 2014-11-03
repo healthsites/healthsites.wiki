@@ -19,7 +19,7 @@ validation  | Healthsite Attribute | Name in source data |   To be imported?
 core |type	|Type|yes
 core |services|	Activity| yes
 core |physical_address|	Address| yes
-core |Contact Person| | no
+core |contact_person| | no
 core |phone |	Phone_Fax | yes
 core|mobile	|Cellph provider|yes
 core |email	|Email|yes
@@ -31,7 +31,7 @@ validation | Healthsite Attribute | Name in source data |   To be imported?
 other |  | country| no
 other |  |Status| no
 other | | Verified| no
-other |Date | Date entered| no
+other |date | Date entered| no
 other || Centre ID| no
 other ||Org| no
 other ||Capacity (N) |no

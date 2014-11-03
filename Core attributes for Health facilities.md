@@ -7,7 +7,7 @@ Data import validation rules:
 
 Validation | Healthsite Attribute | Name in source data  |  To be imported?
 -------|--------|------|-----------
-mandatory |Date  modified|Date_modified (system to generate) | yes
+mandatory |date_modified|Date_modified (system to generate) | yes
 mandatory|name	|Center|yes
 mandatory | geom	|Lat|yes
 mandatory  | geom	|Long|yes

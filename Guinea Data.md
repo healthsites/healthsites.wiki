@@ -19,7 +19,7 @@ other | Status | | no
 other |Verified | | no
 other | Date| date_entered | no
 mandatory |Date  modified|date_modified (system to generate) | yes
-other |Centre ID| | no
+other |Centre ID| upstream_id | no
 mandatory|Center|name	|yes
 core |Type	|type|yes
 core |	Activity| services| yes
@@ -53,7 +53,7 @@ core | Email| email |yes
 core | Clinic Website|url	 |yes
 other | Location in OSM | | no
 other | Notes | | no
-mandatory| Source of info | upstream_id	 | yes
+mandatory| Source of info | ----	 | no
 
 
 # Mapping JSON 

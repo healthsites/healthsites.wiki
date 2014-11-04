@@ -19,7 +19,7 @@ other | Status | | no
 other |Verified | | no
 other | Date| date_entered | no
 mandatory |Date  modified|date_modified (system to generate) | yes
-other |Centre ID| | no
+other |Centre ID| upstream_id | yes
 mandatory|Center|name	|yes
 core |Type	|type|yes
 core |	Activity| services| yes
@@ -53,7 +53,7 @@ core | Email| email |yes
 core | Clinic Website|url	 |yes
 other | Location in OSM | | no
 other | Notes | | no
-mandatory| Source of info | upstream_id	 | yes
+mandatory| Source of info | ----	 | no
 
 
 # Mapping JSON 
@@ -61,26 +61,23 @@ mandatory| Source of info | upstream_id	 | yes
 ```json
 {
     "uuid": "uuid",
-    "upstream_id": "Source of info",
+    "upstream_id": "Center ID",
     "geom": ["Long", "Lat"],
-    "datetime": ["datetime"],
     "attributes": {
+        "name": "Center",
         "services": "Activity",
+        "type": "Type",
+        "physical_address": "Address",
         "phone": "Phone_Fax",
         "mobile": "Cellph provider",
         "email": "Email",
-        "physical_address": "Address",
-        "name": "Centre",
-        "url": "Clinic Website",
-        "type": "Type",
-        "services": "Activity",
-
+        "url": "Clinic Website"
     }
 }
 ```
 # Management Command  - AMEND*
 
 ```bash
-scripts/manage.sh import_csv Health testsource /home/web/data_for_import/sa-health-sites.csv /home/web/data_for_import/sa-health-sites.json
+scripts/manage.sh import_csv Health sbtf_liberia /home/web/data_for_import/liberia.tsv /home/web/data_for_import/liberia.json --tabs
 ```
 

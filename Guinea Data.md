@@ -61,26 +61,23 @@ mandatory| Source of info | ----	 | no
 ```json
 {
     "uuid": "uuid",
-    "upstream_id": "Source of info",
+    "upstream_id": "Center ID",
     "geom": ["Long", "Lat"],
-    "datetime": ["datetime"],
     "attributes": {
+        "name": "Center",
         "services": "Activity",
+        "type": "Type",
+        "physical_address": "Address",
         "phone": "Phone_Fax",
         "mobile": "Cellph provider",
         "email": "Email",
-        "physical_address": "Address",
-        "name": "Centre",
-        "url": "Clinic Website",
-        "type": "Type",
-        "services": "Activity",
-
+        "url": "Clinic Website"
     }
 }
 ```
 # Management Command  - AMEND*
 
 ```bash
-scripts/manage.sh import_csv Health testsource /home/web/data_for_import/sa-health-sites.csv /home/web/data_for_import/sa-health-sites.json
+scripts/manage.sh import_csv Health sbtf_guinea /home/web/data_for_import/Guinea.tsv /home/web/data_for_import/guinea.json --tabs
 ```
 

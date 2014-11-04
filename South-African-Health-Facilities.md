@@ -14,11 +14,11 @@ Data import validation rules:
 
 Validation | Name in source data | Healthsite Attribute |  To be imported?
 -------|--------|------|-----------
-other| _num	|-----------|no
+other| _num	|upstream_id|yes
 other| _widgetName|-----------|no	
 other| _source|-----------|no
 other| _resultNumber |-----------|no
-mandatory| _pageUrl | upstream_id	 | yes
+mandatory| _pageUrl | url	 | yes
 mandatory| name	|name	| yes
 core| services| services	| yes
 core| physical_address	|physical_address| yes

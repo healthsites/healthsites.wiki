@@ -48,6 +48,6 @@ mandatory |--------- |	Date_modified (system to generate) |	yes
 # Management Command
 
 ```bash
-scripts/manage.sh import_csv Health testsource /home/web/data_for_import/sa-health-sites.csv /home/web/data_for_import/sa-health-sites.json
+scripts/manage.sh import_csv Health ZA_sites /home/web/data_for_import/sa-health-sites.csv /home/web/data_for_import/sa-health-sites.json
 ```
 

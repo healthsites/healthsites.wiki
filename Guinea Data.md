@@ -53,7 +53,7 @@ core | Email| email |yes
 core | Clinic Website|url	 |yes
 other | Location in OSM | | no
 other | Notes | | no
-mandatory| Source of info | ----	 | no
+mandatory| Source of info | data_source	 | yes
 
 
 # Mapping JSON 
@@ -71,11 +71,12 @@ mandatory| Source of info | ----	 | no
         "phone": "Phone_Fax",
         "mobile": "Cellph provider",
         "email": "Email",
-        "url": "Clinic Website"
+        "url": "Clinic Website",
+        "data_source": "Source of info"
     }
 }
 ```
-# Management Command  - AMEND*
+# Management Command
 
 ```bash
 scripts/manage.sh import_csv Health sbtf_guinea /home/web/data_for_import/Guinea.tsv /home/web/data_for_import/guinea.json --tabs

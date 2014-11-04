@@ -16,7 +16,7 @@ Validation | Name in source data | Healthsite Attribute |  To be imported?
 -------|--------|------|-----------
 other| _num	|upstream_id|yes
 other| _widgetName|-----------|no	
-other| _source|-----------|no
+other| _source|data_source|yes
 other| _resultNumber |-----------|no
 mandatory| _pageUrl | url	 | yes
 mandatory| name	|name	| yes
@@ -40,7 +40,8 @@ mandatory |--------- |	Date_modified (system to generate) |	yes
         "contact_details": "contact_details",
         "physical_address": "physical_address",
         "name": "name",
-        "url": "_pageUrl"
+        "url": "_pageUrl",
+        "data_source": "_source"
     }
 }
 

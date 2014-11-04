@@ -75,7 +75,7 @@ mandatory| Source of info | ----	 | no
     }
 }
 ```
-# Management Command  - AMEND*
+# Management Command
 
 ```bash
 scripts/manage.sh import_csv Health sbtf_liberia /home/web/data_for_import/liberia.tsv /home/web/data_for_import/liberia.json --tabs

@@ -53,7 +53,7 @@ core | Email| email |yes
 core | Clinic Website|url	 |yes
 other | Location in OSM | | no
 other | Notes | | no
-mandatory| Source of info | ----	 | no
+mandatory| Source of info | data_source	 | yes
 
 
 # Mapping JSON 
@@ -71,7 +71,8 @@ mandatory| Source of info | ----	 | no
         "phone": "Phone_Fax",
         "mobile": "Cellph provider",
         "email": "Email",
-        "url": "Clinic Website"
+        "url": "Clinic Website",
+        "data_source": "Source of info"
     }
 }
 ```

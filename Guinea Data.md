@@ -19,7 +19,7 @@ other | Status | | no
 other |Verified | | no
 other | Date| date_entered | no
 mandatory |Date  modified|date_modified (system to generate) | yes
-other |Centre ID| upstream_id | no
+other |Centre ID| upstream_id | yes
 mandatory|Center|name	|yes
 core |Type	|type|yes
 core |	Activity| services| yes

@@ -11,7 +11,7 @@ mandatory |date_modified|Date_modified (system to generate) | yes
 mandatory|name	|Center|yes
 mandatory | geom	|Lat|yes
 mandatory  | geom	|Long|yes
-mandatory | upstream_id	| Source of info | yes
+
  
 # Core
 validation  | Healthsite Attribute | Name in source data |   To be imported?

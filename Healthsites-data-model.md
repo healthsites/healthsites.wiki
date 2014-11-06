@@ -18,4 +18,6 @@ Each domain can have one or more localities (see below) and one or attributes (s
 
 ## Concept: Locality
 
+![Locality ER diagram](https://s3-eu-west-1.amazonaws.com/uploads-eu.hipchat.com/35909/249331/Wf4RQIVqv3m1FKV/LocalityER%20-%20New%20Page.png)
+
 A **locality** is a unque position on the earth defined in Longitude/Latitude on the [World Geodetic System](http://en.wikipedia.org/wiki/World_Geodetic_System). Each locality in healthsites is stored as a geometry object in the database such that we can perform spatial operations and analyses on it in the future. Each locality record also includes the data it was created and the date it was last modified. As well as an internal unique database identifier, each locality also has a public universally unique identifier (**UUID**) that can be used to canonically refer to any locality in the database.

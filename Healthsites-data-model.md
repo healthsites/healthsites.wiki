@@ -4,7 +4,7 @@ This page describes the concepts and workflows associated with healthsites.
 
 ## Concept: Domain
 
-![Domain ER Diagram](https://s3-eu-west-1.amazonaws.com/uploads-eu.hipchat.com/35909/249331/ZWwEBGNkDPayDEq/HealthSitesModels%20-%20New%20Page%20%282%29.png)
+![Domain ER Diagram](https://s3-eu-west-1.amazonaws.com/uploads-eu.hipchat.com/35909/249331/fNmijcbevklyJxK/Domains%20ER%20-%20New%20Page.png)
 
 A **domain** is a topic or rallying point for a dataset. Our intention with healthsites is to facilitate broad and flexible usage within the public health arena. Because of this, we are catering for different domains e.g.:
 

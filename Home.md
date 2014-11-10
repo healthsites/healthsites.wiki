@@ -10,7 +10,7 @@ For an overview of this project see this [Presentation](https://docs.google.com/
 
 We use a key value store to provide a conceptual model like this (subject to revision):
 
-![](https://s3-eu-west-1.amazonaws.com/uploads-eu.hipchat.com/35909/249333/MdyVkj0zSz8GVLj/models.png)
+![](https://cloud.githubusercontent.com/assets/394314/4890003/dd3dbe6a-639a-11e4-8b19-7b7795b997bb.png)
 
 In this model:
 

@@ -14,7 +14,7 @@ We use a key value store to provide a conceptual model like this (subject to rev
 
 In this model:
 
-* A **group** defines a domain (e.g. 'clinics')
+* A **domain** defines a domain (e.g. 'clinics')
 * The list of properties that can be configured for a particular domain are defined in the **attributes** table.
 * The list of spatial entities that are related to a domain are store in the **locality** table.
 * A **value** defines the particular state for a given attribute for a single locality.

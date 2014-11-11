@@ -9,3 +9,4 @@
 1. View healthsite by type in a bounded area
 1. Call a service with one click
 1. Access healthsite data through an API
+1. Download healthsite data as GeoJSON or shape file.

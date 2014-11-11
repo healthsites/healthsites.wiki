@@ -1,0 +1,10 @@
+
+1. Upload a list of healthsites
+1. Add a healthsite
+1. Edit a healthsite
+1. Share a healthsite
+1. Request a validation of a healthsites attributes
+1. Search for healthsites by area name
+1. Find the next closest health service to the current healthsite service
+1. View healthsite by type in a bounded area
+1. Call a service with one click

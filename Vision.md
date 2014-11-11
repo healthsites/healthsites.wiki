@@ -10,3 +10,4 @@
 * **Highly validated data:** We should have great focus on providing quality measures on our data
 * **Community validated:** Enabling community to validate data based on community/social tools
 * **Clean simple design:** We want to build a tool that is highly accessible for users and developers with a zen like minimalism, narrowly focussed on implementing our vision.
+* **Standards compliant:** Integration with http://facilityregistry.org/ 

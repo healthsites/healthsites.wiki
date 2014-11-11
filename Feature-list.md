@@ -7,6 +7,6 @@
 1. Search for healthsites by area name
 1. Find the next closest health service to the current healthsite service
 1. View healthsite by type in a bounded area
-1. Call a service with one click
+1. Call a healthsite number with one click
 1. Access healthsite data through an API
 1. Download healthsite data as GeoJSON or shape file.

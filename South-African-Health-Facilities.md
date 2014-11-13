@@ -4,6 +4,14 @@ South Africa Health Facilities Loading
 
 [Source data]()
 
+# Additional source
+
+* hospitals.code4sa.org
+* https://data.code4sa.org/widgets/ft5b-smjr
+
+This data needs to be mapped and loaded
+
+
 # Concept Mappings
 
 Data import validation rules:

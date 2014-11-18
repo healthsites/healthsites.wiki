@@ -68,8 +68,6 @@ mandatory| Source of info | data_source	 | yes
         "services": "Activity",
         "type": "Type",
         "physical_address": "Address",
-        "phone": "Phone_Fax",
-        "mobile": "Cellph provider",
         "email": "Email",
         "url": "Clinic Website",
         "data_source": "Source of info"

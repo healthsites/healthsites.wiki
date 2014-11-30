@@ -2,7 +2,7 @@ Liberia Facilities Loading
 
 # Source
 
-[Source data](https://docs.google.com/spreadsheets/d/1be47yMEQPVdNcgNcDHOy88iIWj77Jfaj_B6vEw515KU/edit?usp=sharing)
+[Source data](https://data.hdx.rwlabs.org/dataset/health-facilities-liberia-oct-2014)
 
 # Concept Mappings
 

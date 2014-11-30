@@ -41,15 +41,11 @@ other |Province| |no
 other |Adm1 ID| |no
 other |District| |no
 other |Adm2 ID| |no
+other |Chiefdom| |no
 other |Place| |no
-other |Adm3| |no
 mandatory 	|Lat| geom|yes
 mandatory  	|Long| geom|yes
 core |	Address|physical_address| yes
-other |Contact Person| | no
-core  |	Phone_Fax|phone | yes
-core|Cellph provider | mobile	|yes
-core | Email| email |yes
 core | Clinic Website|url	 |yes
 other | Location in OSM | | no
 other | Notes | | no

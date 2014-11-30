@@ -2,7 +2,7 @@ Guinea Facilities Loading
 
 # Source
 
-[Source data](https://docs.google.com/spreadsheets/d/1VLW-dgnHFX502rvQ57dSeu4xH58lVevM7JEVAlMMB0U/edit?usp=sharing)
+[Source data](https://data.hdx.rwlabs.org/dataset/health-facilities-in-guinea-liberia-mali-and-sierra-leone)
 
 # Concept Mappings
 

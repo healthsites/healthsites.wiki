@@ -21,7 +21,7 @@ other | Status | | no
 other |Verified | | no	
 other | date_of_survey| date_entered | no	
 mandatory |Date  modified|date_modified (system to generate) | yes
-other |Centre ID| upstream_id | yes	
+other |facility_id| upstream_id | yes	
 mandatory|facility_name|name	|yes	
 core |facility_type_display	|type|yes	
 core |	Activity| services| yes	
@@ -69,7 +69,7 @@ other | UNMIL Grid New | | no
 ```json
 {
     "uuid": "uuid",
-    "upstream_id": "Center ID",
+    "upstream_id": "facility_id",
     "geom": ["longitude", "latitude"],
     "attributes": {
         "name": "facility_name",

@@ -1,6 +1,6 @@
 
 
-Liberia Facilities Loading
+Health facilities in Nigeria
 
 # Source
 
@@ -24,7 +24,7 @@ mandatory |Date  modified|date_modified (system to generate) | yes
 other |facility_id| upstream_id | yes	
 mandatory|facility_name|name	|yes	
 core |facility_type_display	|type|yes	
-core |	Activity| services| yes	
+*core |	Activity| services| yes	
 other |Org| | no	
 other |Capacity (N)| |no	
 other |Equipment (R.A.G)| |no	
@@ -47,10 +47,10 @@ other |Adm3| |no
 other |Place| |no	
 mandatory 	|latitude| geom|yes
 mandatory  	|longitude| geom|yes	
-core |	Address|physical_address| yes
-core | Clinic Website|url	 |yes	
+*core |	Address|physical_address| yes
+*core | Clinic Website|url	 |yes	
 other | Notes | | no
-mandatory| Source of info | data_source	 | yes
+**mandatory| Source of info | data_source	 | yes
 other | Location in OSM | | no
 other | MTI: Zone | | no	
 other | MTI: Zonal Facility | | no	
@@ -62,7 +62,8 @@ other | UN Gr	 | | no
 other | UNMIL Grid | | no	
 other | UNMIL Grid New | | no
 
-
+* not available
+** URL = http://nmis.mdgs.gov.ng/download NAME = Health_Mopup_and_Baseline_NMIS_Facility
 
 # Mapping JSON 
 

@@ -21,7 +21,7 @@ core |services|	Activity| yes
 core |physical_address|	Address| yes
 core |contact_person| | no
 core |phone |	Phone_Fax | yes
-core|mobile	|Cellph provider|yes
+core|mobile	|mobile|yes
 core |email	|Email|yes
 core |url	| Clinic Website |yes
 

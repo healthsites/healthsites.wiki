@@ -29,7 +29,6 @@ core |url	| Clinic Website |yes
 # WASH focused core attributes
 validation | Healthsite Attribute | Name in source data |   To be imported?
 -------|--------|------|-----------
-
 core |	| Ownership of the water point |yes
 
 core |	| Is there a WASH committee organized? |yes

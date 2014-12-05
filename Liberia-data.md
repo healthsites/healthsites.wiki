@@ -79,9 +79,11 @@ other | UNMIL Grid New | | no
         "data_source": "Source of info"
     }
 }
+```
+
 # Management Command
 
 ```bash
-scripts/manage.sh import_csv Health sbtf_liberia /home/web/data_for_import/liberia.tsv /home/web/data_for_import/liberia.json --tabs
+scripts/manage.sh import_csv Health sbtf_libera /home/web/data_for_import/glrlsl_liberia.tsv /home/web/data_for_import/liberia.json --tabs
 ```
 

@@ -73,6 +73,6 @@ mandatory| Source of info | data_source	 | yes
 # Management Command
 
 ```bash
-scripts/manage.sh import_csv Health sbtf_sierraleone /home/web/data_for_import/sierra-leone.tsv /home/web/data_for_import/sierraleone.json --tabs
+scripts/manage.sh import_csv Health sbtf_sierraleone /home/web/data_for_import/glrlsl_sierraleone.tsv /home/web/data_for_import/sierraleone.json --tabs
 ```
 

@@ -76,12 +76,11 @@ other | UNMIL Grid New | | no
     "geom": ["longitude", "latitude"],
     "attributes": {
         "name": "facility_name",
-        "type": "facility_type_display",
-        "data_source": "Source of info"
+        "type": "facility_type_display"
     }
 }
 # Management Command
 
 ```bash
-scripts/manage.sh import_csv Health sbtf_liberia /home/web/data_for_import/liberia.tsv /home/web/data_for_import/liberia.json --tabs
+scripts/manage.sh import_csv Health nmis_nigeria /home/web/data_for_import/nigeria.csv /home/web/data_for_import/nigeria.json
 ```

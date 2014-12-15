@@ -2,7 +2,12 @@ Liberia Facilities Loading
 
 # Source
 
+Health locations
 [Source data](https://data.hdx.rwlabs.org/dataset/health-facilities-liberia-oct-2014)
+
+WASH
+[Source data](http://wash-liberia.org/data-maps/)
+
 
 # Concept Mappings
 

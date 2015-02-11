@@ -1,6 +1,9 @@
 # OSM reference
 http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags/Humanitarian_Data_Model#Health_Facility
 
+# Mandatory attributes from OSM
+validation  | Healthsite Attribute | Name in source data |   To be imported?
+-------|--------|------|-----------
 mandatory| Source of info | data_source	 | yes
 mandatory |Date  modified|date_modified (system to generate) | yes
 mandatory|Center|name	|yes

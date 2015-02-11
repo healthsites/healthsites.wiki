@@ -37,7 +37,17 @@ core|mobile	|...?|yes
 core |email	|email|yes
 core |url	| ...? |yes
 
-http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags/Humanitarian_Data_Model#Health_Facility
+# Other attributes from OSM
+validation | Healthsite Attribute | Name in source data |   To be imported?
+-------|--------|------|-----------
+other |  UUID| id:uuid| yes
+other |  Official Name|  registry_name=*| yes
+other |  Operating_Organization_Name| operator=*| yes
+other |  Operating_Organization_Type values| operator:type=| yes
+other |  UUID| id:uuid| yes
+other |  UUID| id:uuid| yes
+
+
 
 # WASH focused core attributes
 validation | Healthsite Attribute | Name in source data |   To be imported?

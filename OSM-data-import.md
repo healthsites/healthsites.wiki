@@ -39,6 +39,31 @@ other | Location in OSM | | no
 other | Notes | | no
 
 
+# Mapping JSON 
+
+```json
+{
+    "uuid": "uuid",
+    "upstream_id": "id",
+    "geom": ["Long", "Lat"],
+    "attributes": {
+        "name": "Center",
+        "Official Name": "registry_name",
+        "Operating_Organization_Name": "operator",
+        "Operating_Organization_Type values": "operator:type=",
+        "services": "Activity",
+        "type": "Type",
+        "physical_address": "Address",
+        "phone": "phone",
+        "email": "Email",
+        "url": "Clinic Website",
+        "data_source": "data_source"
+        "date_modified": "Date modified"
+        "Location in OSM": "??????"
+        "Notes": "??????""
+    }
+}
+```
 
 
 

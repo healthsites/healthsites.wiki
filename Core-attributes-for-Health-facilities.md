@@ -37,6 +37,7 @@ core|mobile	|...?|yes
 core |email	|...?|yes
 core |url	| ...? |yes
 
+http://wiki.openstreetmap.org/wiki/Map_Features#Healthcare
 
 # WASH focused core attributes
 validation | Healthsite Attribute | Name in source data |   To be imported?

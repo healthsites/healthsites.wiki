@@ -28,13 +28,13 @@ core |url	| Clinic Website |yes
 # Core attributes from OSM
 validation  | Healthsite Attribute | Name in source data |   To be imported?
 -------|--------|------|-----------
-core |type	|...?|yes
+core |type	|type|yes
 core |services|	...?| yes
-core |physical_address|	...?| yes
+core |physical_address|	housenumber, street, ward, postal_code,  city, country| yes
 core |contact_person|...? | no
-core |phone |	...? | yes
+core |phone |	phone | yes
 core|mobile	|...?|yes
-core |email	|...?|yes
+core |email	|email|yes
 core |url	| ...? |yes
 
 http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags/Humanitarian_Data_Model#Health_Facility

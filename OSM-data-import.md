@@ -7,7 +7,7 @@ Data import validation rules:
 * other - don't import
 
 # Mandatory attributes from OSM
-validation  | Healthsite Attribute | Name in source data |   To be imported?
+validation  | Name in source data | Healthsite Attribute |   To be imported?
 -------|--------|------|-----------
 mandatory| Source of info | data_source	 | yes
 mandatory |Date  modified|date_modified (system to generate) | yes

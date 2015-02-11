@@ -17,8 +17,7 @@ other |  UUID| id:uuid| yes
 other |  Official Name|  registry_name=*| yes
 other |  Operating_Organization_Name| operator=*| yes
 other |  Operating_Organization_Type values| operator:type=| yes
-other |  UUID| id:uuid| yes
-other |  UUID| id:uuid| yes
+
 
 
 

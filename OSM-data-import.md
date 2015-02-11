@@ -1,6 +1,11 @@
 # OSM reference
 http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags/Humanitarian_Data_Model#Health_Facility
 
+Data import validation rules:
+* mandatory - don't import data unless data present
+* core - optional but import if available
+* other - don't import
+
 # Mandatory attributes from OSM
 validation  | Healthsite Attribute | Name in source data |   To be imported?
 -------|--------|------|-----------

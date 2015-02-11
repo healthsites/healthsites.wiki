@@ -25,6 +25,18 @@ core|mobile	|mobile|yes
 core |email	|Email|yes
 core |url	| Clinic Website |yes
 
+# Core attributes from OSM
+validation  | Healthsite Attribute | Name in source data |   To be imported?
+-------|--------|------|-----------
+core |type	|...?|yes
+core |services|	...?| yes
+core |physical_address|	...?| yes
+core |contact_person|...? | no
+core |phone |	...? | yes
+core|mobile	|...?|yes
+core |email	|...?|yes
+core |url	| ...? |yes
+
 
 # WASH focused core attributes
 validation | Healthsite Attribute | Name in source data |   To be imported?

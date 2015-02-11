@@ -1,3 +1,6 @@
+# OSM reference
+http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags/Humanitarian_Data_Model#Health_Facility
+
 # Core attributes from OSM
 validation  | Healthsite Attribute | Name in source data |   To be imported?
 -------|--------|------|-----------

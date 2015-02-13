@@ -21,7 +21,7 @@ validation  | Healthsite Attribute | Name in source data |   To be imported?
 -------|--------|------|-----------
 core |type	|health_facility:type*|yes
 core |services|	amenity:baby_hatch, clinic, dentist, doctors, hospital, nursing_home, pharmacy, veterinary| yes
-core |physical_address|	 addr:housenumber=*, addr:housename,  addr:street=*, addr:place, addr:postcode, addr:city, addr:country, street, ward, postal_code,  city, country| yes
+core |physical_address|	 addr:housenumber, housename, street, place, postcode, city, country, street, ward, postal_code, city, country| yes
 core |contact_person|...? | no
 core |phone |	contact:phone=* | yes
 core|mobile	|...?|yes
@@ -51,12 +51,12 @@ other | Notes | | no
         "Official Name": "registry_name",
         "Operating_Organization_Name": "operator",
         "Operating_Organization_Type values": "operator:type=",
-        "services": "Activity",
-        "type": "Type",
-        "physical_address": "Address",
-        "phone": "phone",
-        "email": "Email",
-        "url": "Clinic Website",
+        "services": "amenity:baby_hatch, clinic, dentist, doctors, hospital, nursing_home, pharmacy, veterinary",
+        "type": "health_facility:type*",
+        "physical_address": "addr:housenumber, housename, street, place, postcode, city, country, street, ward, postal_code, city, country",
+        "phone": "contact:phone=*",
+        "email": "contact:email=*",
+        "url": "contact:website=*",
         "data_source": "data_source"
         "date_modified": "Date modified"
         "Location in OSM": "??????"

@@ -44,7 +44,7 @@ other | Notes | | no
 ```json
 {
     "uuid": "uuid",
-    "upstream_id": "id",
+    "upstream_id": "id:uuid",
     "geom": ["Long", "Lat"],
     "attributes": {
         "name": "Center",

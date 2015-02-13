@@ -20,7 +20,7 @@ mandatory| Source of info | data_source	 | yes
 validation  | Healthsite Attribute | Name in source data |   To be imported?
 -------|--------|------|-----------
 core |type	|type|yes
-core |services|	...?| yes
+core |services|	amenity=baby_hatch, clinic, dentist, doctors, hospital, nursing_home, pharmacy, veterinary| yes
 core |physical_address|	housenumber, street, ward, postal_code,  city, country| yes
 core |contact_person|...? | no
 core |phone |	phone | yes

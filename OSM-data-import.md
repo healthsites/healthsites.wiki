@@ -9,7 +9,7 @@ Data import validation rules:
 # Mandatory attributes from OSM
 validation  | Name in source data | Healthsite Attribute |   To be imported?
 -------|--------|------|-----------
-mandatory| Source of info | data_source	 | yes
+mandatory| Source of info | source	 | yes
 mandatory |Date  modified|date_modified (system to generate) | yes
 mandatory|Center|name	|yes
 mandatory 	|Lat| geom|yes
@@ -48,6 +48,7 @@ other | Notes | | no
     "geom": ["Long", "Lat"],
     "attributes": {
         "name": "Center",
+        "source": "source",
         "Official Name": "registry_name",
         "Operating_Organization_Name": "operator",
         "Operating_Organization_Type values": "operator:type=",

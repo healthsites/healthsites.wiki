@@ -19,14 +19,14 @@ mandatory| Source of info | data_source	 | yes
 # Core attributes from OSM
 validation  | Healthsite Attribute | Name in source data |   To be imported?
 -------|--------|------|-----------
-core |type	|type|yes
-core |services|	amenity=baby_hatch, clinic, dentist, doctors, hospital, nursing_home, pharmacy, veterinary| yes
+core |type	|health_facility:type*|yes
+core |services|	amenity:baby_hatch, clinic, dentist, doctors, hospital, nursing_home, pharmacy, veterinary| yes
 core |physical_address|	housenumber, street, ward, postal_code,  city, country| yes
 core |contact_person|...? | no
-core |phone |	phone | yes
+core |phone |	contact:phone=* | yes
 core|mobile	|...?|yes
-core |email	|email|yes
-core |url	| ...? |yes
+core |email	| contact:email=*|yes
+core |url	| contact:website=* |yes
 
 # Other attributes from OSM
 validation | Healthsite Attribute | Name in source data |   To be imported?
@@ -34,7 +34,7 @@ validation | Healthsite Attribute | Name in source data |   To be imported?
 other |  UUID| id:uuid| yes
 other |  Official Name|  registry_name=*| yes
 other |  Operating_Organization_Name| operator=*| yes
-other |  Operating_Organization_Type values| operator:type=| yes
+other |  Operating_Organization_Type values| operator:type=*| yes
 other | Location in OSM | | no
 other | Notes | | no
 

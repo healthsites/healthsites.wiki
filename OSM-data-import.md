@@ -58,10 +58,9 @@ other | Notes | | no
         "phone": "contact:phone=*",
         "email": "contact:email=*",
         "url": "contact:website=*",
-        "data_source": "data_source"
-        "date_modified": "Date modified"
-        "Location in OSM": "??????"
-        "Notes": "??????""
+        "data_source": "data_source",
+        "date_modified": "Date modified",
+        "Notes": "description"
     }
 }
 ```

@@ -1,5 +1,5 @@
 # OSM reference
-http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags/Humanitarian_Data_Model#Health_Facility
+http://wiki.openstreetmap.org/wiki/Map_Features
 
 Data import validation rules:
 * mandatory - don't import data unless data present

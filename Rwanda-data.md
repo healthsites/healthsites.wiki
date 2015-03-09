@@ -4,6 +4,8 @@ Guinea Facilities Loading
 
 [Source data](https://sobanukirwa.rw/request/health_care_location_details_for)
 
+[Source data](https://docs.google.com/spreadsheets/d/11q2hmFxIu3x6DtVekE2NIx3MZkCIwXkeIw21jn8nw5Y/edit?usp=sharing) - Google doc
+
 # Concept Mappings
 
 Data import validation rules:

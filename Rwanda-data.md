@@ -14,7 +14,6 @@ Data import validation rules:
 
 Validation | Name in source data | Healthsite Attribute |  To be imported?
 -------|--------|------|-----------
-
 mandatory| http://moh.gov.rw | data_source	 | yes
 mandatory |Date  modified|date_modified (system to generate) | yes
 mandatory|Health Facility|name	|yes

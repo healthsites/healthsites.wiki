@@ -40,6 +40,6 @@ core |	District|physical_address| yes
 # Management Command
 
 ```bash
-scripts/manage.sh import_csv Health sbtf_guinea /home/web/data_for_import/glrlsl_guinea.tsv /home/web/data_for_import/guinea.json --tabs
+scripts/manage.sh import_csv Health foi_rwanda /home/web/data_for_import/rwanda.tsv /home/web/data_for_import/rwanda.json --tabs
 ```
 

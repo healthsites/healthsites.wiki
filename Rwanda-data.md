@@ -545,7 +545,7 @@ core |	District|physical_address| yes
     "upstream_id": "ID",
     "geom": ["Lon", "Lat"],
     "attributes": {
-        "name": "Center",
+        "name": "Health Facility",
         "physical_address": "Address",
         "http://moh.gov.rw": "Source of info"
     }
@@ -557,4 +557,3 @@ core |	District|physical_address| yes
 ```bash
 scripts/manage.sh import_csv Health foi_rwanda /home/web/data_for_import/rwanda.tsv /home/web/data_for_import/rwanda.json --tabs
 ```
-

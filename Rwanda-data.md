@@ -4,7 +4,7 @@ Guinea Facilities Loading
 
 [Source data request](https://sobanukirwa.rw/request/health_care_location_details_for)
 
-[Source data google doc]https://docs.google.com/spreadsheets/d/11q2hmFxIu3x6DtVekE2NIx3MZkCIwXkeIw21jn8nw5Y/edit#gid=1528637946) - Google doc
+[Source data google doc](https://docs.google.com/spreadsheets/d/11q2hmFxIu3x6DtVekE2NIx3MZkCIwXkeIw21jn8nw5Y/edit#gid=1528637946) - Google doc
 
 
 Invalid data rows were removed and an ID column was added since there is no upstream_id. Data after cleaning was:

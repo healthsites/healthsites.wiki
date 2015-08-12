@@ -4,7 +4,7 @@ Sierra Leone Facilities Loading
 
 [Source data](https://data.hdx.rwlabs.org/dataset/141121-sierra-leone-health-facilities)
 
-[data upload file} (https://docs.google.com/spreadsheets/d/14qL03yfvObw-ylYptrhClEDIsSyzyGWUMQPEb8OKQI0/edit?usp=sharing)
+[data upload file] (https://docs.google.com/spreadsheets/d/14qL03yfvObw-ylYptrhClEDIsSyzyGWUMQPEb8OKQI0/edit?usp=sharing)
 
 # Concept Mappings
 

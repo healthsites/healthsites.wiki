@@ -6,11 +6,6 @@ Guinea Facilities Loading
 
 [Source data google doc](https://docs.google.com/spreadsheets/d/11q2hmFxIu3x6DtVekE2NIx3MZkCIwXkeIw21jn8nw5Y/edit#gid=1528637946) - Google doc
 
-
-
-
-```
-
 # Concept Mappings
 
 Data import validation rules:
@@ -23,7 +18,7 @@ Validation | Name in source data | Healthsite Attribute |  To be imported?
 -------|--------|------|-----------
 mandatory| http://moh.gov.rw | data_source	 | yes
 mandatory |Date  modified|date_modified (system to generate) | yes
-mandatory|Health Facility|name	|yes
+mandatory | Health Facility |name	| yes
 mandatory 	|Lat| geom|yes
 mandatory  	|Lon| geom|yes
 core |	District|physical_address| yes	

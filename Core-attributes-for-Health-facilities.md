@@ -80,7 +80,7 @@ Validation | Healthsite Attribute | Name in source data  |  To be imported?
 -------|--------|------|-----------
 mandatory | geom	|Lat|yes
 mandatory  | geom	|Long|yes
-core|name|------|-----------
+mandatory|name|------|-----------
 core|nature-of-facility|core|-----------
 core|operation|------|-----------
 core|inpatient-service|------|-----------

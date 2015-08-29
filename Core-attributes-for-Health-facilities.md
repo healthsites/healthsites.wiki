@@ -77,6 +77,7 @@ Data import validation rules:
 1. Ownership: public, private not for profit, private commercial
 
 Validation | Healthsite Attribute | Name in source data  |  To be imported?
+-------|--------|------|-----------
 mandatory | geom	|Lat|yes
 mandatory  | geom	|Long|yes
 core|name|------|-----------

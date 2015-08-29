@@ -59,6 +59,12 @@ other |  | Notes| no
 
 # Potential top 10 attribute list
 
+Data import validation rules:
+* mandatory - don't import data unless data present
+* core - optional but import if available
+* other - don't import
+
+
 1. Geo localization of the facility (GPS coordinate)
 1. Name of the facility local name and in English
 1. Nature of facility: clinic without beds, clinic with beds, first referral hospital, second referral hospital or General hospital, tertiary level including University hospital
@@ -70,7 +76,16 @@ other |  | Notes| no
 1. Staff: X full time equivalent doctors and Y full time equivalent Nurse
 1. Ownership: public, private not for profit, private commercial
 
-
+Validation | Healthsite Attribute | Name in source data  |  To be imported?
+mandatory | geom	|Lat|yes
+mandatory  | geom	|Long|yes
+-------|name|------|-----------
+-------|nature-of-facility|------|-----------
+-------|operation|------|-----------
+-------|inpatient-service|------|-----------
+-------|ancillary-services|------|-----------
+-------|staff|------|-----------
+-------|ownership|------|-----------
 
 # WASH focused core attributes
 validation | Healthsite Attribute | Name in source data |   To be imported?

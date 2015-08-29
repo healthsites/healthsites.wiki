@@ -5,6 +5,7 @@ Data import validation rules:
 * other - don't import
 
 
+
 1. Geo localization of the facility (GPS coordinate)
 1. Name of the facility local name and in English
 1. Nature of facility: clinic without beds, clinic with beds, first referral hospital, second referral hospital or General hospital, tertiary level including University hospital

@@ -1,9 +1,34 @@
-# Mandatory
-
 Data import validation rules:
 * mandatory - don't import data unless data present
 * core - optional but import if available
 * other - don't import
+
+
+1. Geo localization of the facility (GPS coordinate)
+1. Name of the facility local name and in English
+1. Nature of facility: clinic without beds, clinic with beds, first referral hospital, second referral hospital or General hospital, tertiary level including University hospital
+1. Scope of service : all type of services, specialized care, general acute care, rehabilitation care, old age/hospice care.
+1. Operation : 24/24 &7/7 ; open only during business hours ; other (specify)
+1. Inpatient service: Number of full time beds, member of part time beds
+1. Ancillary services : Operating theater, laboratory, imaging equipment, intensive care unit, Emergency department
+1. Activities : medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care
+1. Staff: X full time equivalent doctors and Y full time equivalent Nurse
+1. Ownership: public, private not for profit, private commercial
+
+Validation | Healthsite Attribute | Name in source data  |  To be imported?
+-------|--------|------|-----------
+mandatory | geom	|Lat|yes
+mandatory  | geom	|Long|yes
+mandatory|name|------|-----------
+core|nature-of-facility|core|-----------
+core|operation|------|-----------
+core|inpatient-service|------|-----------
+core|ancillary-services|------|-----------
+core|staff|------|-----------
+core|ownership|------|-----------
+
+# Mandatory
+
 
 Validation | Healthsite Attribute | Name in source data  |  To be imported?
 -------|--------|------|-----------
@@ -64,29 +89,6 @@ Data import validation rules:
 * core - optional but import if available
 * other - don't import
 
-
-1. Geo localization of the facility (GPS coordinate)
-1. Name of the facility local name and in English
-1. Nature of facility: clinic without beds, clinic with beds, first referral hospital, second referral hospital or General hospital, tertiary level including University hospital
-1. Scope of service : all type of services, specialized care, general acute care, rehabilitation care, old age/hospice care.
-1. Operation : 24/24 &7/7 ; open only during business hours ; other (specify)
-1. Inpatient service: Number of full time beds, member of part time beds
-1. Ancillary services : Operating theater, laboratory, imaging equipment, intensive care unit, Emergency department
-1. Activities : medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care
-1. Staff: X full time equivalent doctors and Y full time equivalent Nurse
-1. Ownership: public, private not for profit, private commercial
-
-Validation | Healthsite Attribute | Name in source data  |  To be imported?
--------|--------|------|-----------
-mandatory | geom	|Lat|yes
-mandatory  | geom	|Long|yes
-mandatory|name|------|-----------
-core|nature-of-facility|core|-----------
-core|operation|------|-----------
-core|inpatient-service|------|-----------
-core|ancillary-services|------|-----------
-core|staff|------|-----------
-core|ownership|------|-----------
 
 # WASH focused core attributes
 validation | Healthsite Attribute | Name in source data |   To be imported?

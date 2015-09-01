@@ -38,6 +38,7 @@ mandatory |date_modified|Date_modified (system to generate) | yes
 mandatory|name	|Center|yes
 mandatory | geom	|Lat|yes
 mandatory  | geom	|Long|yes
+mandatory  | source	|------|------
 
  
 # Core

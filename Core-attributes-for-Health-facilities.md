@@ -37,8 +37,8 @@ Validation | Healthsite Attribute | Name in source data  |  To be imported?
 mandatory |date_modified|Date_modified (system to generate) | yes
 mandatory|name	|Center|yes
 mandatory | geom	|Lat|yes
-mandatory  | geom	|Long|yes
-mandatory  | source	|------|------
+mandatory  | geom	|Lon|yes
+mandatory  | source	||yes
 
  
 # Core

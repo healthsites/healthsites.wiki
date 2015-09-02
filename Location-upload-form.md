@@ -6,5 +6,5 @@
 # Update existing list of locations
 
 
-<div style="width: 480px; height: 360px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:480px; height:360px" src="https://www.lucidchart.com/documents/embeddedchart/d2fa4656-d12e-491e-8b33-f36d44c13646" id="CQ5-mhWiJdQT"></iframe></div>
+![Upload process](https://www.lucidchart.com/publicSegments/view/55e5cae6-ea20-434d-92a8-799e0a004e54/image.png)
 

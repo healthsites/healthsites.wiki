@@ -6,7 +6,7 @@ Health facilities in Nigeria
 
 [Source data](http://nmis.mdgs.gov.ng/download)
 
-[Health_Mopup_and_Baseline_NMIS_Facility](https://docs.google.com/spreadsheets/d/1x6PBuw01EMgJ9wTLCEJRvTp99bzYFmUkxoFnG6YqCpE/edit?usp=sharing)
+[Nigeria data](https://docs.google.com/spreadsheets/d/1ddTv1D39ab1QymQ9ZN8MFpgmXKTRRmDdPvMJ_Ue3HXQ/edit?usp=sharing
 
 # Concept Mappings
 
@@ -73,13 +73,16 @@ other | UNMIL Grid New | | no
 {
     "uuid": "uuid",
     "upstream_id": "facility_id",
-    "geom": ["longitude", "latitude"],
+    "geom": ["Lon", "Lat"],
     "attributes": {
         "name": "facility_name",
-        "type": "facility_type_display"
+        "physical_address": "ward",
+        "type": "facility_type_display",
+        "data_source": "data_source"
     }
 }
 ```
+
 # Management Command
 
 ```bash

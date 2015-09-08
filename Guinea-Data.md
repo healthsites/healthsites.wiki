@@ -2,7 +2,7 @@ Guinea Facilities Loading
 
 # Source
 
-[Source data](https://data.hdx.rwlabs.org/dataset/health-facilities-in-guinea-liberia-mali-and-sierra-leone)
+[Source data](https://docs.google.com/spreadsheets/d/144EopvWOxlF8paG2chUQf3PekCjU43ZTOzEh0SMibPM/edit?usp=sharing)
 
 # Concept Mappings
 
@@ -58,17 +58,17 @@ mandatory| Source of info | data_source	 | yes
 ```json
 {
     "uuid": "uuid",
-    "upstream_id": "Center ID",
-    "geom": ["Long", "Lat"],
+    "upstream_id": "ID",
+    "geom": ["Lon", "Lat"],
     "attributes": {
         "name": "Center",
-        "services": "Activity",
+        "physical_address": "Place",
         "type": "Type",
-        "physical_address": "Address",
-        "url": "Clinic Website",
-        "data_source": "Source of info"
+        "data_source": "Source"
     }
 }
+```
+
 ```
 # Management Command
 

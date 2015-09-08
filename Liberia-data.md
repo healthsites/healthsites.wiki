@@ -3,7 +3,7 @@ Liberia Facilities Loading
 # Source
 
 Health locations
-[Source data](https://data.hdx.rwlabs.org/dataset/health-facilities-liberia-oct-2014)
+[Source data](https://docs.google.com/spreadsheets/d/1V63UVFtF_V37DEcMfeAuvaASyBhagkzAFxTaNfWp7aQ/edit?usp=sharing)
 
 WASH
 [Source data](http://wash-liberia.org/data-maps/)
@@ -72,16 +72,13 @@ other | UNMIL Grid New | | no
 ```json
 {
     "uuid": "uuid",
-    "upstream_id": "Center ID",
-    "geom": ["Long", "Lat"],
+    "upstream_id": "ID",
+    "geom": ["Lon", "Lat"],
     "attributes": {
         "name": "Center",
-        "services": "Activity",
+        "physical_address": "Place",
         "type": "Type",
-        "physical_address": "Address",
-        "email": "Email",
-        "url": "Clinic Website",
-        "data_source": "Source of info"
+        "data_source": "Source"
     }
 }
 ```

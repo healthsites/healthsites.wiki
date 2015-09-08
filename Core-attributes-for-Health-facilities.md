@@ -1,10 +1,13 @@
 Data import validation rules:
 
+Data import validation rules:
 * mandatory - don't import data unless data present
 * core - optional but import if available
 * other - don't import
 
 
+# Potential top 10 attribute list
+This list was shared by the International Hospital Federation
 
 1. Geo localization of the facility (GPS coordinate)
 1. Name of the facility local name and in English
@@ -88,12 +91,7 @@ other || Adm3|no
 other |  |Location in OSM | no
 other |  | Notes| no
 
-# Potential top 10 attribute list
 
-Data import validation rules:
-* mandatory - don't import data unless data present
-* core - optional but import if available
-* other - don't import
 
 
 # WASH focused core attributes

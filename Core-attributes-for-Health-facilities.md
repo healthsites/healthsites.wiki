@@ -17,6 +17,9 @@ Data import validation rules:
 1. Staff: X full time equivalent doctors and Y full time equivalent Nurse
 1. Ownership: public, private not for profit, private commercial
 
+http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags/Humanitarian_Data_Model#Health_Facility
+
+
 Validation | Healthsite Attribute | Name in source data  |  To be imported?
 -------|--------|------|-----------
 mandatory | geom	|Lat|yes

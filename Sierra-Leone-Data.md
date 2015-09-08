@@ -2,9 +2,7 @@ Sierra Leone Facilities Loading
 
 # Source
 
-[Source data](https://data.hdx.rwlabs.org/dataset/141121-sierra-leone-health-facilities)
-
-[data upload file] (https://docs.google.com/spreadsheets/d/14qL03yfvObw-ylYptrhClEDIsSyzyGWUMQPEb8OKQI0/edit?usp=sharing)
+[Source data] (https://docs.google.com/spreadsheets/d/1smXRwgw1SfWM_GPScUOauey9aBtoOsN69NcD2Ahr1N0/edit?usp=sharing)
 
 # Concept Mappings
 
@@ -59,18 +57,16 @@ mandatory| Source of info | data_source	 | yes
 ```json
 {
     "uuid": "uuid",
-    "upstream_id": "Centre ID",
-    "geom": ["Long", "Lat"],
+    "upstream_id": "ID",
+    "geom": ["Lon", "Lat"],
     "attributes": {
         "name": "Center",
-        "services": "Activity",
+        "physical_address": "Place",
         "type": "Type",
-        "physical_address": "Address",
-        "email": "Email",
-        "url": "Clinic Website",
-        "data_source": "Source of info"
+        "data_source": "Source"
     }
 }
+
 ```
 # Management Command
 

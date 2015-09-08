@@ -1,8 +1,8 @@
 # Source
 
-[Kenya data](https://docs.google.com/spreadsheets/d/1Fk_kDY60fmNGVa_9_2gJlZBuS7qHBVJ7cvmdBLCjPeU/edit?usp=sharing)
+[Kenya data](https://docs.google.com/spreadsheets/d/1SjGGbfCI8OgIMy6nTDLs9QizXtseyTsmgDD_mt8kAMo/edit?usp=sharing)
 
-[Kenya Open data] (https://www.opendata.go.ke/view/4enn-tj9d)
+
 
 # Concept Mappings
 

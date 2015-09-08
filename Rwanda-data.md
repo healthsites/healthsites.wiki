@@ -4,7 +4,7 @@ Guinea Facilities Loading
 
 [Source data request](https://sobanukirwa.rw/request/health_care_location_details_for)
 
-[Source data google doc](https://docs.google.com/spreadsheets/d/11q2hmFxIu3x6DtVekE2NIx3MZkCIwXkeIw21jn8nw5Y/edit#gid=1528637946) - Google doc
+[Source data google doc](https://docs.google.com/spreadsheets/d/1xKj7aLejksCAQGwqFc8HFiMEC6WPqZ4ln8PlgTyHFU8/edit?usp=sharing) - Google doc
 
 # Concept Mappings
 
@@ -33,12 +33,13 @@ core |	District|physical_address| yes
     "geom": ["Lon", "Lat"],
     "attributes": {
         "name": "Health Facility",
+        "services": "Services",
         "physical_address": "Address",
-        "http://moh.gov.rw": "Source of info"
+        "data_source": "Source of info"
     }
 }
-
 ```
+
 # Management Command
 
 ```bash

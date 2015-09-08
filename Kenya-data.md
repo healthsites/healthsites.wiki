@@ -59,12 +59,12 @@ mandatory| Source of info | data_source     | yes
 {
     "uuid": "uuid",
     "upstream_id": "ID",
-    "geom": ["Geolocation"],
+    "geom": ["Lon", "Lat"],
     "attributes": {
         "name": "Facility Name",
         "type": "Facility Type NAME",
         "physical_address": "LOCATION",
-        "https://www.opendata.go.ke/view/4enn-tj9d": "Source of info"
+        "data_source": "Source of info"
     }
 }
 ```

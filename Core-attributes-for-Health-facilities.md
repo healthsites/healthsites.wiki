@@ -29,6 +29,7 @@ mandatory | geom	|Lat|yes
 mandatory  | geom	|Long|yes
 mandatory|name|------|-yes
 core|nature-of-facility|------|yes
+core|scope of service|------|yes
 core|operation|------|yes
 core|inpatient-service|------|yes
 core|ancillary-services|------|yes

@@ -23,22 +23,22 @@ This list was shared by the International Hospital Federation
 http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags/Humanitarian_Data_Model#Health_Facility
 
 
-Validation | Healthsite Attribute | Name in source data  |  To be imported?
--------|--------|------|-----------
-mandatory | geom	|Lat|yes
-mandatory  | geom	|Long|yes
-mandatory|name|------|-yes
-core|nature-of-facility|------|yes
-core|scope of service|------|yes
-core|operation|------|yes
-core|inpatient-service|------|yes
-core|ancillary-services|------|yes
-core |services|	Activity| yes
-core|staff|------|yes
-core|ownership|------|yes
-core|Public Data Source URL|------|yes
-core|Raw Data Archive URL|------|yes
-mandatory|source|------|yes
+Validation | Healthsite Attribute | Name in OSM  |  Name in source data |  To be imported?
+-------|--------|------|-----------|-----------
+mandatory | geom	||Lat|yes
+mandatory  | geom	||Long|yes
+mandatory|name||------|-yes
+core|nature-of-facility||------|yes
+core|scope of service||------|yes
+core|operation||------|yes
+core|inpatient-service||------|yes
+core|ancillary-services||------|yes
+core |services|| Activity| yes
+core|staff||------|yes
+core|ownership||------|yes
+core|Public Data Source URL||------|yes
+core|Raw Data Archive URL||------|yes
+mandatory|source||------|yes
 
 # Mandatory
 

@@ -34,6 +34,7 @@ core|inpatient-service|core|-----------
 core|ancillary-services|core|-----------
 core|staff|core|-----------
 core|ownership|core|-----------
+mandatory|ownership|core|-----------
 
 # Mandatory
 

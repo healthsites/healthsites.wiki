@@ -29,11 +29,11 @@ mandatory | geom	|Lat|yes
 mandatory  | geom	|Long|yes
 mandatory|name|------|-----------
 core|nature-of-facility|core|-----------
-core|operation|------|-----------
-core|inpatient-service|------|-----------
-core|ancillary-services|------|-----------
-core|staff|------|-----------
-core|ownership|------|-----------
+core|operation|core|-----------
+core|inpatient-service|core|-----------
+core|ancillary-services|core|-----------
+core|staff|core|-----------
+core|ownership|core|-----------
 
 # Mandatory
 

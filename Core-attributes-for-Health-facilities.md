@@ -27,14 +27,15 @@ Validation | Healthsite Attribute | Name in source data  |  To be imported?
 -------|--------|------|-----------
 mandatory | geom	|Lat|yes
 mandatory  | geom	|Long|yes
-mandatory|name|------|-----------
-core|nature-of-facility|core|-----------
-core|operation|core|-----------
-core|inpatient-service|core|-----------
-core|ancillary-services|core|-----------
-core|staff|core|-----------
-core|ownership|core|-----------
-mandatory|ownership|core|-----------
+mandatory|name|------|-yes
+core|nature-of-facility|------|yes
+core|operation|------|yes
+core|inpatient-service|------|yes
+core|ancillary-services|------|yes
+core |services|	Activity| yes
+core|staff|------|yes
+core|ownership|------|yes
+mandatory|source|------|yes
 
 # Mandatory
 
@@ -59,6 +60,12 @@ core |phone |	Phone_Fax | yes
 core|mobile	|mobile|yes
 core |email	|Email|yes
 core |url	| Clinic Website |yes
+core|nature-of-facility|------|yes
+core|operation|------|yes
+core|inpatient-service|------|yes
+core|ancillary-services|------|yes
+core|staff|------|yes
+core|ownership|------|yes
 
 
 # Other

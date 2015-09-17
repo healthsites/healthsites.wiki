@@ -42,7 +42,7 @@ mandatory|source|------|yes
 
 Validation | Healthsite Attribute | Name in source data  |  To be imported?
 -------|--------|------|-----------
-mandatory |date_modified|Date_modified (system to generate) | yes
+mandatory |date_modified|Date_modified (system to generate) | NA
 mandatory|name	|Center|yes
 mandatory | geom	|Lat|yes
 mandatory  | geom	|Lon|yes

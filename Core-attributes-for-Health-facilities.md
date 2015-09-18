@@ -49,19 +49,17 @@ mandatory|source||------|yes
         "physical_address": "Address1",
         "type": "OrganisationType",
         "phone": "Phone",
-        "data_source": "Source"
-
-
-        "scope-of-service": "scope-of-service"
-        "operation": "operation"
-        "inpatient-service": "inpatient-service"
-        "ancillary-services": "ancillary-services"
-        "services": "services"
-        "staff": "staff"
-        "ownership": "ownership"
-        "public-data-source-URL": "public-data-source-URL"
+        "data_source": "Source",
+        "scope-of-service": "scope-of-service",
+        "operation": "operation",
+        "inpatient-service": "inpatient-service",
+        "ancillary-services": "ancillary-services",
+        "services": "services",
+        "staff": "staff",
+        "ownership": "ownership",
+        "public-data-source-URL": "public-data-source-URL",
         "raw-data-archive-URL": "raw-data-archive-URL"
-        "source": "source"
+        "source": "source",
 
     }
 }

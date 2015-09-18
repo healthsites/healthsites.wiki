@@ -46,11 +46,12 @@ mandatory|source||------|yes
     "upstream_id": "OrganisationID",
     "geom": ["Longitude", "Latitude"],
     "attributes": {
-        "name": "nature-of-facility",
+        "name": "name",
         "physical_address": "Address1",
         "type": "OrganisationType",
         "phone": "Phone",
         "data_source": "Source",
+        "nature-of-facility": "nature-of-facility",
         "scope-of-service": "scope-of-service",
         "operation": "operation",
         "inpatient-service": "inpatient-service",

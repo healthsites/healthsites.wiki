@@ -40,6 +40,7 @@ core|public-data-source-URL||------|yes
 core|raw-data-archive-URL||------|yes
 mandatory|source||------|yes
 
+```json
 {
     "uuid": "uuid",
     "upstream_id": "OrganisationID",
@@ -63,6 +64,7 @@ mandatory|source||------|yes
 
     }
 }
+```
 
 # Mandatory
 

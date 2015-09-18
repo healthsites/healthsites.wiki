@@ -20,8 +20,6 @@ This list was shared by the International Hospital Federation
 1. Staff: X full time equivalent doctors and Y full time equivalent Nurse
 1. Ownership: public, private not for profit, private commercial
 
-http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags/Humanitarian_Data_Model#Health_Facility
-
 
 Validation | Healthsite Attribute | Name in OSM  |  Name in source data |  To be imported?
 -------|--------|------|-----------|-----------
@@ -39,6 +37,8 @@ core|ownership||------|yes
 core|public-data-source-URL||------|yes
 core|raw-data-archive-URL||------|yes
 mandatory|source||------|yes
+
+# Import script
 
 ```json
 {
@@ -66,6 +66,8 @@ mandatory|source||------|yes
     }
 }
 ```
+
+[Humanitarian OSM Tags/Humanitarian Data Model](http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags/Humanitarian_Data_Model#Health_Facility)
 
 # Mandatory
 

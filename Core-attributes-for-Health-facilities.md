@@ -29,15 +29,15 @@ mandatory | geom	||Lat|yes
 mandatory  | geom	||Long|yes
 mandatory|name||------|-yes
 core|nature-of-facility||------|yes
-core|scope of service||------|yes
+core|scope-of-service||------|yes
 core|operation||------|yes
 core|inpatient-service||------|yes
 core|ancillary-services||------|yes
 core |services|| Activity| yes
 core|staff||------|yes
 core|ownership||------|yes
-core|Public Data Source URL||------|yes
-core|Raw Data Archive URL||------|yes
+core|public-data-source-URL||------|yes
+core|raw-data-archive-URL||------|yes
 mandatory|source||------|yes
 
 # Mandatory

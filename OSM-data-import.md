@@ -34,7 +34,7 @@ core|scope-of-service||------|yes
 core|operation||------|yes
 core|inpatient-service|health_facility:bed=*|------|yes
 core|ancillary-services||------|yes
-core |services|| Activity| yes
+core |services|amenity:Hospital, Doctors, Dentist, Pharmacy, Health clinic| Activity| yes
 core|staff||------|yes
 core|ownership||------|yes
 core|public-data-source-URL||------|yes

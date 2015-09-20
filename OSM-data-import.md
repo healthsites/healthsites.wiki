@@ -60,7 +60,7 @@ mandatory|source||------|yes
         "operation": "operation",
         "inpatient-service": "health_facility:bed=*",
         "ancillary-services": "ancillary-services",
-        "services": "services",
+        "services": "amenity:Hospital, Doctors, Dentist, Pharmacy, Health clinic",
         "staff": "staff",
         "ownership": "ownership",
         "public-data-source-URL": "contact:website=*",

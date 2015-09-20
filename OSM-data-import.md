@@ -42,19 +42,19 @@ mandatory|source||------|yes
 
 ```json
 {
-    "uuid": "uuid",
+    "uuid": "id:uuid=*",
     "upstream_id": "OrganisationID",
     "geom": ["Longitude", "Latitude"],
     "attributes": {
-        "name": "name",
+        "name": "name=*",
         "physical_address": "Address1",
-        "type": "OrganisationType",
+        "type": "health_facility:type=*",
         "phone": "Phone",
         "data_source": "Source",
         "nature-of-facility": "nature-of-facility",
         "scope-of-service": "scope-of-service",
         "operation": "operation",
-        "inpatient-service": "inpatient-service",
+        "inpatient-service": "health_facility:bed=*",
         "ancillary-services": "ancillary-services",
         "services": "services",
         "staff": "staff",

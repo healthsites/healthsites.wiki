@@ -6,7 +6,7 @@ Data import validation rules:
 * core - optional but import if available
 * other - don't import
 
-# Potential top 10 attribute list
+# Updated attribute list based on IHF recommendations
 This list was shared by the International Hospital Federation
 
 1. Geo localization of the facility (GPS coordinate)

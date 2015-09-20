@@ -47,7 +47,7 @@ mandatory|source||------|yes
     "geom": ["Longitude", "Latitude"],
     "attributes": {
         "name": "name=*",
-        "physical_address": "Address1",
+        "physical_address": "addr:housenumber, housename, street, place, postcode, city, country, street, ward, postal_code, city, country",
         "type": "health_facility:type=*",
         "phone": "Phone",
         "data_source": "Source",
@@ -59,7 +59,7 @@ mandatory|source||------|yes
         "services": "services",
         "staff": "staff",
         "ownership": "ownership",
-        "public-data-source-URL": "public-data-source-URL",
+        "public-data-source-URL": "contact:website=*",
         "raw-data-archive-URL": "raw-data-archive-URL"
         "source": "source",
 

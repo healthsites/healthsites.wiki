@@ -23,15 +23,14 @@ This list was shared by the International Hospital Federation
 1. raw-data-archive-URL: a link to the raw data file (.csv ect)
 1. Source: name of the organisation supplying the data
 
-Validation | Healthsite Attribute | Name in OSM  |  Name in source data |  To be imported?
--------|--------|------|-----------|-----------
 mandatory | geom	||Lat|yes
 mandatory  | geom	||Long|yes
 mandatory|name||------|-yes
+core |physical_address|	 addr:housenumber, housename, street, place, postcode, city, country, street, ward, postal_code, city, country|------|yes
 core|nature-of-facility||------|yes
 core|scope-of-service||------|yes
 core|operation||------|yes
-core|inpatient-service||------|yes
+core|inpatient-service|health_facility:bed=*|------|yes
 core|ancillary-services||------|yes
 core |services|| Activity| yes
 core|staff||------|yes
@@ -39,6 +38,7 @@ core|ownership||------|yes
 core|public-data-source-URL||------|yes
 core|raw-data-archive-URL||------|yes
 mandatory|source||------|yes
+
 
 # Import script
 

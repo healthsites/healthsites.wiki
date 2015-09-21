@@ -64,7 +64,7 @@ mandatory|source||------|yes
         "staff": "staff",
         "ownership": "ownership",
         "public-data-source-URL": "contact:website=*",
-        "raw-data-archive-URL": "raw-data-archive-URL"
+        "raw-data-archive-URL": "raw-data-archive-URL",
         "source": "source",
 
     }

@@ -6,7 +6,7 @@
    1. Organisation name: the name of your organisation.
    2. JSON Concept mapping: A json file that contains json mapping for your data.
    3. CSV data: The localities data in csv (comma separated value) format. Currently we only accept `comma` as separator. It must be less than 10MB.
-   4. Data loader mode: Define the data loader's behaviour. See detailed explanation below.
+   4. Data loader mode: Define the data loader's behaviour. See the difference for both mode in [Data Loader](https://github.com/konektaz/healthsites/wiki/Data-Loader#data-loader-mode) section.
 4. Click `Submit` button.
 
 If you successfully upload your data, you will get success message. The data has **not** been loaded to the site yet. The site will load the data in the background. It will send email to `mark.herringer@gmail.com` and `ismail@kartoza.com`. We use these email address since currently the user doesn't have email field. We will send the email to the user who load the data after we add email field in user's attribute.

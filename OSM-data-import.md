@@ -1,3 +1,5 @@
+See [Core attributes page](Core-attributes-for-Health-facilities)
+
 # OSM reference
 http://wiki.openstreetmap.org/wiki/Map_Features
 

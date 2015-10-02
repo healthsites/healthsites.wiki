@@ -5,9 +5,9 @@ The idea is to publish a mobile site that has the location data available in Syr
 http://www.konekta.info/mobile/
 
 ## Work required:
-*Get good data
-*Translate copy
-*Re-purpose existing mobile site
+* Get good data
+* Translate copy
+* Re-purpose existing mobile site
 
 ## Assumptions:
 

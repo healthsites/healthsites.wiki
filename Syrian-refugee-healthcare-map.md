@@ -4,6 +4,10 @@ With the events of the Syrian refugee crisis unfolding in front of us we could o
 The idea is to publish a mobile site that has the location data available in Syrian and all the relevant languages. The service would be similar to what we've already developed for konektaz:
 http://www.konekta.info/mobile/
 
+# Chatspace
+
+https://gitter.im/konektaz/healthsites
+
 ## Work required:
 * Get good data
 * Translate copy

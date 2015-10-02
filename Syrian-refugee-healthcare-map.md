@@ -1,7 +1,7 @@
 # About
-With the events of the Syrian refugee crisis unfolding in front of us we could offer a service to assist these people in getting access to healthcare along the route.
+With the events of the Syrian refugee crisis unfolding in front of us we could offer a service to provide access to healthcare along the route.
 
-The idea is to publish a mobile site that has the location data available in Syrian and all the relevant languages. The service would be similar to what we've already developed for konektaz:
+The idea is to publish a mobile site that has the health care location data available in Syrian and other languages. The service would be similar to what we've already developed for konektaz:
 http://www.konekta.info/mobile/
 
 # Chatspace

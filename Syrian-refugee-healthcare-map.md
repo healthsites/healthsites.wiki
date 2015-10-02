@@ -9,9 +9,9 @@ http://www.konekta.info/mobile/
 https://gitter.im/konektaz/healthsites
 
 ## Work required:
-* Get good data
-* Translate copy
-* Re-purpose existing mobile site
+* [Get good data](https://github.com/konektaz/healthsites/issues/237)
+* [Translate copy](https://github.com/konektaz/healthsites/issues/238)
+* [Re-purpose existing mobile site](https://github.com/konektaz/healthsites/issues/236)
 
 ## Assumptions:
 

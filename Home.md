@@ -1,6 +1,6 @@
 Healthsites is a framework for capturing, publishing and sharing critical health and sanitation related data to help make these facilities more accessible and relevant to the communities they serve. Our framework does not limit our endeavours to these domains and in the future we plan to support additional domains where it is helpful in humanitarian work.
 
-![An early prototype showing clustering of health clinics in Guinea](https://s3-eu-west-1.amazonaws.com/uploads-eu.hipchat.com/35909/249331/9oMoz6d6Syeqi3i/Selection_003.png)
+![Healthsites context](https://flic.kr/p/zkwWiY)
 
 # Overview
 

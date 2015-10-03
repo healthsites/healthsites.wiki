@@ -1,6 +1,13 @@
 Healthsites is a framework for capturing, publishing and sharing critical health and sanitation related data to help make these facilities more accessible and relevant to the communities they serve. Our framework does not limit our endeavours to these domains and in the future we plan to support additional domains where it is helpful in humanitarian work.
 
+# Context diagram
+
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/rainbowcountry/21880822826/in/album-72157646698692553/" title="healthsites-context"><img src="https://farm1.staticflickr.com/698/21880822826_9591e56177_z.jpg" width="640" height="556" alt="healthsites-context"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+## In scope development
+
+Currently we are working towards the development of the following functionality:
+
 
 # Overview
 

@@ -13,6 +13,27 @@ Currently we are working towards the development of the following functionality:
 
 For an overview of this project see this [Presentation](https://docs.google.com/a/kartoza.com/presentation/d/1k28qBQvidXUA7tyst2JvJ-zNsw_TB7huNcABq6ohCT8/edit#slide=id.g4df62a017_05)
 
+# In scope development
+
+## Template update
+
+## Location upload tool
+Government Health Ministries and health care organizations who wish to make their facilities available under an open data license will be able to upload health care locations to healthsites.io The tool will allow the user to check the upload and perform trial uploads before proceeding.
+
+## Location Validation Framework
+We will use a reputation system where each healthsite is awarded points that speak to the credibility of the data at that healthsite.
+
+Points are awarded based on interactions with the site, and lost when no interactions occur. For example if 100 people validate a site as being correct over a year, we will score the data highly. If nobody validates a site over a time period, it may lose credibility points. Validators will be pluggable and we invite software developers to create new validators.
+
+## Exporter
+Organizations wishing to download data will be able to do this in accessible formats such as GEOJSON, SHP, CSV 
+
+API
+Developers wishing to include healthsites.io data in their application will be able to make use of the API and associated documentation to do so.
+
+Synchronise with OpenStreetMap (OSM)
+The data curated on healthsites.io will be sychronised with OpenStreetMap. The Healthsites data curation process will improve the quality of health care location data and feed this impoved data back into OpenStreetMap. This will be the healthsite value add to the health location data lifecycle. 
+
 # Data model
 
 We use a key value store to provide a conceptual model like this (subject to revision):

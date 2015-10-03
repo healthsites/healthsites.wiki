@@ -28,10 +28,10 @@ Points are awarded based on interactions with the site, and lost when no interac
 ## Exporter
 Organizations wishing to download data will be able to do this in accessible formats such as GEOJSON, SHP, CSV 
 
-API
+## API
 Developers wishing to include healthsites.io data in their application will be able to make use of the API and associated documentation to do so.
 
-Synchronise with OpenStreetMap (OSM)
+## Synchronise with OpenStreetMap (OSM)
 The data curated on healthsites.io will be sychronised with OpenStreetMap. The Healthsites data curation process will improve the quality of health care location data and feed this impoved data back into OpenStreetMap. This will be the healthsite value add to the health location data lifecycle. 
 
 # Data model

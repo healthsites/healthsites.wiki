@@ -30,6 +30,7 @@ Validation | Healthsite Attribute | Name in OSM
 mandatory | geom	|
 mandatory  | geom	|
 mandatory|name|
+mandatory|source|
 core |physical_address|	 addr:housenumber, housename, street, place, postcode, city, country, street, ward, postal_code, city, country
 core|nature-of-facility|
 core |type	|
@@ -42,7 +43,7 @@ core|staff|
 core|ownership|
 core|public-data-source-URL|
 core|raw-data-archive-URL|
-mandatory|source|
+
 
 
 # Import script

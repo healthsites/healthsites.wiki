@@ -27,8 +27,8 @@ This list was shared by the International Hospital Federation
 
 Validation | Healthsite Attribute | Name in OSM  
 -------|--------|------
-mandatory | geom	|
-mandatory  | geom	|
+mandatory |date_modified
+mandatory | geom	(Lat/Long)
 mandatory|name|
 mandatory|source|
 core |physical_address|	 addr:housenumber, housename, street, place, postcode, city, country, street, ward, postal_code, city, country

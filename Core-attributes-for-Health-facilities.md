@@ -1,15 +1,10 @@
 Data import validation rules:
 
-Data import validation rules:
 * mandatory - don't import data unless data present
 * core - optional but import if available
 * other - don't import
 
-
-
-
 # Mandatory
-
 
 Validation | Healthsite Attribute 
 -------|--------
@@ -68,5 +63,3 @@ other | Place
 other | Adm3
 other |  Location in OSM
 other |   Notes
-
-

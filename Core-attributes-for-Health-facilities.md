@@ -15,8 +15,7 @@ Validation | Healthsite Attribute
 -------|--------
 mandatory |date_modified
 mandatory|name	
-mandatory | geom	
-mandatory  | geom	
+mandatory | geom	(Lat/Long)
 mandatory  | source	
 
  
@@ -26,7 +25,6 @@ validation  | Healthsite Attribute
 core |type	
 core |services
 core |physical_address
-
 core|nature-of-facility
 core|operation
 core|inpatient-service
@@ -52,10 +50,10 @@ other |Org
 other |Capacity (N) 
 other |Equipment (R.A.G) 
 other | Staff (N)
-other |Doctors |no
-other | Nurses|no
-other | Isolation Facility|no
-other | PPE|no
+other |Doctors 
+other | Nurses
+other | Isolation Facility
+other | PPE
 other | Burial Site
 other |Water 
 other |Power 

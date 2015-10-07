@@ -32,6 +32,7 @@ mandatory  | geom	||Long|yes
 mandatory|name||------|-yes
 core |physical_address|	 addr:housenumber, housename, street, place, postcode, city, country, street, ward, postal_code, city, country|------|yes
 core|nature-of-facility||------|yes
+core |type	||------|yes
 core|scope-of-service||------|yes
 core|operation||------|yes
 core|inpatient-service|health_facility:bed=*|------|yes

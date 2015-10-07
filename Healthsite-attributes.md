@@ -17,15 +17,19 @@ mandatory  | source
 # Core
 validation  | Healthsite Attribute 
 -------|--------
-core |type	
-core |services
 core |physical_address
 core|nature-of-facility
+core |type	
+core|scope-of-service
 core|operation
 core|inpatient-service
 core|ancillary-services
+core |services
 core|staff
 core|ownership
+core|public-data-source-URL
+core|raw-data-archive-URL
+
 
 
 # Other

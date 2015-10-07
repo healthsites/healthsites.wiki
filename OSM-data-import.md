@@ -52,14 +52,14 @@ core|raw-data-archive-URL|
 {
     "uuid": "id:uuid=*",
     "upstream_id": "OrganisationID",
+    "date_modified": "date_modified",
     "geom": ["Longitude", "Latitude"],
     "attributes": {
         "name": "name=*",
+        "source": "source",
         "physical_address": "addr:housenumber, housename, street, place, postcode, city, country, street, ward, postal_code, city, country",
-        "type": "health_facility:type=*",
-        "phone": "Phone",
-        "data_source": "Source",
         "nature-of-facility": "nature-of-facility",
+        "type": "health_facility:type=*",
         "scope-of-service": "scope-of-service",
         "operation": "operation",
         "inpatient-service": "health_facility:bed=*",
@@ -69,7 +69,6 @@ core|raw-data-archive-URL|
         "ownership": "ownership",
         "public-data-source-URL": "contact:website=*",
         "raw-data-archive-URL": "raw-data-archive-URL",
-        "source": "source",
 
     }
 }

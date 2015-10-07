@@ -32,8 +32,7 @@ mandatory | geom	(Lat/Long)
 mandatory|name|
 mandatory|source|
 core |physical_address|	 addr:housenumber, housename, street, place, postcode, city, country, street, ward, postal_code, city, country
-core|nature-of-facility|
-core |type	|
+core|nature-of-facility / type |
 core|scope-of-service|
 core|operation|
 core|inpatient-service|health_facility:bed=*

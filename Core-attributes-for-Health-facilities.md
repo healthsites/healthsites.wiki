@@ -11,63 +11,63 @@ Data import validation rules:
 # Mandatory
 
 
-Validation | Healthsite Attribute | Name in source data  |  To be imported?
--------|--------|------|-----------
-mandatory |date_modified|Date_modified (system to generate) | NA
-mandatory|name	|Center|yes
-mandatory | geom	|Lat|yes
-mandatory  | geom	|Lon|yes
-mandatory  | source	||yes
+Validation | Healthsite Attribute 
+-------|--------
+mandatory |date_modified
+mandatory|name	
+mandatory | geom	
+mandatory  | geom	
+mandatory  | source	
 
  
 # Core
-validation  | Healthsite Attribute | Name in source data |   To be imported?
--------|--------|------|-----------
-core |type	|Type|yes
-core |services|	Activity| yes
-core |physical_address|	Address| yes
-core |contact_person| | no
-core |phone |	Phone_Fax | yes
-core|mobile	|mobile|yes
-core |email	|Email|yes
-core |url	| Clinic Website |yes
-core|nature-of-facility|------|yes
-core|operation|------|yes
-core|inpatient-service|------|yes
-core|ancillary-services|------|yes
-core|staff|------|yes
-core|ownership|------|yes
+validation  | Healthsite Attribute 
+-------|--------
+core |type	
+core |services
+core |physical_address
+core |contact_person
+core |phone 
+core|mobile	
+core |email	
+core |url	
+core|nature-of-facility
+core|operation
+core|inpatient-service
+core|ancillary-services
+core|staff
+core|ownership
 
 
 # Other
-validation | Healthsite Attribute | Name in source data |   To be imported?
--------|--------|------|-----------
-other |  | country| no
-other |  |Status| no
-other | | Verified| no
-other |date | Date entered| no
-other || Centre ID| no
-other ||Org| no
-other ||Capacity (N) |no
-other ||Equipment (R.A.G) |no
-other || Staff (N)|no
-other ||Doctors |no
-other || Nurses|no
-other || Isolation Facility|no
-other || PPE|no
-other || Burial Site|no
-other ||Water |no
-other ||Power |no
-other ||Comm. |no
-other ||Date open |no
-other ||Date closed |no
-other ||Province |no
-other ||Adm1 ID |no
-other ||District |no
-other ||Adm2 ID |no
-other || Place|no
-other || Adm3|no
-other |  |Location in OSM | no
-other |  | Notes| no
+validation | Healthsite Attribute 
+-------|--------
+other |  country
+other |  Status
+other | Verified
+other |Date entered
+other |Centre ID
+other |Org
+other |Capacity (N) 
+other |Equipment (R.A.G) 
+other | Staff (N)
+other |Doctors |no
+other | Nurses|no
+other | Isolation Facility|no
+other | PPE|no
+other | Burial Site
+other |Water 
+other |Power 
+other |Comm. 
+other |Date open 
+other |Date closed 
+other |Province 
+other |Adm1 ID 
+other |District 
+other |Adm2 ID 
+other | Place
+other | Adm3
+other |  Location in OSM
+other |   Notes
 
 

@@ -26,11 +26,7 @@ validation  | Healthsite Attribute
 core |type	
 core |services
 core |physical_address
-core |contact_person
-core |phone 
-core|mobile	
-core |email	
-core |url	
+
 core|nature-of-facility
 core|operation
 core|inpatient-service
@@ -42,6 +38,11 @@ core|ownership
 # Other
 validation | Healthsite Attribute 
 -------|--------
+other |contact_person
+other |phone 
+other|mobile	
+other|email	
+other |url	
 other |  country
 other |  Status
 other | Verified

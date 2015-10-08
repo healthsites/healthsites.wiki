@@ -25,6 +25,8 @@ This list was shared by the International Hospital Federation
 1. raw-data-archive-URL: a link to the raw data file (.csv ect)
 1. Source: name of the organisation supplying the data
 
+https://redpen.io/oq65d9a04ff21d2111
+
 Validation | Healthsite Attribute | Name in OSM  
 -------|--------|------
 mandatory |date_modified

@@ -4,10 +4,10 @@
 ## Upload report
 
 Details:
-*Uploader mark
-*Data Loading mode Replace Data
-*Uploaded on 2015-10-14 17:23:29.256072+00:00
-*Finished loading on None
+* Uploader mark
+* Data Loading mode Replace Data
+* Uploaded on 2015-10-14 17:23:29.256072+00:00
+* Finished loading on None
 
 *Report
 

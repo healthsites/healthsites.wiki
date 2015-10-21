@@ -13,9 +13,9 @@ Report
 1. Number of created locality is 149.
 2. Number of duplicated locality is 0.
 3. Number of modified locality is 0.
-4. Number of skipped locality is 0.
+4. Number of skipped locality is 0.```
 
-```
+
 
 * Export options
 

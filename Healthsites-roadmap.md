@@ -3,18 +3,18 @@
 
 ## Upload report
 
-`Details:`
-`Uploader mark`
-`Data Loading mode Replace Data`
-`Uploaded on 2015-10-14 17:23:29.256072+00:00`
-`Finished loading on None`
+-Details:
+-Uploader mark
+-Data Loading mode Replace Data
+-Uploaded on 2015-10-14 17:23:29.256072+00:00
+-Finished loading on None
 
-`Report`
+*Report
 
-`1. Number of created locality is 149.`
-`2. Number of duplicated locality is 0.`
-`3. Number of modified locality is 0.`
-`4. Number of skipped locality is 0.`
+-1. Number of created locality is 149.
+-2. Number of duplicated locality is 0.
+-3. Number of modified locality is 0.
+-4. Number of skipped locality is 0.
 
 
 

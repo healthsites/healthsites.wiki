@@ -1,6 +1,6 @@
 # Healthsites roadmap
 
-These are the major milestones planned for healthsites. The user stories are available [here](https://github.com/healthsites/healthsites/issues)
+These are the major milestones planned for healthsites. The user stories are [here](https://github.com/healthsites/healthsites/issues)
 
 * [Upload tool](https://github.com/healthsites/healthsites/issues/191)
 

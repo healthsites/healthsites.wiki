@@ -9,7 +9,6 @@ Details:
 * Uploaded on 2015-10-14 17:23:29.256072+00:00
 * Finished loading on None
 
-*Report
 
 1. Number of created locality is 149.
 2. Number of duplicated locality is 0.

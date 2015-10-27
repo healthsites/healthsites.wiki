@@ -3,56 +3,6 @@
 [Kenya data](https://docs.google.com/spreadsheets/d/1SjGGbfCI8OgIMy6nTDLs9QizXtseyTsmgDD_mt8kAMo/edit?usp=sharing)
 
 
-
-# Concept Mappings
-
-Data import validation rules:
-
-* mandatory - don't import data unless data present
-* core - optional but import if available
-* other - don't import
-
-Validation | Name in source data | Healthsite Attribute |  To be imported?
--------|--------|------|-----------
-other | Country | | no
-other | Status | | no
-other |Verified | | no
-other | Date| date_entered | no    
-mandatory |Date  modified|date_modified (system to generate) | yes
-other |Centre ID| upstream_id | yes    
-mandatory|Facility Name|name    |yes    
-core |Facility Type NAME    |type|yes    
-core |    ...| services| no   
-other |Org| | no    
-other |Capacity (N)| |no
-other |Equipment (R.A.G)| |no    
-other |Staff (N)| |no
-other |Doctors| |no
-other |Nurses| |no    
-other |Isolation Facility| |no
-other |PPE| |no
-other |Burial Site| |no    
-other |Water| |no
-other |Power| |no
-other |Comm.| |no    
-other |Date open| |no
-other |Date closed| |no    
-other |Region    | |no
-other |Adm1 ID| |no    
-other |Prefecture| |no    
-other |Adm2 ID| |no    
-other |Sous Prefecture    | |no
-other |Adm3 ID    | |no
-other |Place    | |no    
-mandatory     |Geolocation| geom|yes
-mandatory      |Geolocation| geom|yes    
-core |    LOCATION|physical_address| yes    
-core | ...|url     |no
-other | Location in OSM | | no    
-other | Notes | | no    
-mandatory| Source of info | data_source     | yes
-
-
 # Mapping JSON
 
 ```json
@@ -68,8 +18,13 @@ mandatory| Source of info | data_source     | yes
     }
 }
 ```
-# Management Command
+# Import status
 
-```bash
+* **Imported needs QA** - the data has been loaded but someone needs to check it
 
-```
+## Status options
+
+* **Under review** - the data is being reviewed
+* **Imported needs QA** - the data has been loaded but someone needs to check it
+* **Import completed** - all done here Bruce!
+* **Needs update** - there have been updates / improvements to the upstream dataset, so it should be re-imported

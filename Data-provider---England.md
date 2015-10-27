@@ -20,6 +20,10 @@ http://data.gov.uk/
 }
 ```
 
+# Import status
+
+* **Imported needs QA** - the data has been loaded but someone needs to check it
+
 
 * **Under review** - the data is being reviewed
 * **Imported needs QA** - the data has been loaded but someone needs to check it

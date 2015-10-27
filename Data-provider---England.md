@@ -19,3 +19,9 @@ http://data.gov.uk/
     }
 }
 ```
+
+
+* **Under review** - the data is being reviewed
+* **Imported needs QA** - the data has been loaded but someone needs to check it
+* **Import completed** - all done here Bruce!
+* **Needs update** - there have been updates / improvements to the upstream dataset, so it should be re-imported

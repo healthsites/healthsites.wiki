@@ -16,7 +16,6 @@ Source | Status | Import Page
 Rwanda| Imported | [Rwanda](Rwanda-data)
 
 
-# Domain: Sanitation
 
 Source | Status
 -------|--------

@@ -12,5 +12,3 @@
 * **Clean simple design:** We want to build a tool that is highly accessible for users and developers with a zen like minimalism, narrowly focussed on implementing our vision.
 * **Standards compliant:** 
 
-# Roadmap
-Health care location validation framework

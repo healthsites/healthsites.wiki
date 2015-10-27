@@ -6,24 +6,6 @@ Guinea Facilities Loading
 
 [Source data google doc](https://docs.google.com/spreadsheets/d/1xKj7aLejksCAQGwqFc8HFiMEC6WPqZ4ln8PlgTyHFU8/edit?usp=sharing) - Google doc
 
-# Concept Mappings
-
-Data import validation rules:
-
-* mandatory - don't import data unless data present
-* core - optional but import if available
-* other - don't import
-
-Validation | Name in source data | Healthsite Attribute |  To be imported?
--------|--------|------|-----------
-mandatory| http://moh.gov.rw | data_source	 | yes
-mandatory |Date  modified|date_modified (system to generate) | yes
-mandatory | Health Facility |name	| yes
-mandatory 	|Lat| geom|yes
-mandatory  	|Lon| geom|yes
-core |	District|physical_address| yes	
-
-
 # Mapping JSON 
 
 ```json
@@ -40,8 +22,14 @@ core |	District|physical_address| yes
 }
 ```
 
-# Management Command
+# Import status
 
-```bash
-scripts/manage.sh import_csv Health foi_rwanda /home/web/data_for_import/rwanda.tsv /home/web/data_for_import/rwanda.json --tabs
+* **Imported needs QA** - the data has been loaded but someone needs to check it
+
+## Status options
+
+* **Under review** - the data is being reviewed
+* **Imported needs QA** - the data has been loaded but someone needs to check it
+* **Import completed** - all done here Bruce!
+* **Needs update** - there have been updates / improvements to the upstream dataset, so it should be re-imported
 ```

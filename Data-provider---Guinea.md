@@ -69,10 +69,14 @@ mandatory| Source of info | data_source	 | yes
 }
 ```
 
-```
-# Management Command
+# Import status
 
-```bash
-scripts/manage.sh import_csv Health sbtf_guinea /home/web/data_for_import/glrlsl_guinea.tsv /home/web/data_for_import/guinea.json --tabs
-```
+* **Imported needs QA** - the data has been loaded but someone needs to check it
+
+## Status options
+
+* **Under review** - the data is being reviewed
+* **Imported needs QA** - the data has been loaded but someone needs to check it
+* **Import completed** - all done here Bruce!
+* **Needs update** - there have been updates / improvements to the upstream dataset, so it should be re-imported
 

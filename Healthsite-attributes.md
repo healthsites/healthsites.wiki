@@ -19,7 +19,6 @@ validation  | Healthsite Attribute
 -------|--------
 core |physical_address
 core|nature-of-facility
-core |type	
 core|scope-of-service
 core|operation
 core|inpatient-service

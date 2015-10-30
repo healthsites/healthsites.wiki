@@ -29,6 +29,12 @@ core|ownership| public, private not for profit, private commercial
 core|public-data-source-URL| the website of the organisation supplying the data
 core|raw-data-archive-URL| a link to the raw data file (.csv ect)
 
+
+1 - The Physical address was not requested in the IHF attribute list
+2 - [operation](https://github.com/healthsites/healthsites/issues/263)
+3 - [inpatient service](https://github.com/healthsites/healthsites/issues/264)
+4 - [staff](https://github.com/healthsites/healthsites/issues/265)
+
 ## Updated attribute list based on IHF recommendations
 This list was shared by the International Hospital Federation
 

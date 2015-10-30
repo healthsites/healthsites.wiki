@@ -17,14 +17,14 @@ mandatory  | source |	name of the organisation supplying the data
 # Core
 validation  | Healthsite Attribute | value
 -------|--------| -----------------
-*core |physical_address|
+core |physical_address (1)|
 core|nature-of-facility| clinic without beds, clinic with beds, first referral hospital, second referral hospital or General hospital, tertiary level including University hospital
 core|scope-of-service| all type of services, specialized care, general acute care, rehabilitation care, old age/hospice care.
-core|operation| 24/24 &7/7 ; open only during business hours ; other (specify)
-core|inpatient-service| Number of full time beds, number of part time beds
+core|operation (2) | 24/24 &7/7 ; open only during business hours ; other (specify)
+core|inpatient-service (3)| Number of full time beds, number of part time beds
 core|ancillary-services| Operating theater, laboratory, imaging equipment, intensive care unit, Emergency department
 core |activities| medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care
-core|staff| X full time equivalent doctors and Y full time equivalent Nurse
+core|staff (4)| X full time equivalent doctors and Y full time equivalent Nurse
 core|ownership| public, private not for profit, private commercial
 core|public-data-source-URL| the website of the organisation supplying the data
 core|raw-data-archive-URL| a link to the raw data file (.csv ect)

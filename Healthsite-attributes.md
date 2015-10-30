@@ -6,28 +6,28 @@
 
 # Mandatory
 
-Validation | Healthsite Attribute 
+Validation | Healthsite Attribute | value
 -------|--------
-mandatory |date_modified
-mandatory|name	
-mandatory | geom	(Lat/Long)
-mandatory  | source	
+mandatory |date_modified| date time stamp of data modification
+mandatory|name	| Name of the facility local name and in English
+mandatory | geom |lat/long
+mandatory  | source |	name of the organisation supplying the data
 
  
 # Core
-validation  | Healthsite Attribute 
--------|--------
-core |physical_address
-core|nature-of-facility
-core|scope-of-service
-core|operation
-core|inpatient-service
-core|ancillary-services
-core |services
-core|staff
-core|ownership
-core|public-data-source-URL
-core|raw-data-archive-URL
+validation  | Healthsite Attribute | value
+-------|--------| -----------------
+*core |physical_address|
+core|nature-of-facility| clinic without beds, clinic with beds, first referral hospital, second referral hospital or General hospital, tertiary level including University hospital
+core|scope-of-service| all type of services, specialized care, general acute care, rehabilitation care, old age/hospice care.
+core|operation| 24/24 &7/7 ; open only during business hours ; other (specify)
+core|inpatient-service| Number of full time beds, number of part time beds
+core|ancillary-services| Operating theater, laboratory, imaging equipment, intensive care unit, Emergency department
+core |activities| medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care
+core|staff| X full time equivalent doctors and Y full time equivalent Nurse
+core|ownership| public, private not for profit, private commercial
+core|public-data-source-URL| the website of the organisation supplying the data
+core|raw-data-archive-URL| a link to the raw data file (.csv ect)
 
 ## Updated attribute list based on IHF recommendations
 This list was shared by the International Hospital Federation
@@ -37,7 +37,7 @@ This list was shared by the International Hospital Federation
 1. Nature of facility: clinic without beds, clinic with beds, first referral hospital, second referral hospital or General hospital, tertiary level including University hospital
 1. Scope of service : all type of services, specialized care, general acute care, rehabilitation care, old age/hospice care.
 1. Operation : 24/24 &7/7 ; open only during business hours ; other (specify)
-1. Inpatient service: Number of full time beds, member of part time beds
+1. Inpatient service: Number of full time beds, number of part time beds
 1. Ancillary services : Operating theater, laboratory, imaging equipment, intensive care unit, Emergency department
 1. Activities : medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care
 1. Staff: X full time equivalent doctors and Y full time equivalent Nurse

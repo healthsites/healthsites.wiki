@@ -7,7 +7,7 @@
 # Mandatory
 
 Validation | Healthsite Attribute | value
--------|--------
+-------|-------- |-----
 mandatory |date_modified| date time stamp of data modification
 mandatory|name	| Name of the facility local name and in English
 mandatory | geom |lat/long

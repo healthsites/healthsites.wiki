@@ -1,10 +1,3 @@
-Definition of how healthsites establishes a unique identifier enabling defacto universal reference 
-
-# healthsite unique identifier
-
-
-
-
 # Flexible data model and import process
 A Locality is defined by it’s Domain.   
 Domain defines a common theme for the data, for example: Health, Sanitation and Education, 
@@ -23,6 +16,10 @@ Importing  process is based on similar approach, a user needs to define an attri
 file for Attributes that are going to be imported. These attributes are defined as either 
 mandatory, core or other. We work with organisations to prioritise these and only import 
 mandatory and core attributes. 
+
+# healthsite unique identifier
+
+Definition of how healthsites establishes a unique identifier enabling defacto universal reference 
 
 
 

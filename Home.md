@@ -11,7 +11,7 @@ Currently we are working towards the development of the following functionality:
 
 # Overview
 
-For an overview of this project see this [Presentation](https://docs.google.com/a/kartoza.com/presentation/d/1k28qBQvidXUA7tyst2JvJ-zNsw_TB7huNcABq6ohCT8/edit#slide=id.g4df62a017_05)
+For an overview please see our [concept note](https://drive.google.com/open?id=0B_ge25HKaeZTWnBwX2ZhTVNIdkk)
 
 # In scope development
 

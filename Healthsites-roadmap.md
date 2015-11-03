@@ -2,17 +2,13 @@
 
 These are the major milestones planned for healthsites. The user stories are [here](https://github.com/healthsites/healthsites/issues)
 
-* [Upload tool](https://github.com/healthsites/healthsites/issues/191)
 
 ## Upload report
 
-
 ## Export options
 
-Downloadable in open formats. (.CSV, .JSON..)
-* API
-
-Access to health care location data via a documented API
+*Downloadable in open formats. (.CSV, .JSON..)
+*Access to health care location data via a documented API
 
 ## Location Validation Framework
 

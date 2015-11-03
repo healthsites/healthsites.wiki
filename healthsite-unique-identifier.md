@@ -2,7 +2,7 @@ Definition of how healthsites establishes a unique identifier enabling defacto u
 
 # healthsite unique identifier
 
-....
+
 
 
 # Flexible data model and import process

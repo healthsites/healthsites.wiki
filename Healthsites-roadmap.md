@@ -5,6 +5,8 @@ These are the major milestones planned for healthsites. The user stories are [he
 
 ## Upload report
 
+Definition of the updates made to the locations
+
 ## Export options
 
 *Downloadable in open formats. (.CSV, .JSON..)

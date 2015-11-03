@@ -12,3 +12,4 @@
 * **Clean simple design:** We want to build a tool that is highly accessible for users and developers with a zen like minimalism, narrowly focussed on implementing our vision.
 * **Standards compliant:** 
 
+[Concept note](https://drive.google.com/open?id=0B_ge25HKaeZTNFVabnNvWlpucFU)

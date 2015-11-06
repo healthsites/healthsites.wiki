@@ -55,9 +55,7 @@ ownership - Private, self-contained rooms with individual menus, TV and refriger
 
 Outpatient consultation and in-patient hospitalization 
 
-![Sidebarr](https://www.flickr.com/photos/rainbowcountry/22800239626/in/album-72157646698692553/)
-
-![Sidebar](https://flic.kr/p/AJMbTL)
+https://flic.kr/p/AJMbTL
 
 
 
@@ -66,7 +64,6 @@ Outpatient consultation and in-patient hospitalization
 
 https://www.facebook.com/King-Faisal-Hospital-Kigali-215331395315495/info/?tab=page_info
 http://rwanda.usembassy.gov/doctors_in_rwanda.html
-
 
 
 

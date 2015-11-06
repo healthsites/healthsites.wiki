@@ -68,6 +68,8 @@ Outpatient consultation and in-patient hospitalization
 https://flic.kr/p/AJMbTL
 
 
+## healthsites attributes
+https://github.com/healthsites/healthsites/wiki/Healthsite-attributes
 
 
 ====================================================

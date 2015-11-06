@@ -57,6 +57,8 @@ Outpatient consultation and in-patient hospitalization
 
 https://flic.kr/p/AJMbTL
 
+![Sidebar](https://flic.kr/p/AJMbTL)
+
 
 ====================================================
 

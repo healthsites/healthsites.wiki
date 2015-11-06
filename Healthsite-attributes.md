@@ -30,6 +30,8 @@ core|public-data-source-URL| the website of the organisation supplying the data
 core|raw-data-archive-URL| a link to the raw data file (.csv ect)
 
 
+**To consider: ownership of the facility.**
+
 1. The Physical address was not requested in the IHF attribute list
 1. [operation](https://github.com/healthsites/healthsites/issues/263)
 1. [inpatient service](https://github.com/healthsites/healthsites/issues/264)

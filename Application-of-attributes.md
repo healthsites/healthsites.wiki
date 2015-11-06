@@ -13,7 +13,7 @@ How do we clearly distinguish the attributes we are collecting?
 
 ## Notes
 
-Ideally we would like the data in this design to be 100% correct. However, we have put it together from a number of sources to illustrate the data life-cycle in the animation. This will most probably be a common occurrence and support the need to see who made changes at an attribute level when. We mioght want to be anble to roll back to the previous attribute.
+Ideally we would like the data in this design to be 100% correct. However, we have put it together from a page on the US embassy site and the Rwandan Ministry of Health site to illustrate the data life-cycle in the animation. This will most probably be a common occurrence and support the need to see who made changes at an attribute level when. We might want to be able to roll back to the previous attribute.
 
 ==========================================================
 

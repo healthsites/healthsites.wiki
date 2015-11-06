@@ -9,6 +9,7 @@ How do we clearly distinguish the attributes we are collecting?
 1. Should we include the address?
 1. Should we include the contact number?
 1. Should we link the name of the org to the org site and the raw data file to the data source?
+1. Should we use 'activities' rather than 'services'? 
 
 ## Notes
 

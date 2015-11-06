@@ -55,9 +55,11 @@ ownership - Private, self-contained rooms with individual menus, TV and refriger
 
 Outpatient consultation and in-patient hospitalization 
 
-https://flic.kr/p/AJMbTL
+![Sidebarr](https://www.flickr.com/photos/rainbowcountry/22800239626/in/album-72157646698692553/)
 
 ![Sidebar](https://flic.kr/p/AJMbTL)
+
+
 
 
 ====================================================

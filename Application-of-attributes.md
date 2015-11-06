@@ -6,6 +6,10 @@ How do we clearly distinguish the attributes we are collecting?
 
 ## Questions / issues
 
+1. Should we include the address?
+1. Should we include the contact number?
+1. Should we link the name of the org to the org site and the raw data file to the data source?
+
 ==========================================================
 
 http://rwanda.usembassy.gov/doctors_in_rwanda.html

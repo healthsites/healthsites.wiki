@@ -10,6 +10,10 @@ How do we clearly distinguish the attributes we are collecting?
 1. Should we include the contact number?
 1. Should we link the name of the org to the org site and the raw data file to the data source?
 
+## Notes
+
+Ideally we would like the data in this design to be 100% correct. However, we have put it together from a number of sources to illustrate the data life-cycle in the animation.
+
 ==========================================================
 
 http://rwanda.usembassy.gov/doctors_in_rwanda.html

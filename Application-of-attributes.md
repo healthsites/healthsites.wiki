@@ -17,6 +17,8 @@ Ideally we would like the data in this design to be 100% correct. However, we ha
 
 ==========================================================
 
+## This is how the data was received
+
 http://rwanda.usembassy.gov/doctors_in_rwanda.html
 
 King Faisal Hospital (KFH) –Emergency care (24 hour care)
@@ -31,6 +33,8 @@ This hospital provides 24-hour assistance with physicians and nurses on duty in 
 
 
 ===========================================================
+
+## This is how we separated into HS attributes
 
 name - King Faisal Hospital (KFH) – Emergency care (24 hour care)
 
@@ -66,17 +70,22 @@ ownership - Private, self-contained rooms with individual menus, TV and refriger
 
 Outpatient consultation and in-patient hospitalization 
 
+##
+The design
+
 https://flic.kr/p/AJMbTL
 
 
 ## healthsites attributes
 https://github.com/healthsites/healthsites/wiki/Healthsite-attributes
 
+## Other sites
+
+https://www.facebook.com/King-Faisal-Hospital-Kigali-215331395315495/info/?tab=page_info
+
 
 ====================================================
 
-https://www.facebook.com/King-Faisal-Hospital-Kigali-215331395315495/info/?tab=page_info
-http://rwanda.usembassy.gov/doctors_in_rwanda.html
 
 
 

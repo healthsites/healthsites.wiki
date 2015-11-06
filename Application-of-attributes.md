@@ -4,6 +4,8 @@
 
 How do we clearly distinguish the attributes we are collecting?
 
+## Questions / issues
+
 ==========================================================
 
 http://rwanda.usembassy.gov/doctors_in_rwanda.html

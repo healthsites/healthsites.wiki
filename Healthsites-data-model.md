@@ -2,6 +2,10 @@ This page describes the concepts and workflows associated with healthsites.
 
 # Key concepts
 
+## Healthsites attributes
+
+Definition of the [healthsites attributes](https://github.com/healthsites/healthsites/wiki/Healthsite-attributes)
+
 ## Concept: Domain
 
 ![Domain ER Diagram](https://s3-eu-west-1.amazonaws.com/uploads-eu.hipchat.com/35909/249331/fNmijcbevklyJxK/Domains%20ER%20-%20New%20Page.png)

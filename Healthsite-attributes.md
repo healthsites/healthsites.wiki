@@ -18,6 +18,7 @@ mandatory  | source |	name of the organisation supplying the data
 validation  | Healthsite Attribute | value
 -------|--------| -----------------
 core |physical_address (1)| geoname
+core |contact number| number including international dialing code (+250 252 588888)
 core|nature-of-facility| clinic without beds, clinic with beds, first referral hospital, second referral hospital or General hospital, tertiary level including University hospital
 core|scope-of-service| all type of services, specialized care, general acute care, rehabilitation care, old age/hospice care.
 core|operation (2) | 24/24 &7/7 ; open only during business hours ; other (specify)

@@ -17,7 +17,7 @@ mandatory  | source |	name of the organisation supplying the data
 # Core
 validation  | Healthsite Attribute | value
 -------|--------| -----------------
-core |physical_address (1)|
+core |physical_address (1)| geoname
 core|nature-of-facility| clinic without beds, clinic with beds, first referral hospital, second referral hospital or General hospital, tertiary level including University hospital
 core|scope-of-service| all type of services, specialized care, general acute care, rehabilitation care, old age/hospice care.
 core|operation (2) | 24/24 &7/7 ; open only during business hours ; other (specify)

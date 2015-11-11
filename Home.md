@@ -11,7 +11,7 @@ Currently we are working towards the development of the following functionality:
 
 # Overview
 
-For an overview please see our [concept note](https://drive.google.com/open?id=0B_ge25HKaeZTWnBwX2ZhTVNIdkk)
+For an overview please see our [concept note](https://drive.google.com/file/d/0B_ge25HKaeZTOVhmT3V0aDBiSVU/view?usp=sharing)
 
 # In scope development
 

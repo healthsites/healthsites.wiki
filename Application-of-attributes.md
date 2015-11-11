@@ -59,13 +59,15 @@ It has a computerized laboratory, specialist-run radiology department and a 24-h
 
 Activities - Dialysis, neurosurgery, oncology, urology, endocrinology, anesthesia, and chemotherapy. 
 
-inpatient-service  - King Faisal has a 150 full time beds -bed capacity ambulance service but can accommodate more in the event of a disaster with assistance from the Red Cross and Rwandan military. 
+inpatient-service  - 150 full time beds, ? part time beds
 
-staff - with physicians and nurses on duty in their emergency room. 
+Note: Outpatient consultation and in-patient hospitalization
 
-ownership - Private, self-contained rooms with individual menus, TV and refrigerators are available.
+staff - ? full time equivalent doctors and ? full time equivalent nurses
 
-Outpatient consultation and in-patient hospitalization 
+ownership - public
+
+ 
 
 ##
 The design
@@ -82,7 +84,6 @@ https://www.facebook.com/King-Faisal-Hospital-Kigali-215331395315495/info/?tab=p
 
 
 ====================================================
-
 
 
 

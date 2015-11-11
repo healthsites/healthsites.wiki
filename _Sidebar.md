@@ -6,7 +6,7 @@
 
 [Healthsite attributes](https://github.com/healthsites/healthsites/wiki/Healthsite-attributes)
 
-[Flexible data model and import process](https://github.com/healthsites/healthsites/wiki/Flexible-data-model-and-import-process)
+[Healthsites MoU](https://github.com/healthsites/healthsites/wiki/Healthsites-MoU)
 
 [OSM data import](https://github.com/konektaz/healthsites/wiki/OSM-data-import)
 

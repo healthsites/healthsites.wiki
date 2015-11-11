@@ -9,9 +9,8 @@
     "geom": ["lon", "lat"],
     "attributes": {
         "name": "name",
-        "data_source": "data_source"
         "type": "amenity",
-
+        "data_source": "data_source"
     }
 }
 ```

@@ -42,12 +42,9 @@ nature-of-facility - first referral hospital
 
 date_modified - 2015-10-14 17:23:15
 
-physical_address  - Location: Kacyiru; turn left at the Umubano Hotel (coming from the US Embassy) and go to the end of the road. 
-Kigali City, Gasabo  District
+physical_address  - KG 544 St, Kigali, Rwanda
 
-Tel:  +250 252588888/252582421/252582654/252582655/252582659
-Free call from a mobile phone: 3939 or 3938
-Free call from a landline 239
+Tel -  +250 252588888
 
 operation  - This hospital provides 24-hour assistance
 
@@ -85,7 +82,6 @@ https://www.facebook.com/King-Faisal-Hospital-Kigali-215331395315495/info/?tab=p
 
 
 ====================================================
-
 
 
 

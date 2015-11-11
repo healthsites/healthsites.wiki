@@ -1,5 +1,5 @@
 
-![Roadmap](https://flic.kr/p/AUSTzW)
+![Roadmap](http://konekta.info/wp-content/uploads/2015/11/healthsites-Product-Roadmap.png)
 
 1. Template re-design and OSM import
 1. Import of organisational data

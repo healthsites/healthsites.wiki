@@ -11,7 +11,7 @@ No. |Validation | Healthsite Attribute | value
 1. | mandatory |date_modified| date time stamp of data modification
 2. | mandatory|name	| Name of the facility local name and in English
 3. |mandatory | geom |lat/long
-4. |mandatory  | source |	name of the organisation supplying the data
+4. |mandatory  | source |	the website of the organisation supplying the data
 
  
 # Core
@@ -53,7 +53,6 @@ This list was shared by the International Hospital Federation
 1. Activities : medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care
 1. Staff: X full time equivalent doctors and Y full time equivalent Nurse
 1. Ownership: public, private not for profit, private commercial
-1. public-data-source-URL: the website of the organisation supplying the data
 1. raw-data-archive-URL: a link to the raw data file (.csv ect)
 1. Source: name of the organisation supplying the data
 

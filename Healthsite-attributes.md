@@ -15,8 +15,8 @@ No. |Validation | Healthsite Attribute | value
 
  
 # Core
-validation  | Healthsite Attribute | value
--------|--------| -----------------
+No. |validation  | Healthsite Attribute | value
+----|-------|--------| -----------------
 5. |core |physical_address (1)| address
 6. |core |contact number| number including international dialing code (+250 252 588888)
 7. |core|nature-of-facility| clinic without beds, clinic with beds, first referral hospital, second 

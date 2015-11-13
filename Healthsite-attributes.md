@@ -29,7 +29,7 @@ validation  | Healthsite Attribute | value
 14. |core |activities| medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care
 15. |core|staff (4)| X full time equivalent doctors and Y full time equivalent Nurse
 16. |core|ownership| public, private not for profit, private commercial
-17. |core|raw-data-archive-URL| a link to the raw data file (.csv ect) (5)
+17. |core|raw-data-archive-URL (5) | a link to the raw data file (.csv ect) 
 
 
 **To consider: ownership of the facility.**

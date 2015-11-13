@@ -29,7 +29,7 @@ validation  | Healthsite Attribute | value
 14. |core |activities| medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care
 15. |core|staff (4)| X full time equivalent doctors and Y full time equivalent Nurse
 16. |core|ownership| public, private not for profit, private commercial
-17. |core|raw-data-archive-URL| a link to the raw data file (.csv ect)
+17. |core|raw-data-archive-URL| a link to the raw data file (.csv ect) (5)
 
 
 **To consider: ownership of the facility.**
@@ -38,6 +38,7 @@ validation  | Healthsite Attribute | value
 1. [operation](https://github.com/healthsites/healthsites/issues/263)
 1. [inpatient service](https://github.com/healthsites/healthsites/issues/264)
 1. [staff](https://github.com/healthsites/healthsites/issues/265)
+1. This should be the original data source link
 
 ## Updated attribute list based on IHF recommendations
 This list was shared by the International Hospital Federation

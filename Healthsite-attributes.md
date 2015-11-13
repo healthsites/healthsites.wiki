@@ -20,16 +20,16 @@ No. |validation  | Healthsite Attribute | value
 5. |core |physical_address (1)| address
 6. |core |contact number| number including international dialing code (+250 252 588888)
 7. |core|nature-of-facility| clinic without beds, clinic with beds, first referral hospital, second 
-8. | referral hospital or General hospital, tertiary level including University hospital
+8. |core| referral hospital or General hospital, tertiary level including University hospital
 9. |core|scope-of-service| all type of services, specialized care, general acute care, rehabilitation 
-10. |care, old age/hospice care.
-11. |core|operation (2) | 24/24 &7/7 ; open only during business hours ; other (specify)
-12. |core|inpatient-service (3)| Number of full time beds, number of part time beds
-13. |core|ancillary-services| Operating theater, laboratory, imaging equipment, intensive care unit, Emergency department
-14. |core |activities| medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care
-15. |core|staff (4)| X full time equivalent doctors and Y full time equivalent Nurse
-16. |core|ownership| public, private not for profit, private commercial
-17. |core|raw-data-archive-URL (5) | a link to the raw data file (.csv ect) 
+care, old age/hospice care.
+10. |core|operation (2) | 24/24 &7/7 ; open only during business hours ; other (specify)
+11. |core|inpatient-service (3)| Number of full time beds, number of part time beds
+12. |core|ancillary-services| Operating theater, laboratory, imaging equipment, intensive care unit, Emergency department
+13. |core |activities| medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care
+14. |core|staff (4)| X full time equivalent doctors and Y full time equivalent Nurse
+15. |core|ownership| public, private not for profit, private commercial
+16. |core|raw-data-archive-URL (5) | a link to the raw data file (.csv ect) 
 
 
 **To consider: ownership of the facility.**

@@ -21,8 +21,7 @@ No. |validation  | Healthsite Attribute | value
 6. |core |contact number| number including international dialing code (+250 252 588888)
 7. |core|nature-of-facility| clinic without beds, clinic with beds, first referral hospital, second 
 8. |core| referral hospital or General hospital, tertiary level including University hospital
-9. |core|scope-of-service| all type of services, specialized care, general acute care, rehabilitation 
-care, old age/hospice care.
+9. |core|scope-of-service| all type of services, specialized care, general acute care, rehabilitation care, old age/hospice care.
 10. |core|operation (2) | 24/24 &7/7 ; open only during business hours ; other (specify)
 11. |core|inpatient-service (3)| Number of full time beds, number of part time beds
 12. |core|ancillary-services| Operating theater, laboratory, imaging equipment, intensive care unit, Emergency department

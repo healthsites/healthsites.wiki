@@ -6,29 +6,31 @@
 
 # Mandatory
 
-Validation | Healthsite Attribute | value
--------|-------- |-----
-mandatory |date_modified| date time stamp of data modification
-mandatory|name	| Name of the facility local name and in English
-mandatory | geom |lat/long
-mandatory  | source |	name of the organisation supplying the data
+No. |Validation | Healthsite Attribute | value
+----|-------|-------- |-----
+1. | mandatory |date_modified| date time stamp of data modification
+2. | mandatory|name	| Name of the facility local name and in English
+3. |mandatory | geom |lat/long
+4. |mandatory  | source |	name of the organisation supplying the data
 
  
 # Core
 validation  | Healthsite Attribute | value
 -------|--------| -----------------
-core |physical_address (1)| address
-core |contact number| number including international dialing code (+250 252 588888)
-core|nature-of-facility| clinic without beds, clinic with beds, first referral hospital, second referral hospital or General hospital, tertiary level including University hospital
-core|scope-of-service| all type of services, specialized care, general acute care, rehabilitation care, old age/hospice care.
-core|operation (2) | 24/24 &7/7 ; open only during business hours ; other (specify)
-core|inpatient-service (3)| Number of full time beds, number of part time beds
-core|ancillary-services| Operating theater, laboratory, imaging equipment, intensive care unit, Emergency department
-core |activities| medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care
-core|staff (4)| X full time equivalent doctors and Y full time equivalent Nurse
-core|ownership| public, private not for profit, private commercial
-core|public-data-source-URL| the website of the organisation supplying the data
-core|raw-data-archive-URL| a link to the raw data file (.csv ect)
+5. |core |physical_address (1)| address
+6. |core |contact number| number including international dialing code (+250 252 588888)
+7. |core|nature-of-facility| clinic without beds, clinic with beds, first referral hospital, second 
+8. | referral hospital or General hospital, tertiary level including University hospital
+9. |core|scope-of-service| all type of services, specialized care, general acute care, rehabilitation 
+10. |care, old age/hospice care.
+11. |core|operation (2) | 24/24 &7/7 ; open only during business hours ; other (specify)
+12. |core|inpatient-service (3)| Number of full time beds, number of part time beds
+13. |core|ancillary-services| Operating theater, laboratory, imaging equipment, intensive care unit, Emergency department
+14. |core |activities| medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care
+15. |core|staff (4)| X full time equivalent doctors and Y full time equivalent Nurse
+16. |core|ownership| public, private not for profit, private commercial
+17. |core|public-data-source-URL| the website of the organisation supplying the data
+18. |core|raw-data-archive-URL| a link to the raw data file (.csv ect)
 
 
 **To consider: ownership of the facility.**

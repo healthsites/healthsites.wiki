@@ -25,7 +25,7 @@ No. |validation  | Healthsite Attribute | value
 10. |core|inpatient-service (3)| Number of full time beds, number of part time beds
 11. |core|ancillary-services| Operating theater, laboratory, imaging equipment, intensive care unit, Emergency department
 12. |core |activities| medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care
-13. |core|staff (4)| X full time equivalent doctors and Y full time equivalent Nurse
+13. |core|staff (4)| X full time equivalent doctors and Y full time equivalent Nurse, Level of competency of the Health workers
 14. |core|ownership| public, private not for profit, private commercial
 15. |core|raw-data-archive-URL (5) | a link to the raw data file (.csv ect) 
 

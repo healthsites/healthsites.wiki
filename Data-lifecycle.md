@@ -15,9 +15,9 @@ Hook to OSM ID's
 
 ## 3 sets of location data
 
-1) New locations
-2) Modified locations
-3) Unknown or missing locations
+1. New locations
+1. Modified locations
+1. Unknown or missing locations
 
 ## Workflows
 We need a work flow for each data set and different scenarios
@@ -27,10 +27,10 @@ Keep a mapping between the two systems.
 
 ## Questions
 
-1) Use OSM as a supplementary data source?
-2) How do we handle data sources with different levels of quality and reliability, 
-3) How do we manage duplicates?
-4) How do we define a universal unique identifier per healthsite ?
+1. Use OSM as a supplementary data source?
+1. How do we handle data sources with different levels of quality and reliability, 
+1. How do we manage duplicates?
+1. How do we define a universal unique identifier per healthsite ?
 
 ## Suggested workshop
 

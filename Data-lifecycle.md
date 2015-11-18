@@ -27,9 +27,10 @@ Keep a mapping between the two systems.
 
 ## Questions
 
-Use OSM as a suplementary data source?
-
-'.. how do we handle data sources with different levels of quality and reliability, duplicates or define a universal unique identifier per health structure.' ?
+1) Use OSM as a supplementary data source?
+2) How do we handle data sources with different levels of quality and reliability, 
+3) How do we manage duplicates?
+4) How do we define a universal unique identifier per healthsite ?
 
 ## Suggested workshop
 

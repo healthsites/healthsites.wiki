@@ -40,4 +40,10 @@ Given that there are a number of issues to deal with in achieving a data life cy
 
 The workshops would allow a cross functional team to collaborate in the same room and build requirements and interfaces to address a prioritised backlog.
 
-The working group would include diverse persona's who would behave in different ways. (user [curious], user [disruptive], Hospital administrator, MSF field agent, Clinic manager), OSM data adminsitrator, Healthsites data administrator, Healthsites product owner)
+The working group would include diverse persona's who would behave in different ways:
+* user [curious]
+* user [disruptive]
+* Hospital administrator 
+* MSF field agent 
+* Clinic manager 
+* OSM data administrator

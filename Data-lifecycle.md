@@ -4,7 +4,7 @@
 # Trusted user validation
 # Share back to OSM
 
-# Meeting notes
+# Meeting notes - 181115
 
 Establish a Health sites identifier that can be shared with OSM
 Establish a Diff status table

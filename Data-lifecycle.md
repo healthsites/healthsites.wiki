@@ -1,3 +1,5 @@
+![Healthsites data lifecycle](http://healthsites.mashastudio.net/img/step-1.png)
+
 # Import from OSM
 # Import for Health institutions
 # Invite discovery and user validation

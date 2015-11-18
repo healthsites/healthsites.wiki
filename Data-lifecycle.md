@@ -6,12 +6,12 @@
 
 # Meeting notes - 181115
 
-Establish a Health sites identifier that can be shared with OSM
-Establish a Diff status table
-Orphaned records set
-Fuzzy match
-Make use of the OSM Nominatum
-Hook to OSM ID's
+* Establish a Health sites identifier that can be shared with OSM
+* Establish a Diff status table
+* Orphaned records set
+* Fuzzy match
+* Make use of the OSM Nominatum
+* Hook to OSM ID's
 
 ## 3 sets of location data
 

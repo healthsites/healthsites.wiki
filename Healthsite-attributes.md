@@ -30,9 +30,11 @@ No. |validation  | Healthsite Attribute | value
 15. |core|raw-data-archive-URL (5) | a link to the raw data file (.csv ect) 
 
 
+[Spreadsheet template](https://docs.google.com/spreadsheets/d/1zyMBszXAphi8Zt8Fx2h-nzUvSxAQy9M29AsyLBzVbLg/edit?usp=sharing)
+
+
 **To consider: ownership of the facility.**
 
-1. The Physical address was not requested in the IHF attribute list
 1. [operation](https://github.com/healthsites/healthsites/issues/263)
 1. [inpatient service](https://github.com/healthsites/healthsites/issues/264)
 1. [staff](https://github.com/healthsites/healthsites/issues/265)

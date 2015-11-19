@@ -47,3 +47,8 @@ The working group would include diverse persona's who would behave in different 
 * MSF field agent 
 * Clinic manager 
 * OSM data administrator
+
+# Links
+
+http://wiki.openstreetmap.org/wiki/Proposed_features/Healthcare_2.0
+

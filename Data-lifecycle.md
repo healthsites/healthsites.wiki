@@ -52,3 +52,9 @@ The working group would include diverse persona's who would behave in different 
 
 http://wiki.openstreetmap.org/wiki/Proposed_features/Healthcare_2.0
 
+http://wiki.openstreetmap.org/wiki/Import_CAR_UNICEF_FOSA
+http://wiki.openstreetmap.org/wiki/Import_CAR_UNICEF_workflow
+http://wiki.openstreetmap.org/wiki/Proposed_features/Healthcare_2.0
+https://wiki.openstreetmap.org/wiki/Import_Nigeria_eHealth_Borno_Health_Facilities#Changeset_Tags
+http://wheelmap.org/en/map#/?lat=12.006066653649006&lon=8.539220094680786&q=kano&zoom=17
+

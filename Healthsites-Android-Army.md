@@ -1,8 +1,14 @@
-# Two personas
+# Android persona's
+
+These are users that work with Healthsite location data in the field. They either use the mobile service or access the service through a third party application that has integrated with healthsites.io
 
 ## Foot soldier - Subjective feedback.
 This is what it was like for me and my baby.
 
 ## Community champion - Objective
+
+# Healthsite personas
+https://docs.google.com/presentation/d/1vRvTe1TXVpXio-fNV7cgC4lt4K9TnpvoXpvhfF_E9cw/edit#slide=id.p6
+
 
 

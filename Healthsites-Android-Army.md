@@ -5,8 +5,12 @@ These are users that work with Healthsite location data in the field. They eithe
 ## Foot soldier - Subjective feedback.
 This is what it was like for me and my baby.
 
+See Veronica
+
 ## Community champion - Objective
 I know what is happening regarding health provision in this area. I understand the issues and work in healthcare. I share best practice and help people in my community access healthcare.
+
+See Mvula
 
 # Healthsite personas
 https://docs.google.com/presentation/d/1vRvTe1TXVpXio-fNV7cgC4lt4K9TnpvoXpvhfF_E9cw/edit#slide=id.p6

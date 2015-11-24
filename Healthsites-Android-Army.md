@@ -6,6 +6,7 @@ These are users that work with Healthsite location data in the field. They eithe
 This is what it was like for me and my baby.
 
 ## Community champion - Objective
+I know what is happening regarding health provision in this area. I understand the issues and work in healthcare. I share best practice and help people in my community access healthcare.
 
 # Healthsite personas
 https://docs.google.com/presentation/d/1vRvTe1TXVpXio-fNV7cgC4lt4K9TnpvoXpvhfF_E9cw/edit#slide=id.p6

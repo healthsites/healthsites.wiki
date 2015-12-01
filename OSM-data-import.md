@@ -38,7 +38,7 @@ core|scope-of-service|
 core|operation|
 core|inpatient-service|health_facility:bed=*
 core|ancillary-services|
-core |services|amenity:Hospital, Doctors, Dentist, Pharmacy, Health clinic
+core |services|amenity:
 core|staff|
 core|ownership|
 core|public-data-source-URL|

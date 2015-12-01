@@ -38,7 +38,7 @@ core|scope-of-service|
 core|operation|
 core|inpatient-service|health_facility:bed=*
 core|ancillary-services|
-core |services|amenity:
+core |services| 
 core|staff|
 core|ownership|
 core|public-data-source-URL|

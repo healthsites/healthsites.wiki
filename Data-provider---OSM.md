@@ -46,7 +46,7 @@ core|raw-data-archive-URL|
 
 
 
-# Import script
+# Mappings file
 
 ```json
 {

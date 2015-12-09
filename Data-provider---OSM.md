@@ -18,7 +18,10 @@ core|ownership| [operator:type=*](http://taginfo.openstreetmap.org/keys/operator
 core|public-data-source-URL|
 core|raw-data-archive-URL|
 
-
+Keys : 
+* [healthcare:*=*](http://taginfo.openstreetmap.org/keys/healthcare#values)
+* [health_facility:*=*](http://taginfo.openstreetmap.org/search?q=health_facility)
+* [medical_service:*=*](http://taginfo.openstreetmap.org/search?q=medical_service)
 
 # Mappings file
 

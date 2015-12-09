@@ -13,8 +13,8 @@ core|operation|
 core|inpatient-service|health_facility:bed=*
 core|ancillary-services|
 core |services| 
-core|staff|
-core|ownership|
+core|staff|[medical_staff:*=*](http://taginfo.openstreetmap.org/search?q=medical_staff#keys)
+core|ownership| [operator:type=*](http://taginfo.openstreetmap.org/keys/operator%3Atype#values)
 core|public-data-source-URL|
 core|raw-data-archive-URL|
 

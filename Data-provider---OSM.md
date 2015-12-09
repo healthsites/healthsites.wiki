@@ -6,7 +6,7 @@ mandatory |date_modified
 mandatory | geom	(Lat/Long)
 mandatory|name|
 mandatory|source|
-core |physical_address|	 addr:housenumber, housename, street, place, postcode, city, country, street, ward, postal_code, city, country
+core |physical_address|	 addr:housenumber, addr:housename, addr:street, addr:postcode, postal_code, addr:city, addr:country (it should be retrieved by enclosing polygon), ward
 core|nature-of-facility / type |keep="amenity=hospital =clinic =orthopedic clinics
 core|scope-of-service|
 core|operation|

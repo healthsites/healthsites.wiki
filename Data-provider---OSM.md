@@ -104,6 +104,7 @@ https://redpen.io/oq65d9a04ff21d2111
 ==================================================
 #Python script 
 This script downloads a continent and extract every hospitals and clinics into a PBF file.
+I think I will put it in `healthsites/deployment/scripts`.
 
 Note from @Gustry, I'm updating this script. 09/12/15.
 ```

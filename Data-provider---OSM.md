@@ -7,7 +7,7 @@ mandatory | geom	(Lat/Long)
 mandatory|name|
 mandatory|source|
 core |physical_address|	 addr:housenumber, addr:housename, addr:street, addr:postcode, postal_code, addr:city, addr:country (it should be retrieved by enclosing polygon), ward
-core|nature-of-facility / type |keep="amenity=hospital =clinic =orthopedic clinics
+core|nature-of-facility / type |amenity=hospital and amenity=clinic. amenity=orthopedic is [not relevant](http://taginfo.openstreetmap.org/search?q=orthopedic#values).
 core|scope-of-service|
 core|operation|
 core|inpatient-service|health_facility:bed=*

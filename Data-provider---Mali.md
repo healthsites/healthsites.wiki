@@ -3,6 +3,8 @@
 
 [Source data](https://docs.google.com/spreadsheets/d/1eH5kwrxazQgqvjQM_b8D6dFycb-RBnafDM5R2L3BRnU/edit?usp=sharing)
 
+https://data.hdx.rwlabs.org/dataset/health-facilities-in-guinea-liberia-mali-and-sierra-leone
+
 ```json
 {
     "uuid": "uuid",

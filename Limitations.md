@@ -1,1 +1,0 @@
-Limitations and challenges of syncing location data with stakeholders

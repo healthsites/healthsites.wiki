@@ -30,9 +30,11 @@ Every Domain is associated with a set of Attributes through a Specification. For
 
 Definition of the [healthsites attributes](https://github.com/healthsites/healthsites/wiki/Healthsite-attributes
 
-Data model was inspired by the OpenStreetMap data model that enables users to store information about anything. It’s also based on Entity–Attribute–Value model ideas. FullTextSearch index has already been implemented, and it enables searching for textual data.
+## Data model
+The data model was inspired by the OpenStreetMap data model that enables users to store information about anything. It’s also based on Entity–Attribute–Value model ideas. FullTextSearch index has already been implemented, and it enables searching for textual data.
 
 Importing  process is based on similar approach, a user needs to define an attribute mapping file for Attributes that are going to be imported. These attributes are defined as either mandatory, core or other. We work with organisations to prioritise these and only import mandatory and core attributes.
-Clustered location rendering
+
+## Clustered location rendering
 
 As we expect a lot of data, we opted for server based clustering approach. First of all we have full control of what actually gets clustered, as some search queries might return a lot of data, or some data is only visible for certain users. Clustered rendering minifies amount of data transfer between client and the server, which is nice for areas with limited connectivity or slow ‘mobile data plans’.

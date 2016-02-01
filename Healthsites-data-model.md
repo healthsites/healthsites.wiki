@@ -1,32 +1,38 @@
 This page describes the concepts and workflows associated with healthsites.
 
-# Key concepts
+
+# Features
+
+## Collaborative user feedback
+
+Social authentication backend enables users to login using external services like OpenStreetMap OAuth or Google/Facebook/Twitter. Authenticated users can make changes to existing, or create new, healthcare location data.
+
+## Planned features:
+
+* Track user activity and validate contributions, use accumulated ‘points’ as a social currency to start building a network of reputations.
+* Network of reputation will serve as a basis for calculating Locality Validity Index (LVI) - key indicator of a Locality information quality.
+* Enable user to define “areas of local knowledge” - contributions in those areas will contribute more to the LVI.
+* Location Validation Framework
+
+## Planned features:
+
+Every attribute can have one or more associated validators, validator functionality can range from a simple: “email address should look like an email address’ to more complex which even rely on external services like: “check if the Locality address is similar to results returned by external geocoding services” or “check if the telephone number is correct by manually calling the number and verifying”
+Due to the nature of validations, most will be executed as a asynchronous tasks, which will as a result create more validation tasks that require user feedback, for example: a Locality similarity validator might detect two similar Localities so a user needs to manually mark one of the similar Localities as duplicate
+LVI calculation will be based on all collected history of changes, validator results, user reputations, ...
+Flexible data model and import process
+
+## A Locality is defined by its Domain. 	
+Domain defines a common theme for the data, for example: Health, Sanitation and Education, might be considered as unique domains.
 
 ## Healthsites attributes
 
-Definition of the [healthsites attributes](https://github.com/healthsites/healthsites/wiki/Healthsite-attributes)
+Every Domain is associated with a set of Attributes through a Specification. For example, an Attribute ‘name’ can be associated with Health and Education Domains, but for the Health Domain, a ‘name’ attribute might have a different set of validators. Values are stored for each Specification for a particular Locality.
 
-## Concept: Domain
+Definition of the [healthsites attributes](https://github.com/healthsites/healthsites/wiki/Healthsite-attributes
 
-![Domain ER Diagram](https://s3-eu-west-1.amazonaws.com/uploads-eu.hipchat.com/35909/249331/fNmijcbevklyJxK/Domains%20ER%20-%20New%20Page.png)
+Data model was inspired by the OpenStreetMap data model that enables users to store information about anything. It’s also based on Entity–Attribute–Value model ideas. FullTextSearch index has already been implemented, and it enables searching for textual data.
 
-A **domain** is a topic or rallying point for a dataset. Our intention with [healthsites.io](healthsites.io) is to facilitate broad and flexible usage within the public health arena. Because of this, we are catering for different domains e.g.:
+Importing  process is based on similar approach, a user needs to define an attribute mapping file for Attributes that are going to be imported. These attributes are defined as either mandatory, core or other. We work with organisations to prioritise these and only import mandatory and core attributes.
+Clustered location rendering
 
-* health
-* clean water
-* disease reports such as ebola incidences
-
-Each domain can have one or more **localities** (see below) and one or **domainattributes** (see below) associated with it.
-
-
-
-## Concept: Locality
-
-![Locality ER diagram](https://s3-eu-west-1.amazonaws.com/uploads-eu.hipchat.com/35909/249331/Wf4RQIVqv3m1FKV/LocalityER%20-%20New%20Page.png)
-
-A **locality** is a unque position on the earth defined in Longitude/Latitude on the [World Geodetic System](http://en.wikipedia.org/wiki/World_Geodetic_System). Each locality in healthsites is stored as a geometry object in the database such that we can perform spatial operations and analyses on it in the future. Each locality record also includes the data it was created and the date it was last modified. As well as an internal unique database identifier, each locality also has a public universally unique identifier (**UUID**) that can be used to canonically refer to any locality in the database.
-
-## Concept: Specification
-
-A specification describes one unique permutation of Domain and attribute and can be expressed imply as a 'has a' sentence e.g. ``A domain has a name attribute``. The **attribute** relation references a unique attribute type for the specification. The **domain** relation references a unique domain for the specification.
-
+As we expect a lot of data, we opted for server based clustering approach. First of all we have full control of what actually gets clustered, as some search queries might return a lot of data, or some data is only visible for certain users. Clustered rendering minifies amount of data transfer between client and the server, which is nice for areas with limited connectivity or slow ‘mobile data plans’.

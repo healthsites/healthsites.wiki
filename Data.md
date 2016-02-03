@@ -1,5 +1,8 @@
 # Healthsites data
 
+License
+Data: Open Database License 
+
 ## StandbyTaskForce
 https://github.com/healthsites/healthsites/wiki/Standby-Task-Force-Data-Imports
 

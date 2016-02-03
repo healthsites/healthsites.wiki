@@ -4,6 +4,7 @@
 * Network of reputation will serve as a basis for calculating Locality Validity Index (LVI) - key indicator of a Locality information quality.
 * Enable user to define “areas of local knowledge” - contributions in those areas will contribute more to the LVI.
 * Location Validation Framework
+* Each change in state should be accompanied by a uniquely referenceable version state for that record. e.g. http://healthsites.io/77867247632/1 would give the status as at version 1 of the record identified by UUID 77867247632
 
 ## healthsites data model concepts
 
@@ -27,5 +28,4 @@ Importing  process is based on similar approach, a user needs to define an attri
 
 ## Clustered location rendering
 As we expect a lot of data, we opted for server based clustering approach. First of all we have full control of what actually gets clustered, as some search queries might return a lot of data, or some data is only visible for certain users. Clustered rendering minifies amount of data transfer between client and the server, which is nice for areas with limited connectivity or slow ‘mobile data plans’.
-
 

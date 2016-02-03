@@ -8,5 +8,7 @@ https://github.com/healthsites/healthsites/labels/data-life-cycle
 
 # Wiki page
 https://github.com/healthsites/healthsites/wiki/Healthsites-data-model
+![healthsites model]( file:///home/mark/Pictures/healthsites-model.png)
 
-file:///home/mark/Pictures/healthsites-model.png
+
+

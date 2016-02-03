@@ -9,7 +9,7 @@
 No. |Validation | Healthsite Attribute | value
 ----|-------|-------- |-----
 1. | mandatory |uuid| unique id
-2. | mandatory |date_modified| date time stamp of data modification
+2. | mandatory |date-modified| date time stamp of data modification
 3. | mandatory|name	| Name of the facility local name and in English
 4. |mandatory | geom |lat/long
 5. |mandatory  | source |	Name and or website of the organisation supplying the data
@@ -18,8 +18,8 @@ No. |Validation | Healthsite Attribute | value
 # Core
 No. |validation  | Healthsite Attribute | value
 ----|-------|--------| -----------------
-5. |core |physical_address (1)| address
-6. |core |contact number| number including international dialing code (+250 252 588888)
+5. |core |physical-address (1)| address
+6. |core |contact-number| number including international dialing code (+250 252 588888)
 7. |core|nature-of-facility| clinic without beds, clinic with beds, first referral hospital, second referral hospital or General hospital, tertiary level including University hospital
 8. |core|scope-of-service| all type of services, specialized care, general acute care, rehabilitation care, old age/hospice care.
 9. |core|operation (2) | 24/24 &7/7 ; open only during business hours ; other (specify)

@@ -1,10 +1,29 @@
 Healthsites is a framework for capturing, publishing and sharing critical health and sanitation related data to help make these facilities more accessible and relevant to the communities they serve. Our framework does not limit our endeavours to these domains and in the future we plan to support additional domains where it is helpful in humanitarian work.
 
-# Context diagram
+#Supporting objectives
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/rainbowcountry/21880822826/in/album-72157646698692553/" title="healthsites-context"><img src="https://farm1.staticflickr.com/698/21880822826_9591e56177_z.jpg" width="640" height="556" alt="healthsites-context"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+* Our objective is to have accessible health sites data that is accurate and complete
+* Accessible data
+* People must be able to access accurate health care information in their area through a spatial lookup
+* Healthsites.io must be interoperable with other systems
+* The data is available from a link on the web site
+* The data is available under an open license (ODBL)
+* The data is available for download in a accessible formats like .csv, shp, kml etc.
+* The data is available through an API
+* The data is fed back into OpenStreetMap
 
-## In scope development
+#Accurate
+* The data is up to date and accurate
+* The data is part of a lifecycle
+* The data is validated by users
+* The has provenance so it is traceable back to its source
+
+#Complete
+* We've managed to fill all the attributes for a location
+* We've managed to engage with all the major health care data sources and organizations
+
+
+# In scope development
 
 Currently we are working towards the development of the following functionality:
 

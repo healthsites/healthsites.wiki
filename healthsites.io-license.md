@@ -1,6 +1,5 @@
-# Healthsites data
+# healthsites.io license
 
-Licenses
 
 * Data: Open Database License
 * Code: Free BSD License

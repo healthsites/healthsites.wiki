@@ -1,7 +1,7 @@
 # healthsites.io license
 
 
-* Data: Open Database License
+## Data: Open Database License
 
 You are free:
 
@@ -19,7 +19,7 @@ Keep open: If you redistribute the database, or an adapted version of it, then y
 
 http://opendatacommons.org/licenses/odbl/
 
-* Code: Free BSD License
+## Code: Free BSD License
 
 Copyright 1992-2016 The FreeBSD Project. All rights reserved.
 
@@ -33,7 +33,7 @@ The views and conclusions contained in the software and documentation are those 
 
 https://www.freebsd.org/copyright/freebsd-license.html
 
-* Content: Attribution 4.0 International
+## Content: Attribution 4.0 International
 
 You are free to:
 

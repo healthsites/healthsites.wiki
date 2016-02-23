@@ -40,23 +40,7 @@ No. |validation  | Healthsite Attribute | value | OSM
 14. |core|ownership| public, private not for profit, private commercial |
 15. |core|raw-data-archive-URL (5) | a link to the raw data file (.csv ect) |
 
-Validation | Healthsite Attribute | Name in OSM  
--------|--------|------
-mandatory |date_modified
-mandatory | geom	(Lat/Long)
-mandatory|name|
-mandatory|source|
-core |physical_address|	 addr:housenumber, housename, street, place, postcode, city, country, street, ward, postal_code, city, country
-core|nature-of-facility / type |keep="amenity=hospital =clinic 
-core|scope-of-service|
-core|operation|
-core|inpatient-service|health_facility:bed=*
-core|ancillary-services|
-core |services| 
-core|staff|
-core|ownership|
-core|public-data-source-URL|
-core|raw-data-archive-URL|
+
 
 
 

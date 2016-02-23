@@ -27,7 +27,7 @@ This list was shared by the International Hospital Federation
 
 # Core
 No. |validation  | Healthsite Attribute | value | OSM
-----|-------|--------| -----------------
+----|-------|--------| ----------------- |
 5. |core |physical-address (1)| address | addr:housenumber, housename, street, place, postcode, city, country, street, ward, postal_code, city, country
 6. |core |contact-number| number including international dialing code (+250 252 588888) |
 7. |core|nature-of-facility| clinic without beds, clinic with beds, first referral hospital, second referral hospital or General hospital, tertiary level including University hospital | keep="amenity=hospital =clinic

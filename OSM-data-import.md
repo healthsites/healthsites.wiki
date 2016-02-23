@@ -24,7 +24,21 @@ This list was shared by the International Hospital Federation
 1. raw-data-archive-URL: a link to the raw data file (.csv ect)
 1. Source: name of the organisation supplying the data
 
-https://redpen.io/oq65d9a04ff21d2111
+
+# Core
+No. |validation  | Healthsite Attribute | value | OSM
+----|-------|--------| -----------------
+5. |core |physical-address (1)| address | addr:housenumber, housename, street, place, postcode, city, country, street, ward, postal_code, city, country
+6. |core |contact-number| number including international dialing code (+250 252 588888) |
+7. |core|nature-of-facility| clinic without beds, clinic with beds, first referral hospital, second referral hospital or General hospital, tertiary level including University hospital | keep="amenity=hospital =clinic
+8. |core|scope-of-service| all type of services, specialized care, general acute care, rehabilitation care, old age/hospice care. |
+9. |core|operation (2) | 24/24 &7/7 ; open only during business hours ; other (specify) |
+10. |core|inpatient-service (3)| Number of full time beds, number of part time beds | health_facility:bed=*
+11. |core|ancillary-services| Operating theater, laboratory, imaging equipment, intensive care unit, Emergency department | 
+12. |core |activities| medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care |
+13. |core|staff (4)| X full time equivalent doctors and Y full time equivalent Nurse, Level of competency of the Health workers |
+14. |core|ownership| public, private not for profit, private commercial |
+15. |core|raw-data-archive-URL (5) | a link to the raw data file (.csv ect) |
 
 Validation | Healthsite Attribute | Name in OSM  
 -------|--------|------

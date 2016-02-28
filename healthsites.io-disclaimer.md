@@ -1,0 +1,3 @@
+healthsites.io is an online open collaborative framework focused on improving the accuracy of healthsite information; that is, a voluntary association of individuals and groups working to develop a common resource of healthsite information. The structure of the project allows anyone with an Internet connection to alter its content. 
+
+That is not to say that you will not find valuable and accurate information in Wikipedia; much of the time you will. However, healthsites.io cannot guarantee the validity of the information found here. The content of any given article may recently have been changed, vandalized or altered by someone whose opinion does not correspond with the state of knowledge in the relevant fields.

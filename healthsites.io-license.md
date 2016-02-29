@@ -50,3 +50,4 @@ https://creativecommons.org/licenses/by/4.0/
 ## Openstreetmap
 https://github.com/healthsites/healthsites/wiki/Data-provider---OSM
 
+http://wiki.osmfoundation.org/wiki/License

@@ -22,6 +22,9 @@ Due to the nature of validations, most will be executed as a asynchronous tasks,
 
 LVI calculation will be based on all collected history of changes, validator results, user reputations, ...
 
+![healthsites io-validation-framework](https://cloud.githubusercontent.com/assets/38838/13633240/b763b0d6-e5e5-11e5-8306-2f3e3783c124.png)
+
+
 ## Synchronise with OpenStreetMap 
 
 Import healthsites data from OpenStreetMap and organisations focused on health care, validate and improve the data, then share back to the OpenStreetMap project.

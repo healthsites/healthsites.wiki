@@ -5,7 +5,7 @@ United Kingdom
 
 healthsites.io collect no more data about you than most other websites. This policy describes our approach to your personal data. 
 
-As a general rule, we use information we have collected about you for the purposes you supplied it — for example if you would like to amend a healthsites contact number, then we will use your social media account to give you access to healthsites.io using Oauth. We use information we have collected to help us understand how healthsites.io is used in order to improve it or to design new services we might offer.
+As a general rule, we use information we have collected about you for the purposes you supplied it — for example if you would like to amend a healthsites contact number, then we will use your social media account to give you access to edit healthsites.io using Oauth. We use information we have collected to help us understand how healthsites.io is used in order to improve it or to design new services we might offer.
 
 healthsites.io edits are published, and except in very limited circumstances, will be a permanent part of this site. If you decide to edit a healthsite you must keep this in mind.
 

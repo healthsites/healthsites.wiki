@@ -17,7 +17,7 @@ No. |Validation | Healthsite Attribute | value
  
 # Core
 No. |validation  | Healthsite Attribute | value | Type
-----|-------|--------| -----------------
+----|-------|--------| ----------------- | -----------------
 5. |core |physical-address (1)| address | Hospital, Medical and Orthopaedic clinics
 6. |core |contact-number| number including international dialing code (+250 252 588888) | Hospital, Medical and Orthopaedic clinics
 7. |core|nature-of-facility| clinic without beds, clinic with beds, first referral hospital, second referral hospital or General hospital, tertiary level including University hospital | Hospital, Medical and Orthopaedic clinics

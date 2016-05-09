@@ -6,17 +6,19 @@
 
 # Mandatory
 
-No. |Validation | Healthsite Attribute | value
-----|-------|-------- |-----
-1. | mandatory |uuid| unique id
-2. | mandatory |date-modified| date time stamp of data modification
-3. | mandatory|name	| Name of the facility local name and in English
-4. |mandatory | geom |lat/long
-5. |mandatory  | source |	Name and or website of the organisation supplying the data
+No. |Validation | Healthsite Attribute | value | Data Type | Max Length
+----|-------|-------- |----- |----- |----- |-----
+1. | mandatory |uuid| unique id | char | 32
+2. | mandatory |date-modified| date time stamp of data modification | date | -
+3. | mandatory|name	| Name of the facility local name and in English | text | -
+4. |mandatory | geom |lat/long | geom | -
+5. |mandatory  | source |	Name and or website of the organisation supplying the data | text | -
 
  
 # Core
-No. |validation  | Healthsite Attribute | value | Type
+**All of core attributes use "Text" Data Type**
+
+No. |validation  | Healthsite Attribute | value | Type 
 ----|-------|--------| ----------------- | -----------------
 5. |core |type | Hospital, Medical and Orthopaedic clinics | -
 6. |core |physical-address (1)| address | Hospital, Medical and Orthopaedic clinics
@@ -59,6 +61,8 @@ This list was shared by the International Hospital Federation
 1. Source: name of the organisation supplying the data
 
 # Other
+**All of Other attributes use "Text" Data Type**
+
 validation | Healthsite Attribute 
 -------|--------
 other |contact_person

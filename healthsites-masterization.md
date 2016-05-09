@@ -3,3 +3,25 @@ Masterisation is the process of identifying one and only one canonical record pe
 We will implement support for defining aliases between records.
 
 https://docs.google.com/document/d/1afFXk-Z2stflLXJJRx1RSudMWRZL4w7s-1AiQ4EGvpE/edit?usp=sharing
+
+Call notes 090516:
+* A record may not be a master record and an alias for another record
+* If record B is declared to be a synonym of record a, then all of record B’s existing synonyms will be transferred to record A
+* For the map display and the API, we will only display records that are master records unless the API call specifically supports synonym operations.
+
+* Have not confirmed as a synonim
+* Have confirmed as a synonim
+* Master record
+
+All synonims are synonims of each other and have bi-directional relationships. 
+When a master is established they all point to the master only.
+
+Side panel needs to show users synonims
+Tick box: Yes, this is a synonim. No, this is not
+
+Promote to master
+Flow diagram
+
+Out of scope:
+Consensus view
+Aggregrate all the attributes

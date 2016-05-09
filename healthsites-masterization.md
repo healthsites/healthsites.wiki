@@ -5,14 +5,19 @@ We will implement support for defining aliases between records.
 # Documentation
 https://docs.google.com/document/d/1afFXk-Z2stflLXJJRx1RSudMWRZL4w7s-1AiQ4EGvpE/edit?usp=sharing
 
+# Overview
+* A record may not be a master record and an alias for another record
+* If record B is declared to be a synonym of record a, then all of record B’s existing synonyms will be transferred to record A
+* For the map display and the API, we will only display records that are master records unless the API call specifically supports synonym operations.
+
 # Backlog
 https://waffle.io/healthsites/healthsites?label=masterisation
 
 # Call notes 090516:
 
-A record may not be a master record and an alias for another record
-If record B is declared to be a synonym of record a, then all of record B’s existing synonyms will be transferred to record A
-For the map display and the API, we will only display records that are master records unless the API call specifically supports synonym operations.
+## Process flow diagram
+
+## Data model
 
 * Have not confirmed as a synonim
 * Have confirmed as a synonim
@@ -25,7 +30,7 @@ Side panel needs to show users synonims
 Tick box: Yes, this is a synonim. No, this is not
 
 Promote to master
-Flow diagram
+
 
 Out of scope:
 Consensus view

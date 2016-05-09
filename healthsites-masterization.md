@@ -15,9 +15,12 @@ https://waffle.io/healthsites/healthsites?label=masterisation
 
 # Call notes 090516:
 
-## Process flow diagram
+
 
 ## Data model
+
+![masterisation](https://cloud.githubusercontent.com/assets/38838/15113595/1d4d99c0-15ed-11e6-8412-c91edd549f13.png)
+
 
 * Have not confirmed as a synonim
 * Have confirmed as a synonim

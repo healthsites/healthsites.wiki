@@ -13,6 +13,10 @@ https://docs.google.com/document/d/1afFXk-Z2stflLXJJRx1RSudMWRZL4w7s-1AiQ4EGvpE/
 # Backlog
 https://waffle.io/healthsites/healthsites?label=masterisation
 
+* define a healthsite as a master
+* manually mark a healthsite as a potential synonym
+* automatically mark a healthsite as a potential synonym
+
 # Call notes 090516:
 
 

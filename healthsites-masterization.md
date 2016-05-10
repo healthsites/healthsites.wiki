@@ -43,6 +43,7 @@ Promote to master
 
 # Process flow
 
+![healthsites io-masterisation-synonyms](https://cloud.githubusercontent.com/assets/38838/15148664/35b1d73e-16be-11e6-8dcc-fa5ec1448805.png)
 
 
 Out of scope:

@@ -1,3 +1,4 @@
+# HEALTHSITES API DOCUMENTATION
 The Healthsites API allows you to call methods that respond in REST. The API mostly retrieves data from healthsites.
 The data itself is data of healthsites. Here is example of a healthsite data:
 

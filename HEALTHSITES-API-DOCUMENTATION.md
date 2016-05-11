@@ -17,8 +17,7 @@ geom, version, uuid and date_modified is mandatory attributes. Values contains c
 
 ## FACILITIES
 ### getting all facilities
-_Get all of facilties in healthsites, returning with details of each of facility_
-_by default, it will be retrieve with Json format_
+_Get all of facilties in healthsites, returning with details of each of facility. By default, it will be retrieve with Json format_
 
 **URL**
 > http://healthsites.io/api/v1/healthsites/facilities
@@ -36,8 +35,7 @@ _by default, it will be retrieve with Json format_
 
 
 ### getting all facilities within boxed geographical area
-_Get all of facilties within boxed geographical area, returning with details of each of facility_
-_by default, it will be retrieve with Json format_
+_Get all of facilties within boxed geographical area, returning with details of each of facility. By default, it will be retrieve with Json format_
 _Result set will be truncated to 1000 records. If you need larger datasets, please use our data extract page._
 
 **URL**
@@ -58,8 +56,7 @@ _Result set will be truncated to 1000 records. If you need larger datasets, plea
 
 ## SEARCH
 ### Search facilities 
-_search facilities by key words_
-_by default, it will be retrieve with Json format_
+_search facilities by key words. By default, it will be retrieve with Json format_
 
 **URL**
 > http://healthsites.io/api/v1/healthsites/search
@@ -82,8 +79,7 @@ _by default, it will be retrieve with Json format_
 
 ## FACILITY
 ### Get Facility Detail
-_get facility details using uuid_
-_by default, it will be retrieve with Json format_
+_get facility details using uuid. By default, it will be retrieve with Json format_
 
 **URL**
 > http://healthsites.io/api/v1/healthsites/facility/details
@@ -101,9 +97,7 @@ _by default, it will be retrieve with Json format_
 
 
 ### Get Synonyms Of facilty
-_get synonyms or duplication of facility_
-_by default, it will be retrieve with Json format_
-
+_get synonyms or duplication of facility. By default, it will be retrieve with Json format_
 **URL**
 > http://healthsites.io/api/v1/healthsites/facility/details
 

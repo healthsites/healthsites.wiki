@@ -53,3 +53,25 @@ _Result set will be truncated to 1000 records. If you need larger datasets, plea
 
 **Sample**
 > https://healthsites.io/api/v1/healthsites/facilities?extent=-4.0,12.0,12.0,18.0
+
+
+
+## SEARCH
+### Search facilities 
+_search facilities by key words_
+_by default, it will be retrieve with Json format_
+
+**URL**
+> http://healthsites.io/api/v1/healthsites/search
+
+
+**GET Parameters (required)**
+> **search_type** - _Specify which type of feature you wish to search for. [facility, placename]_
+> **name** - _keyword for searching_
+
+
+**GET Parameters (optional)**
+> **format** - _parameter that is used to change return format. [json/xml]_
+
+**Sample**
+> https://healthsites.io/api/v1/healthsites/search?search_type=placename&name=Cape%20Town

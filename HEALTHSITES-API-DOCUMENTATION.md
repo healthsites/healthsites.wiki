@@ -48,6 +48,7 @@ _Result set will be truncated to 1000 records. If you need larger datasets, plea
 > **extent** : Geographical area that in decimal degree
 
 **GET Parameters (optional)**
+> **facility_type** - _use this parameter to filter by facility type_
 > **format** - _parameter that is used to change return format. [json/xml]_
 
 **Sample**

@@ -75,4 +75,5 @@ _by default, it will be retrieve with Json format_
 
 **Sample**
 > https://healthsites.io/api/v1/healthsites/search?search_type=placename&name=Cape%20Town
+
 > https://healthsites.io/api/v1/healthsites/search?search_type=facility&name=bandung

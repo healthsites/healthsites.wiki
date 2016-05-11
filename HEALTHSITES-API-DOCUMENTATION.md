@@ -99,6 +99,7 @@ _get facility details using uuid. By default, it will be retrieve with Json form
 
 ### Get Synonyms Of facilty
 _get synonyms or duplication of facility. By default, it will be retrieve with Json format_
+
 **URL**
 > http://healthsites.io/api/v1/healthsites/facility/details
 

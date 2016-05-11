@@ -10,5 +10,6 @@
 
 [OSM data import](https://github.com/konektaz/healthsites/wiki/OSM-data-import)
 
+[Healthsites API](https://github.com/healthsites/healthsites/wiki/API)
 
 

@@ -36,6 +36,7 @@ _Get all of facilties in healthsites, returning with details of each of facility
 
 ### getting all facilities within boxed geographical area
 _Get all of facilties within boxed geographical area, returning with details of each of facility. By default, it will be retrieve with Json format_
+
 _Result set will be truncated to 1000 records. If you need larger datasets, please use our data extract page._
 
 **URL**

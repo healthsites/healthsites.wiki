@@ -77,3 +77,43 @@ _by default, it will be retrieve with Json format_
 > https://healthsites.io/api/v1/healthsites/search?search_type=placename&name=Cape%20Town
 
 > https://healthsites.io/api/v1/healthsites/search?search_type=facility&name=bandung
+
+
+
+## FACILITY
+### Get Facility Detail
+_get facility details using uuid_
+_by default, it will be retrieve with Json format_
+
+**URL**
+> http://healthsites.io/api/v1/healthsites/facility/details
+
+
+**GET Parameters (required)**
+> **uuid** - _uuid of facility_
+
+
+**GET Parameters (optional)**
+> **format** - _parameter that is used to change return format. [json/xml]_
+
+**Sample**
+> https://healthsites.io/api/v1/healthsites/facility/details?uuid=47d5bd1449d143c99b9ba0042d31cfdd
+
+
+### Get Synonyms Of facilty
+_get synonyms or duplication of facility_
+_by default, it will be retrieve with Json format_
+
+**URL**
+> http://healthsites.io/api/v1/healthsites/facility/details
+
+
+**GET Parameters (required)**
+> **uuid** - _uuid of facility_
+
+
+**GET Parameters (optional)**
+> **format** - _parameter that is used to change return format. [json/xml]_
+
+**Sample**
+> https://healthsites.io/api/v1/healthsites/facility/synonyms?uuid=47d5bd1449d143c99b9ba0042d31cfdd

@@ -1,3 +1,6 @@
+## healthsites.io upload CSV
+[.CSV template](https://docs.google.com/spreadsheets/d/1qzz6nNgPQ-kbsbiNfziG9E-7iJvk9hYI3uRk6J70hxA/edit?usp=sharing) of healthsite.io attibutes
+
 ## Planned features:
 
 * Track user activity and validate contributions, use accumulated ‘points’ as a social currency to start building a network of reputations.

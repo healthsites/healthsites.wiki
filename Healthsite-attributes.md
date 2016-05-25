@@ -34,7 +34,7 @@ No. |validation  | Healthsite Attribute | value | Type
 16. |core|raw-data-archive-URL (5) | a link to the raw data file (.csv ect) | Hospital, Medical and Orthopaedic clinics
 
 
-[Spreadsheet template](https://docs.google.com/spreadsheets/d/1zyMBszXAphi8Zt8Fx2h-nzUvSxAQy9M29AsyLBzVbLg/edit?usp=sharing)
+[Spreadsheet template](https://docs.google.com/spreadsheets/d/1qzz6nNgPQ-kbsbiNfziG9E-7iJvk9hYI3uRk6J70hxA/edit?usp=sharing)
 
 
 **To consider: ownership of the facility.**

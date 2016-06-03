@@ -6,13 +6,13 @@
 
 # Mandatory
 
-No. |Validation | Healthsite Attribute | value | Data Type | Max Length
-----|-------|-------- |----- |----- |----- |-----
-1. | mandatory |uuid| unique id | char | 32
-2. | mandatory |date-modified| date time stamp of data modification | date | -
-3. | mandatory|name	| Name of the facility local name and in English | text | -
-4. |mandatory | geom | lng,lat | geom | -
-5. |mandatory  | source |	Name and or website of the organisation supplying the data | text | -
+No. |Validation | Healthsite Attribute | value | Data Type | Max Length | Name in OSM
+----|-------|-------- |----- |----- |----- |----- |-----
+1. | mandatory |uuid| unique id | char | 32 |-----
+2. | mandatory |date-modified| date time stamp of data modification | date | -|-----
+3. | mandatory|name	| Name of the facility local name and in English | text | -|-----
+4. |mandatory | geom | lng,lat | geom | -|-----
+5. |mandatory  | source |	Name and or website of the organisation supplying the data | text | -|-----
 
  
 # Core

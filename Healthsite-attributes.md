@@ -11,7 +11,7 @@ No. |Validation | Healthsite Attribute | value | Data Type | Max Length | Name i
 1. | mandatory |uuid| unique id | char | 32 |-----
 2. | mandatory |date-modified| date time stamp of data modification | date | -|-----
 3. | mandatory|name	| Name of the facility local name and in English | text | -|name=* + name:en=*
-4. |mandatory | geom | lon,lat | geom | -|lat=" , " lon=""
+4. |mandatory | geom | lon,lat | geom | -|lat="  " , lon=""
 5. |mandatory  | source |	Name and or website of the organisation supplying the data | text | -|source=* (maybe also source:date=* too...)
 
  

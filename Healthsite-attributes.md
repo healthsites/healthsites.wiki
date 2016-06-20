@@ -35,6 +35,11 @@ No. |validation  | Healthsite Attribute | value | Type | Name in OSM
 16. |core|raw-data-archive-URL (5) | a link to the raw data file (.csv ect) | Hospital, Medical and Orthopaedic clinics| -----------------
 
 
+* Suggested attributes to include
+
+Status - open or closed?
+
+
 [Spreadsheet template](https://docs.google.com/spreadsheets/d/1qzz6nNgPQ-kbsbiNfziG9E-7iJvk9hYI3uRk6J70hxA/edit?usp=sharing)
 
 

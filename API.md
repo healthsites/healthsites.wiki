@@ -71,8 +71,12 @@ _search facilities by key words. By default, it will be retrieve with Json forma
 ### Get Facility Detail
 _get facility details using uuid. By default, it will be retrieve with Json format_
 
-**URL**
-> http://healthsites.io/api/v1/healthsites/facility/details
+**URL Sample**
+> https://healthsites.io/api/v1/healthsites/facility/details?uuid=47d5bd1449d143c99b9ba0042d31cfdd&format=json : [response snippet](https://github.com/healthsites/healthsites/wiki/API#json)
+
+> https://healthsites.io/api/v1/healthsites/facility/details?uuid=47d5bd1449d143c99b9ba0042d31cfdd&format=xml : [response snippet](https://github.com/healthsites/healthsites/wiki/API#xml)
+
+> https://healthsites.io/api/v1/healthsites/facility/details?uuid=47d5bd1449d143c99b9ba0042d31cfdd&format=geojson : [response snippet](https://github.com/healthsites/healthsites/wiki/API#geojson)
 
 
 **GET Parameters (required)**
@@ -81,9 +85,6 @@ _get facility details using uuid. By default, it will be retrieve with Json form
 
 **GET Parameters (optional)**
 > **format** - _parameter that is used to change return format. [json/xml]_
-
-**Sample**
-> https://healthsites.io/api/v1/healthsites/facility/details?uuid=47d5bd1449d143c99b9ba0042d31cfdd
 
 
 ### Get Synonyms Of facilty

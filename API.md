@@ -13,7 +13,7 @@ _Get all of facilties in healthsites, returning with details of each of facility
 
 > https://healthsites.io/api/v1/healthsites/facilities?page=1&format=xml : [response snippet](https://github.com/healthsites/healthsites/wiki/API#xml-array)
 
-> https://healthsites.io/api/v1/healthsites/facilities?page=1&format=xml : [response snippet](https://github.com/healthsites/healthsites/wiki/API#geojson)
+> https://healthsites.io/api/v1/healthsites/facilities?page=1&format=geojson : [response snippet](https://github.com/healthsites/healthsites/wiki/API#geojson)
 
 
 **GET Parameters (required)**
@@ -30,8 +30,12 @@ _Get all of facilties within boxed geographical area, returning with details of 
 
 _Result set will be truncated to 1000 records. If you need larger datasets, please use our data extract page._
 
-**URL**
-> http://healthsites.io/api/v1/healthsites/facilities
+**URL Sample**
+> https://healthsites.io/api/v1/healthsites/facilities?extent=-4.0,12.0,12.0,18.0&format=json : [response snippet](https://github.com/healthsites/healthsites/wiki/API#json-array)
+
+> https://healthsites.io/api/v1/healthsites/facilities?extent=-4.0,12.0,12.0,18.0&format=xml : [response snippet](https://github.com/healthsites/healthsites/wiki/API#xml-array)
+
+> https://healthsites.io/api/v1/healthsites/facilities?extent=-4.0,12.0,12.0,18.0&format=geojson : [response snippet](https://github.com/healthsites/healthsites/wiki/API#geojson)
 
 
 **GET Parameters (required)**
@@ -41,16 +45,16 @@ _Result set will be truncated to 1000 records. If you need larger datasets, plea
 > **facility_type** - _use this parameter to filter by facility type_
 > **format** - _parameter that is used to change return format. [json/xml]_
 
-**Sample**
-> https://healthsites.io/api/v1/healthsites/facilities?extent=-4.0,12.0,12.0,18.0
-
-
 ## SEARCH
 ### Search facilities 
 _search facilities by key words. By default, it will be retrieve with Json format_
 
-**URL**
-> http://healthsites.io/api/v1/healthsites/search
+**URL Sample**
+> https://healthsites.io/api/v1/healthsites/search?search_type=facility&name=bandung&format=json : [response snippet](https://github.com/healthsites/healthsites/wiki/API#json-array)
+
+> https://healthsites.io/api/v1/healthsites/search?search_type=facility&name=bandung&format=xml : [response snippet](https://github.com/healthsites/healthsites/wiki/API#xml-array)
+
+> https://healthsites.io/api/v1/healthsites/search?search_type=facility&name=bandung&format=geojson : [response snippet](https://github.com/healthsites/healthsites/wiki/API#geojson)
 
 
 **GET Parameters (required)**
@@ -60,11 +64,6 @@ _search facilities by key words. By default, it will be retrieve with Json forma
 
 **GET Parameters (optional)**
 > **format** - _parameter that is used to change return format. [json/xml]_
-
-**Sample**
-> https://healthsites.io/api/v1/healthsites/search?search_type=placename&name=Cape%20Town
-
-> https://healthsites.io/api/v1/healthsites/search?search_type=facility&name=bandung
 
 
 

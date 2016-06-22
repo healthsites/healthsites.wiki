@@ -25,7 +25,7 @@ _Get all of facilties in healthsites, returning with details of each of facility
 
 
 
-### getting all facilities within boxed geographical area
+### 1.2 getting all facilities within boxed geographical area
 _Get all of facilties within boxed geographical area, returning with details of each of facility. By default, it will be retrieve with Json format_
 
 _Result set will be truncated to 1000 records. If you need larger datasets, please use our data extract page._
@@ -45,8 +45,8 @@ _Result set will be truncated to 1000 records. If you need larger datasets, plea
 > **facility_type** - _use this parameter to filter by facility type_
 > **format** - _parameter that is used to change return format. [json/xml]_
 
-## SEARCH
-### Search facilities 
+## 2. SEARCH
+### 2.1 Search facilities 
 _search facilities by key words. By default, it will be retrieve with Json format_
 
 **URL Sample**
@@ -67,8 +67,8 @@ _search facilities by key words. By default, it will be retrieve with Json forma
 
 
 
-## FACILITY
-### Get Facility Detail
+## 3. FACILITY
+### 3.1 Get Facility Detail
 _get facility details using uuid. By default, it will be retrieve with Json format_
 
 **URL Sample**
@@ -87,7 +87,7 @@ _get facility details using uuid. By default, it will be retrieve with Json form
 > **format** - _parameter that is used to change return format. [json/xml]_
 
 
-### Get Synonyms Of facilty
+### 3.2 Get Synonyms Of facilty
 _get synonyms or duplication of facility. By default, it will be retrieve with Json format_
 
 

@@ -90,8 +90,13 @@ _get facility details using uuid. By default, it will be retrieve with Json form
 ### Get Synonyms Of facilty
 _get synonyms or duplication of facility. By default, it will be retrieve with Json format_
 
-**URL**
-> http://healthsites.io/api/v1/healthsites/facility/details
+
+**URL Sample**
+> https://healthsites.io/api/v1/healthsites/facility/synonyms?uuid=3dab329d2bdd4b3fbedf93746101dfbd&format=json : [response snippet](https://github.com/healthsites/healthsites/wiki/API#json)
+
+> https://healthsites.io/api/v1/healthsites/facility/synonyms?uuid=3dab329d2bdd4b3fbedf93746101dfbd&format=xml : [response snippet](https://github.com/healthsites/healthsites/wiki/API#xml)
+
+> https://healthsites.io/api/v1/healthsites/facility/synonyms?uuid=3dab329d2bdd4b3fbedf93746101dfbd&format=geojson : [response snippet](https://github.com/healthsites/healthsites/wiki/API#geojson)
 
 
 **GET Parameters (required)**
@@ -100,9 +105,6 @@ _get synonyms or duplication of facility. By default, it will be retrieve with J
 
 **GET Parameters (optional)**
 > **format** - _parameter that is used to change return format. [json/xml]_
-
-**Sample**
-> https://healthsites.io/api/v1/healthsites/facility/synonyms?uuid=47d5bd1449d143c99b9ba0042d31cfdd
 
 ***
 ## responses

@@ -9,7 +9,11 @@ But, **name, source, geom, version, uuid and date_modified** is mandatory attrib
 _Get all of facilties in healthsites, returning with details of each of facility. By default, it will be retrieve with Json format_
 
 **URL Sample**
-> https://healthsites.io/api/v1/healthsites/facilities?page=1
+> https://healthsites.io/api/v1/healthsites/facilities?page=1&format=json : [response snippet](https://github.com/healthsites/healthsites/wiki/API#json-array)
+
+> https://healthsites.io/api/v1/healthsites/facilities?page=1&format=xml : [response snippet](https://github.com/healthsites/healthsites/wiki/API#xml-array)
+
+> https://healthsites.io/api/v1/healthsites/facilities?page=1&format=xml : [response snippet](https://github.com/healthsites/healthsites/wiki/API#geojson)
 
 
 **GET Parameters (required)**
@@ -18,8 +22,6 @@ _Get all of facilties in healthsites, returning with details of each of facility
 
 **GET Parameters (optional)**
 > **format** - _parameter that is used to change return format. [json/xml/geojson]_
-
-
 
 
 

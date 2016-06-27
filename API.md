@@ -28,7 +28,7 @@ _Get all of facilties in healthsites, returning with details of each of facility
 ### 1.2 getting all facilities within boxed geographical area
 _Get all of facilties within boxed geographical area, returning with details of each of facility. By default, it will be retrieve with Json format_
 
-_Result set will be truncated to 1000 records. If you need larger datasets, please use our data extract page._
+_Result set will be truncated to 100 records. If you need larger datasets, please use our data extract page or use page parameter._
 
 **URL Sample**
 > https://healthsites.io/api/v1/healthsites/facilities?extent=-4.0,12.0,12.0,18.0&format=json : [response snippet](https://github.com/healthsites/healthsites/wiki/API#json-array)
@@ -42,7 +42,7 @@ _Result set will be truncated to 1000 records. If you need larger datasets, plea
 > **extent** : Geographical area that in decimal degree
 
 **GET Parameters (optional)**
-> **facility_type** - _use this parameter to filter by facility type_
+> **page** - _each page contains maximum 100 healthsites_
 > **format** - _parameter that is used to change return format. [json/xml]_
 
 ## 2. SEARCH

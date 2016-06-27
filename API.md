@@ -43,6 +43,7 @@ _Result set will be truncated to 100 records. If you need larger datasets, pleas
 
 **GET Parameters (optional)**
 > **page** - _each page contains maximum 100 healthsites_
+
 > **format** - _parameter that is used to change return format. [json/xml]_
 
 ## 2. SEARCH

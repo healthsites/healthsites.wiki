@@ -4,6 +4,8 @@
 
 Quote - 'I work in a Primary health care organisation and visit healthsites.io regularly'
 
+![community_health_workers](https://cloud.githubusercontent.com/assets/38838/16728975/8bd1ab0c-4761-11e6-8071-677c2a4329f2.jpg)
+
 ## Needs
 
 ## Serve by

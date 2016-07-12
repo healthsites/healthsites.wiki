@@ -1,6 +1,8 @@
 # Problem statement
 
-healthsites.io software was designed to enable hospital administrators to map healthsites. Currently hospital administrators and primary health care workers are not able to collabote in the mapping and sharing of healthsite data which means that they their data remains static and potentialy go's out of data when it changes. How might we develop mapping software so that hospital administrators and primary health care workers can collaborate in keeping healthsite data accurate.
+healthsites.io software was designed to enable hospital administrators to map healthsites and keep their lists accurate and up to date. Currently hospital administrators and primary health care workers are not able to collaborate in the mapping and sharing of healthsite data which means that they their data remains static and potentialy go's out of data when it changes. How might we develop mapping software so that hospital administrators and primary health care workers can collaborate in keeping healthsite data accurate.
+
+![step-1](https://cloud.githubusercontent.com/assets/38838/16759881/05c910da-4811-11e6-9ff0-2ba4fe10c949.png)
 
 # Data capture agent
 

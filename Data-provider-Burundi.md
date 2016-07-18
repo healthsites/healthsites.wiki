@@ -10,5 +10,5 @@ https://docs.google.com/spreadsheets/d/1MwdypGhSp4D4r_vgGzbjbLxhPEg3lSlhaMK_esyV
 # Next steps
 1. Transfer the data from the 'OCHA list' to the 'healthsites.io Burundi list' for review.
 2. Link the locations to OSM ID's
-3. For getting link, for every location, we need node id, and also it's type
-4. the type is nodes, ways, and relations, and put on spreadsheet so healthsite could parse it
+3. For getting link, for every location, we need **node id**, and also it's type
+4. the type is **nodes, ways, and relations**, and put on spreadsheet so healthsite could parse it

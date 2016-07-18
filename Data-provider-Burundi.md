@@ -1,6 +1,8 @@
 # Overview
 The OCHA list has been shared with healthsites.io so that it can pass through the data-life cycle and potentially receive updates and validations before returning to OSM.  
 
+![burundi-healthsites](https://cloud.githubusercontent.com/assets/38838/16909644/da864c5c-4ccb-11e6-909d-d0df508c250f.png)
+
 # OCHA list
 https://docs.google.com/spreadsheets/d/1ITzA7wMjNAyzF-HEH98qB0X6Xz-Cethi7o7dYQD_UU8/edit?usp=sharing
 

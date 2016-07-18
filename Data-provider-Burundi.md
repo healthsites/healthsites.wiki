@@ -9,4 +9,5 @@ https://docs.google.com/spreadsheets/d/1MwdypGhSp4D4r_vgGzbjbLxhPEg3lSlhaMK_esyV
 
 # Next steps
 Transfer the data from the 'OCHA list' to the 'healthsites.io Burundi list' for review.
+Link the locations to OSM ID's
 

@@ -23,5 +23,11 @@ https://docs.google.com/spreadsheets/d/1MwdypGhSp4D4r_vgGzbjbLxhPEg3lSlhaMK_esyV
 ## Current healthsites Burundi page and shape file
 https://healthsites.io/map?country=Burundi
 
+## PSI Burundi
+http://www.psi.org/country/burundi/#about
+
+## GIS core
+http://www.giscorps.org/
+
 ## WHO Burundi
 http://www.who.int/hac/crises/bdi/en/

@@ -16,3 +16,9 @@ https://docs.google.com/spreadsheets/d/1MwdypGhSp4D4r_vgGzbjbLxhPEg3lSlhaMK_esyV
 4. The type is **nodes, ways, and relations**, and put on spreadsheet so healthsite could parse it
 5. Update the healthsites template and JSON to include the contact number
 6. Engage organisations who are able to validate healthsites
+
+
+# Links
+
+## WHO Burundi
+http://www.who.int/hac/crises/bdi/en/

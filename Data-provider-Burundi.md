@@ -20,5 +20,8 @@ https://docs.google.com/spreadsheets/d/1MwdypGhSp4D4r_vgGzbjbLxhPEg3lSlhaMK_esyV
 
 # Links
 
+## Current healthsites Burundi page and shape file
+https://healthsites.io/map?country=Burundi
+
 ## WHO Burundi
 http://www.who.int/hac/crises/bdi/en/

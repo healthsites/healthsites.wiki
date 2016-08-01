@@ -26,7 +26,7 @@ https://healthsites.io/map?country=Burundi
 ## PSI Burundi
 http://www.psi.org/country/burundi/#about
 
-## GIS core
+## GIS corps
 http://www.giscorps.org/
 
 ## WHO Burundi

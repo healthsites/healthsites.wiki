@@ -31,3 +31,7 @@ Making it easy to receive updates from the field and either accept, reject or mo
 ![step-1](https://cloud.githubusercontent.com/assets/38838/16759881/05c910da-4811-11e6-9ff0-2ba4fe10c949.png)
 
 https://healthsites.io/#lifecycle
+
+# healthsites Location validation Index (LVI)
+
+![location-validation-index 2](https://cloud.githubusercontent.com/assets/38838/17290022/552f8cee-57d4-11e6-9c55-3662c6dbe0df.png)

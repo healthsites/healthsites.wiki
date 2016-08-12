@@ -3,7 +3,8 @@
 These are the major milestones planned for healthsites. The user stories are [here](https://github.com/healthsites/healthsites/issues)
 
 ![healthsites io-roadmap1 1](https://cloud.githubusercontent.com/assets/38838/15143190/61ddc5de-16a0-11e6-82c4-f53a9bc66c90.png)
-![healthsites io-roadmap](https://cloud.githubusercontent.com/assets/38838/14965220/0fae7670-10a4-11e6-8ff9-b5c11f8ed00a.png)
+![healthsites io-roadmap 1](https://cloud.githubusercontent.com/assets/38838/17620513/bf988d98-6084-11e6-924c-27517a63a92b.png)
+
 
 
 ## Upload report

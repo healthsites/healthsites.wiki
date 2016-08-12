@@ -6,6 +6,8 @@
 
 [Healthsite attributes](https://github.com/healthsites/healthsites/wiki/Healthsite-attributes)
 
+[Location Validation Index)(https://github.com/healthsites/healthsites/wiki/Location-Validation-Index)
+
 [Healthsites MoU](https://github.com/healthsites/healthsites/wiki/Healthsites-MoU)
 
 [OSM data import](https://github.com/konektaz/healthsites/wiki/OSM-data-import)

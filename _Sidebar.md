@@ -10,6 +10,8 @@
 
 [Healthsites MoU](https://github.com/healthsites/healthsites/wiki/Healthsites-MoU)
 
+[Burundi FOD](https://github.com/healthsites/healthsites/wiki/Data-provider-Burundi)
+
 [OSM data import](https://github.com/konektaz/healthsites/wiki/OSM-data-import)
 
 [Healthsites API](https://github.com/healthsites/healthsites/wiki/API)

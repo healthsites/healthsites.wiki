@@ -70,6 +70,17 @@ This list was shared by the International Hospital Federation
 }
 ```
 
+# 22/08/16 - OSM import
+
+1. Run the import script
+1. See how many new objects are in the list
+1. See how many of the new objects have exactly the same lat/long as objects in healthsites.io
+
+
+Notes:
+We can set a lat/long tolerance buffer around the centroid
+
+
 [Humanitarian OSM Tags/Humanitarian Data Model](http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags/Humanitarian_Data_Model#Health_Facility)
 
 

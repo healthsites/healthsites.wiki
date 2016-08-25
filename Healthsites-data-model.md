@@ -1,5 +1,5 @@
 ## healthsites.io upload CSV
-[.CSV template](https://docs.google.com/spreadsheets/d/1qzz6nNgPQ-kbsbiNfziG9E-7iJvk9hYI3uRk6J70hxA/edit?usp=sharing) of healthsite.io attibutes
+[.CSV template](https://docs.google.com/spreadsheets/d/1ZJGEA5htgzWMhGG_QeZNz31Jp9vQyWovRLcuIuibTWw/edit?usp=sharing) of healthsite.io attibutes
 
 ## Planned features:
 

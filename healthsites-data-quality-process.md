@@ -1,5 +1,7 @@
 # Plan for improving the data quality in Healthsites
 
+As we move through the data life cycle this page will define the process and functionality being used to improve the quality of the data.
+
 https://healthsites.io/#lifecycle
 
 ## Duplicates 

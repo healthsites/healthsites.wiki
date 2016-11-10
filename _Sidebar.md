@@ -2,7 +2,7 @@
 
 [Healthsites roadmap](https://github.com/konektaz/healthsites/wiki/Healthsites-roadmap)
 
-[Healthsites roadmap](https://github.com/healthsites/healthsites/wiki/Data-lifecycle)
+[Healthsites data life cycle](https://github.com/healthsites/healthsites/wiki/Data-lifecycle)
 
 [Healthsites data model](https://github.com/healthsites/healthsites/wiki/Healthsites-data-model)
 

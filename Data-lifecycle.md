@@ -1,10 +1,10 @@
-![Healthsites data lifecycle](http://healthsites.mashastudio.net/img/step-1.png)
 
-# Import from OSM
-# Import for Health institutions
-# Invite discovery and user validation
-# Trusted user validation
-# Share back to OSM
+#healthsites backlog
+
+
+#Chat spaces
+https://gitter.im/healthsites/healthsites
+https://gitter.im/hotosm/health
 
 # Meeting notes - 181115
 
@@ -49,6 +49,12 @@ The working group would include diverse persona's who would behave in different 
 * OSM data administrator
 
 # Links
+
+## Meeting notes 
+https://pad.riseup.net/p/kRYkzMd9xWrI
+
+##OSM mapping
+https://docs.google.com/spreadsheets/d/1ycaqJH-GHHs-Z5wyNpRaWOh8HWCZpSz_K-nz5a34imw/edit?usp=sharing
 
 http://wiki.openstreetmap.org/wiki/Proposed_features/Healthcare_2.0
 

@@ -7,6 +7,8 @@
 
 ![osm-data-update-process - standard 1](https://cloud.githubusercontent.com/assets/38838/20188271/dda1c46c-a76f-11e6-9eb9-99541c9e2cfe.png)
 
+https://github.com/healthsites/healthsites/issues/881
+
 #Chat spaces
 * https://gitter.im/healthsites/healthsites
 * https://gitter.im/hotosm/health

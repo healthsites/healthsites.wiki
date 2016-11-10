@@ -3,6 +3,10 @@
 
 [Backlog](https://github.com/healthsites/healthsites/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Version+2.1%22)
 
+# Envisaged life cycle
+
+![osm-data-update-process - standard 1](https://cloud.githubusercontent.com/assets/38838/20188271/dda1c46c-a76f-11e6-9eb9-99541c9e2cfe.png)
+
 #Chat spaces
 * https://gitter.im/healthsites/healthsites
 * https://gitter.im/hotosm/health

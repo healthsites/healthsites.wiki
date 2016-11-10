@@ -1,6 +1,7 @@
 
 #healthsites backlog
 
+[Backlog](https://github.com/healthsites/healthsites/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Version+2.1%22)
 
 #Chat spaces
 https://gitter.im/healthsites/healthsites

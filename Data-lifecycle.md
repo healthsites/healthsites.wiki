@@ -5,8 +5,6 @@
 
 # Envisaged life cycle
 
-![osm-data-update-process - standard 2](https://cloud.githubusercontent.com/assets/38838/20224682/8eb9aa86-a837-11e6-888e-5bab96f91f7f.png)
-
 Color |Data status
 ----|-------
 Blue | Good data
@@ -14,6 +12,7 @@ Green | OSM raw data
 Red | Truster user data not in OSM
 Yellow | OSM user data	
 
+![osm-data-update-process - standard 2](https://cloud.githubusercontent.com/assets/38838/20224682/8eb9aa86-a837-11e6-888e-5bab96f91f7f.png)
 
 Step |Action 
 ----|-------

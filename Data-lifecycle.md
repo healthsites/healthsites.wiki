@@ -13,6 +13,7 @@ Red | Truster user data not in OSM
 Yellow | OSM user data	
 
 ![osm-data-update-process - standard 2](https://cloud.githubusercontent.com/assets/38838/20224682/8eb9aa86-a837-11e6-888e-5bab96f91f7f.png)
+
 Step |Action 
 ----|-------
 1-2 | OSM import

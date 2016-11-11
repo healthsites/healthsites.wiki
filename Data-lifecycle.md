@@ -9,7 +9,6 @@
 
 Color |Data status
 ----|-------
-
 Blue | Good data
 Green | OSM raw data
 Red | Truster user data not in OSM

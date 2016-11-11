@@ -24,7 +24,7 @@ Yellow | OSM user data
 
 Step |Action 
 ----|-------
-1-2 | OSM import
+[1-2](https://github.com/healthsites/healthsites/issues/856) | OSM import
 3-4 | .csv health facility upload
 4-5 | ID diff and present masterisation and update options. Update OSM/HS
 6-7 | .csv health facility upload

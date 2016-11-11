@@ -5,7 +5,30 @@
 
 # Envisaged life cycle
 
-![osm-data-update-process - standard 1](https://cloud.githubusercontent.com/assets/38838/20188271/dda1c46c-a76f-11e6-9eb9-99541c9e2cfe.png)
+![osm-data-update-process - standard 2](https://cloud.githubusercontent.com/assets/38838/20224682/8eb9aa86-a837-11e6-888e-5bab96f91f7f.png)
+
+Color |Data status
+----|-------
+
+Blue | Good data
+Green | OSM raw data
+Red | Truster user data not in OSM
+Yellow | OSM user data	
+
+
+Step |Action 
+----|-------
+1-2 | OSM import
+3-4 | .csv health facility upload
+4-5 | ID diff and present masterisation and update options. Update OSM/HS
+6-7 | .csv health facility upload
+7-8 | ID diff and present masterisation and update options. Update OSM/HS
+9-10 | OSM User update. Sync to HS
+10-11-12 | Update notification to validation agent
+12-13 | Review update and accept or reject. Update OSM/HS
+14-15 | OSM User update. Sync to HS
+15-16-17 | Update notification to validation agent
+17-18 | Review update and accept or reject. Update OSM/HS
 
 https://github.com/healthsites/healthsites/issues/881
 

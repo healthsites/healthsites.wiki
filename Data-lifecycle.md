@@ -7,10 +7,10 @@
 
 How to make OSM the primary database of healthsite data..two databases..
 
-## healthsites.io database
+## 1 - healthsites.io database
 A cache in order to efficiently display/search/group/aggregate data.
 
-## OSM database
+## 2 - OSM database
 Primary data storage
 
 Color |Data status

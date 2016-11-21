@@ -9,6 +9,10 @@ How to make OSM the primary database of healthsite data..two databases..
 
 ![healthsites io-osm-data-life-cycle - page 1](https://cloud.githubusercontent.com/assets/38838/20478336/93ba327a-afd1-11e6-82b5-09950e4906b4.png)
 
+* HS - editor: Write updates to healthsites dorectly to OSM database
+* OSM - HS: Determine the difference between HS and OSM and publish a diff file
+* Diff - maproulette.org: Share the diff file with maproulette.org
+
 ## 1 - healthsites.io database
 A cache in order to efficiently display/search/group/aggregate data.
 

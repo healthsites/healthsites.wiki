@@ -3,6 +3,7 @@
 These are the major milestones planned for healthsites. The user stories are [here](https://github.com/healthsites/healthsites/issues)
 
 To partner with us and help develop this roadmap please get in [contact](https://healthsites.io/contact/).
+[@sharehealthdata](https://twitter.com/sharehealthdata)
 
 ## OSM data editing module
 We will update the healthsite.io editing feature to write directly to the OSM data infrastructure. 

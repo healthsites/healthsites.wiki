@@ -2,31 +2,28 @@
 
 These are the major milestones planned for healthsites. The user stories are [here](https://github.com/healthsites/healthsites/issues)
 
-![healthsites io-roadmap1 1](https://cloud.githubusercontent.com/assets/38838/15143190/61ddc5de-16a0-11e6-82c4-f53a9bc66c90.png)
-![healthsites io-roadmap 1](https://cloud.githubusercontent.com/assets/38838/17620513/bf988d98-6084-11e6-924c-27517a63a92b.png)
+## OSM data editing module
+We will update the healthsite.io editing feature to write directly to the OSM data infrastructure. 
+The healthsites.io database will be used to cache the data in order to efficiently display/search/group/aggregate data as well as triage and validate data before pushing it to the OSM project.
+The Oauth service will be updated to enable OSM users to login with their OSM profiles.
 
+## OSM synchronisation
 
+We will query the OSM DB for updates and ensure that these updates get pulled through to the healthsites.io database.
 
-## Upload report
+## Masterisation process
+We will review the Masterisation functionality and present opportunities for Missingmaps tasks.
+This could take the form of presenting opportunities on healthsites.io for masterisation to ‘trusted users’
+We could also present .csv healthsite lists for Maproulette users to use.
 
-Definition of the updates made to the locations
+## Landing page redesign
+_Healthsites is a global initiative to put every health facility in the world on the map to strengthen health systems. We’re building the tools and community to share and update health facility data. We work with the OpenStreetMap community to bring together citizens and national health agencies to make health facility data open and accessible to improve health systems around the world._
 
-## Export options
+_Anyone can contribute to Healthsites. Join partners like the Humanitarian OpenStreetMap Team, the International Committee of the Red Cross, Medecins Sans Frontières, the International Hospital Federation and others to support health facility mapping projects or update and validate existing health facility information. Join in at healthsites.io._
 
-*Downloadable in open formats. (.CSV, .JSON..)
-*Access to health care location data via a documented API
+## Mobile app development
+Development of a Mobile application that extends the primary healthsite functionality to mobile users.
 
-## Location Validation Framework
+## API 
+We will further develop the API to make the data more accessible and useful 
 
-Every attribute can have one or more associated validators, validator functionality can range from a simple: “email address should look like an email address’ to more complex which even rely on external services like: “check if the Locality address is similar to results returned by external geocoding services” or “check if the telephone number is correct by manually calling the number and verifying”
-
-Due to the nature of validations, most will be executed as a asynchronous tasks, which will as a result create more validation tasks that require user feedback, for example: a Locality similarity validator might detect two similar Localities so a user needs to manually mark one of the similar Localities as duplicate 
-
-LVI calculation will be based on all collected history of changes, validator results, user reputations, ...
-
-![healthsites io-validation-framework](https://cloud.githubusercontent.com/assets/38838/13633240/b763b0d6-e5e5-11e5-8306-2f3e3783c124.png)
-
-
-## Synchronise with OpenStreetMap 
-
-Import healthsites data from OpenStreetMap and organisations focused on health care, validate and improve the data, then share back to the OpenStreetMap project.

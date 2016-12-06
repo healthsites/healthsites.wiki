@@ -2,6 +2,8 @@
 
 These are the major milestones planned for healthsites. The user stories are [here](https://github.com/healthsites/healthsites/issues)
 
+To partner with us and help develop this roadmap please get in [contact](https://healthsites.io/contact/).
+
 ## OSM data editing module
 We will update the healthsite.io editing feature to write directly to the OSM data infrastructure. 
 The healthsites.io database will be used to cache the data in order to efficiently display/search/group/aggregate data as well as triage and validate data before pushing it to the OSM project.

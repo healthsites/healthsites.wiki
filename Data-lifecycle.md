@@ -9,7 +9,7 @@ How to make OSM the primary database of healthsite data.
 
 ![data-life-cycle](https://cloud.githubusercontent.com/assets/38838/21852116/1e5e522c-d812-11e6-8fcd-630b79995956.png)
 
-* HS - editor: Write updates to healthsites directly to OSM database
+* HS - editor - OSM: Updates made to healthsites are saved directly to OSM database
 * OSM - HS: Determine the difference between HS and OSM and publish a diff file
 * Diff - maproulette.org: Share the diff file with maproulette.org
 

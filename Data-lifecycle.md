@@ -19,6 +19,11 @@ A cache in order to efficiently display/search/group/aggregate data.
 ## 2 - OSM database
 Primary data storage
 
+
+***
+
+# Envisaged process flows
+
 Color |Data status
 ----|-------
 Blue | Good data

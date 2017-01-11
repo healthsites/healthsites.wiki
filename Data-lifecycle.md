@@ -5,7 +5,7 @@
 
 # Envisaged life cycle
 
-How to make OSM the primary database of healthsite data..two databases..
+How to make OSM the primary database of healthsite data.
 
 ![healthsites io-osm-data-life-cycle](https://cloud.githubusercontent.com/assets/38838/20478336/93ba327a-afd1-11e6-82b5-09950e4906b4.png)
 * HS - editor: Write updates to healthsites directly to OSM database

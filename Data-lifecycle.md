@@ -31,7 +31,7 @@ Green | OSM raw data
 Red | Truster user data not in OSM
 Yellow | OSM user data	
 
-![osm-data-update-process](https://cloud.githubusercontent.com/assets/38838/21852514/9e893ee8-d813-11e6-85e7-34fce3b93b47.png width="100%")
+![osm-data-update-process](https://cloud.githubusercontent.com/assets/38838/21852514/9e893ee8-d813-11e6-85e7-34fce3b93b47.png width="1000")
 
 Step |Action 
 ----|-------

@@ -49,6 +49,18 @@ Step |Action
 
 https://github.com/healthsites/healthsites/issues/881
 
+# OSM data release questions
+
+As an OSM data Administrator I want to explain to a potential data provider what it means to release data under an ODBL license.
+
+## Questions to ask
+
+## ODBL license  
+
+http://opendatacommons.org/licenses/odbl/
+http://opendatacommons.org/licenses/odbl/summary/
+http://opendatacommons.org/licenses/odbl/1.0/
+
 #Chat spaces
 * https://gitter.im/healthsites/healthsites
 * https://gitter.im/hotosm/health

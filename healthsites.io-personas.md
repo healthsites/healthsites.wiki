@@ -1,7 +1,8 @@
-# Problem statement
+# Person with a disability..need to specify
 
-healthsites.io software was designed to enable hospital administrators to map healthsites and keep their lists accurate and up to date. Currently hospital administrators and primary health care workers are not able to collaborate in the mapping and sharing of healthsite data which means that they their data remains static and potentialy go's out of data when it changes. How might we develop mapping software so that hospital administrators and primary health care workers can collaborate in keeping healthsite data accurate.
+## Needs
 
+## Serve by
 
 # Data capture agent
 
@@ -26,12 +27,3 @@ Accurate healthsite data so that health administration can be accurately and tim
 ## Serve by
 Making it easy to receive updates from the field and either accept, reject or modify 
 
-# healthsites data life cycle
-
-![step-1](https://cloud.githubusercontent.com/assets/38838/16759881/05c910da-4811-11e6-9ff0-2ba4fe10c949.png)
-
-https://healthsites.io/#lifecycle
-
-# healthsites Location validation Index (LVI)
-
-![location-validation-index 2](https://cloud.githubusercontent.com/assets/38838/17290022/552f8cee-57d4-11e6-9c55-3662c6dbe0df.png)

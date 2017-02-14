@@ -10,6 +10,8 @@
 
 [Location Validation Index](https://github.com/healthsites/healthsites/wiki/Location-Validation-Index)
 
+[Personas](https://github.com/healthsites/healthsites/wiki/healthsites.io-personas)
+
 [Healthsites MoU](https://github.com/healthsites/healthsites/wiki/Healthsites-MoU)
 
 [Burundi FOD](https://github.com/healthsites/healthsites/wiki/Data-provider-Burundi)

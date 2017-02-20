@@ -4,6 +4,7 @@ https://github.com/hotosm/health/wiki/Health-facility-tagging-within-OSM-(propos
 ## healthsites.io upload CSV
 [.CSV template](https://docs.google.com/spreadsheets/d/14Mqva1w6O-XMTCj4WoV7CAEZ5Jo4c2qm-fud_sH4RYg/edit?usp=sharing) of healthsite.io attibutes
 
+
 ## Planned features:
 
 * Track user activity and validate contributions, use accumulated ‘points’ as a social currency to start building a network of reputations.

@@ -13,6 +13,10 @@ https://github.com/hotosm/health/wiki/Health-facility-tagging-within-OSM-(propos
 * Location Validation Framework
 * Each change in state should be accompanied by a uniquely referenceable version state for that record. e.g. http://healthsites.io/77867247632/1 would give the status as at version 1 of the record identified by UUID 77867247632
 
+# Tagging_in_Support_of_Women_and_Girls
+
+http://wiki.openstreetmap.org/wiki/Tagging_in_Support_of_Women_and_Girls
+
 ## healthsites data model concepts
 
 * Every attribute can have one or more associated validators, 

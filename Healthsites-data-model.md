@@ -17,6 +17,10 @@ https://github.com/hotosm/health/wiki/Health-facility-tagging-within-OSM-(propos
 
 http://wiki.openstreetmap.org/wiki/Tagging_in_Support_of_Women_and_Girls
 
+# Kathmandu Living Labs/exposuresurvey
+
+http://wiki.openstreetmap.org/wiki/Kathmandu_Living_Labs/exposuresurvey#Health_Facility
+
 ## healthsites data model concepts
 
 * Every attribute can have one or more associated validators, 

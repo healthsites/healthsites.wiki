@@ -8,7 +8,7 @@
 
 | No. | Validation | Healthsite Attribute | value | Data Type | Max Length | Name in OSM |
 | ----|-------|-------- |----- |----- |----- |----- |
-1. | mandatory | uuid | unique id | char | 32 | 
+| 1. | mandatory | uuid | unique id | char | 32 | 
 1. | mandatory | uuid | unique id | char | 32 | 
 2. | mandatory | upstream_id| upstream ID | char | 32 |osm_id
 3. | mandatory | date-modified| date time stamp of data modification | date |  |

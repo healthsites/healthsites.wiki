@@ -2,7 +2,7 @@ Healthsites is a framework for capturing, publishing and sharing critical health
 
 # Vision
 
-To build a free, curated, global, canonical source of healthcare location data
+To build a curated, open data commons of health facility data with OpenStreetMap
 
 #Supporting objectives
 

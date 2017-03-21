@@ -14,7 +14,7 @@ To build a curated, open data commons of health facility data with OpenStreetMap
 * The data is available under an open license (ODBL)
 * The data is available for download in a accessible formats like .csv, shp, kml etc.
 * The data is available through an API
-* The data is fed back into OpenStreetMap
+* healthsites.io uses the OpenStreetMap data infrastructure to store the data
 
 #Accurate
 * The data is up to date and accurate

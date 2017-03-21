@@ -1,3 +1,9 @@
+# Health Facility Administrator - Ministry of Health
+
+## Needs
+
+## Serve by
+
 # Person with a disability..need to specify
 
 ## Needs
@@ -15,6 +21,15 @@ To be able to do her work while 'seemlessly' doing updates for 'head office'
 
 ## Serve by
 Integrating data updates with existing processes
+
+# Healthsite trusted user
+
+## Needs
+Ability to easily update healthsite data
+Feedback from validation agent regarding proposed update
+
+## Serve by
+Presenting healthsite update service through a medium that is seamless (mobile app...?)
 
 # Healthsite validation agent
 

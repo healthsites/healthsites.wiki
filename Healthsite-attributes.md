@@ -9,7 +9,6 @@
 | No. | Validation | Healthsite Attribute | value | Data Type | Max Length | Name in OSM |
 | ----|-------|-------- |----- |----- |----- |----- |
 | 1. | mandatory | uuid | unique id | char | 32 | 
-| 1. | mandatory | uuid | unique id | char | 32 | 
 | 2. | mandatory | upstream_id| upstream ID | char | 32 |osm_id
 | 3. | mandatory | date-modified| date time stamp of data modification | date |  |
 | 4. | mandatory| name	| Name of the facility local name and in English | text | -| name=* + name:en=*
@@ -20,20 +19,20 @@
 # Core
 **All of core attributes use "Text" Data Type**
 
-No. |validation  | Healthsite Attribute | value | Type | Name in OSM
-----|-------|--------| ----------------- | -----------------| -----------------
-5. |core |type | Hospital, Medical and Orthopaedic clinics | - | -----------------
-6. |core |physical-address (1)| address | Hospital, Medical and Orthopaedic clinics| addr:full=* .
-7. |core |contact-number| number including international dialing code (+250 252 588888) | Hospital, Medical and Orthopaedic clinics| contact:phone=*
-8. |core|nature-of-facility| clinic without beds, clinic with beds, first referral hospital, second referral hospital or General hospital, tertiary level including University hospital | Hospital, Medical and Orthopaedic clinics| health_facility:type
-9. |core|scope-of-service| all type of services, specialized care, general acute care, rehabilitation care, old age/hospice care. | Hospital, Medical and Orthopaedic clinics| -----------------
-10. |core|operation (2) | 24/24 &7/7 ; open only during business hours ; other (specify) | Hospital, Medical and Orthopaedic clinics| opening_hours=*
-11. |core|inpatient-service (3)| Number of full time beds, number of part time beds | Hospital, Medical and Orthopaedic clinics| health_facility:bed=*
-12. |core|ancillary-services| Operating theater, laboratory, imaging equipment, intensive care unit, Emergency department | Hospital, Medical and Orthopaedic clinics| -----------------
-13. |core |activities| medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care | Hospital, Medical and Orthopaedic clinics| -----------------
-14. |core|staff (4)| X full time equivalent doctors and Y full time equivalent Nurse, Level of competency of the Health workers | Hospital, Medical and Orthopaedic clinics| medical_staff:=
-15. |core|ownership| public, private not for profit, private commercial | Hospital, Medical and Orthopaedic clinics| operator:type=*
-16. |core|raw-data-archive-URL (5) | a link to the raw data file (.csv ect) | Hospital, Medical and Orthopaedic clinics| -----------------
+| No. |validation  | Healthsite Attribute | value | Type | Name in OSM
+|----|-------|--------| ----------------- | -----------------| -----------------
+| 5. |core |type | Hospital, Medical and Orthopaedic clinics | - | -----------------
+| 6. |core |physical-address (1)| address | Hospital, Medical and Orthopaedic clinics| addr:full=* .
+| 7. |core |contact-number| number including international dialing code (+250 252 588888) | Hospital, Medical and Orthopaedic clinics| contact:phone=*
+| 8. |core|nature-of-facility| clinic without beds, clinic with beds, first referral hospital, second referral hospital or General hospital, tertiary level including University hospital | Hospital, Medical and Orthopaedic clinics| health_facility:type
+| 9. |core|scope-of-service| all type of services, specialized care, general acute care, rehabilitation care, old age/hospice care. | Hospital, Medical and Orthopaedic clinics| -----------------
+| 10. |core|operation (2) | 24/24 &7/7 ; open only during business hours ; other (specify) | Hospital, Medical and Orthopaedic clinics| opening_hours=*
+| 11. |core|inpatient-service (3)| Number of full time beds, number of part time beds | Hospital, Medical and Orthopaedic clinics| health_facility:bed=*
+| 12. |core|ancillary-services| Operating theater, laboratory, imaging equipment, intensive care unit, Emergency department | Hospital, Medical and Orthopaedic clinics| -----------------
+| 13. |core |activities| medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care | Hospital, Medical and Orthopaedic clinics| -----------------
+| 14. |core|staff (4)| X full time equivalent doctors and Y full time equivalent Nurse, Level of competency of the Health workers | Hospital, Medical and Orthopaedic clinics| medical_staff:=
+| 15. |core|ownership| public, private not for profit, private commercial | Hospital, Medical and Orthopaedic clinics| operator:type=*
+| 16. |core|raw-data-archive-URL (5) | a link to the raw data file (.csv ect) | Hospital, Medical and Orthopaedic clinics| -----------------
 
 
 

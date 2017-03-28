@@ -1,0 +1,22 @@
+# Accessibility
+
+Accessibility refers to the design of products, devices, services, or environments for people who experience disabilities.
+
+# User stories
+
+As a disabled person I would like to know where to go to get health services and how to get there with my disability.
+
+https://github.com/healthsites/healthsites/labels/accessibility
+https://github.com/healthsites/healthsites/labels/disabilities
+https://github.com/healthsites/healthsites/labels/routing
+
+# Personas
+https://github.com/healthsites/healthsites/wiki/healthsites.io-personas
+
+# Links
+http://wiki.openstreetmap.org/wiki/Disabilities
+http://wiki.openstreetmap.org/wiki/Routing
+http://wiki.openstreetmap.org/wiki/Disabilities
+
+
+

@@ -16,6 +16,8 @@
 
 [Burundi FOD](https://github.com/healthsites/healthsites/wiki/Data-provider-Burundi)
 
+[Healthsite-accessibility](https://github.com/healthsites/healthsites/wiki/Healthsite-accessibility)
+
 [OSM data import](https://github.com/konektaz/healthsites/wiki/OSM-data-import)
 
 [Healthsites API](https://github.com/healthsites/healthsites/wiki/API)

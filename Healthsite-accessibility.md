@@ -14,11 +14,11 @@ https://github.com/healthsites/healthsites/labels/routing
 https://github.com/healthsites/healthsites/wiki/healthsites.io-personas
 
 # Links
-http://wiki.openstreetmap.org/wiki/Disabilities
-http://wiki.openstreetmap.org/wiki/Routing
-http://wiki.openstreetmap.org/wiki/Disabilities
-http://www.geog.uni-heidelberg.de/gis/cap4access_en.html
-http://tools.cap4access.eu/
+* http://wiki.openstreetmap.org/wiki/Disabilities
+* http://wiki.openstreetmap.org/wiki/Routing
+* http://wiki.openstreetmap.org/wiki/Disabilities
+* http://www.geog.uni-heidelberg.de/gis/cap4access_en.html
+* http://tools.cap4access.eu/
 
 
 

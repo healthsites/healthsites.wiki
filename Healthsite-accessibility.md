@@ -17,6 +17,8 @@ https://github.com/healthsites/healthsites/wiki/healthsites.io-personas
 http://wiki.openstreetmap.org/wiki/Disabilities
 http://wiki.openstreetmap.org/wiki/Routing
 http://wiki.openstreetmap.org/wiki/Disabilities
+http://www.geog.uni-heidelberg.de/gis/cap4access_en.html
+http://tools.cap4access.eu/
 
 
 

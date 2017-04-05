@@ -50,6 +50,8 @@ _Result set will be truncated to 100 records. If you need larger datasets, pleas
 ### 2.1 Search facilities 
 _search facilities by key words. By default, it will be retrieve with Json format_
 
+_Result set will be truncated to 100 records. If you need larger datasets, please use our data extract page or use page parameter._
+
 **URL Sample**
 > https://healthsites.io/api/v1/healthsites/search?search_type=facility&name=bandung&format=json : [response snippet](https://github.com/healthsites/healthsites/wiki/API#json-array)
 
@@ -64,6 +66,7 @@ _search facilities by key words. By default, it will be retrieve with Json forma
 
 
 **GET Parameters (optional)**
+> **page** - _each page contains maximum 100 healthsites_
 > **format** - _parameter that is used to change return format. [json/xml]_
 
 

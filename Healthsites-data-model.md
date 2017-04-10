@@ -20,6 +20,7 @@ http://wiki.openstreetmap.org/wiki/Tagging_in_Support_of_Women_and_Girls
 # Water, sanitation and hygiene (WASH) in health care facilities
 
 https://www.washinhcf.org/home/
+http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags/WASH
 
 # Kathmandu Living Labs/exposuresurvey
 

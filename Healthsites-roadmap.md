@@ -14,6 +14,10 @@ The Oauth service will be updated to enable OSM users to login with their OSM pr
 
 We will query the OSM DB for updates and ensure that these updates get pulled through to the healthsites.io database.
 
+## Integration with DHIS2
+
+'As a healthsite data administrator I want to integrate with a national https://www.dhis2.org/ instance so that I can publish accurate healthsite data'
+
 ## Masterisation process
 We will review the Masterisation functionality and present opportunities for Missingmaps tasks.
 This could take the form of presenting opportunities on healthsites.io for masterisation to ‘trusted users’

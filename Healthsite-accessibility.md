@@ -2,8 +2,6 @@
 
 Accessibility refers to the design of products, devices, services, or environments for people who experience disabilities.
 
-![accesibility](https://cloud.githubusercontent.com/assets/38838/26501122/7e37f472-4230-11e7-85c3-32e8831cdc95.png)
-
 [Paving ](https://www.youtube.com/watch?v=YI1UmwpVFqw&t=147s) the Way to Inclusivity, HOT Trains Disabled Communities to Map and Survey Their Neighborhood
 https://www.youtube.com/watch?v=YI1UmwpVFqw&t=147s
 

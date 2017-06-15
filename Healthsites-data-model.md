@@ -4,11 +4,13 @@ https://github.com/hotosm/health/wiki/Health-facility-tagging-within-OSM-(propos
 ## healthsites.io upload CSV
 [.CSV template](https://docs.google.com/spreadsheets/d/14Mqva1w6O-XMTCj4WoV7CAEZ5Jo4c2qm-fud_sH4RYg/edit?usp=sharing) of healthsite.io attributes
 
-# OPenStreetMap attributes in support of women and girls
+# OpenStreetMap attributes in support of women and girls
 
 http://wiki.openstreetmap.org/wiki/Tagging_in_Support_of_Women_and_Girls
 
 # Water, sanitation and hygiene (WASH) in health care facilities
+
+"water_source": "tubewell"
 
 https://www.washinhcf.org/home/
 http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags/WASH

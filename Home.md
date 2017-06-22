@@ -4,7 +4,7 @@ Healthsites is a framework for capturing, publishing and sharing critical health
 
 To build a curated, open data commons of health facility data with OpenStreetMap
 
-#Supporting objectives
+# Supporting objectives
 
 * Our objective is to have accessible health sites data that is accurate and complete
 * Accessible data
@@ -16,13 +16,13 @@ To build a curated, open data commons of health facility data with OpenStreetMap
 * The data is available through an API
 * healthsites.io uses the OpenStreetMap data infrastructure to store the data
 
-#Accurate
+# Accurate
 * The data is up to date and accurate
 * The data is part of a lifecycle
 * The data is validated by users
 * The has provenance so it is traceable back to its source
 
-#Complete
+# Complete
 * We've managed to fill all the attributes for a location
 * We've managed to engage with all the major health care data sources and organizations
 

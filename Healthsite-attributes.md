@@ -27,10 +27,10 @@
 | 8. |core|nature-of-facility| clinic without beds, clinic with beds, first referral hospital, second referral hospital or General hospital, tertiary level including University hospital | Hospital, Medical and Orthopaedic clinics| nature_of_facility: "Must to cement with zinc",
 | 9. |core|scope-of-service| all type of services, specialized care, general acute care, rehabilitation care, old age/hospice care. | Hospital, Medical and Orthopaedic clinics| -----------------
 | 10. |core|operation (2) | 24/24 &7/7 ; open only during business hours ; other (specify) | Hospital, Medical and Orthopaedic clinics| opening_hours=*
-| 11. |core|inpatient-service (3)| Number of full time beds, number of part time beds | Hospital, Medical and Orthopaedic clinics| health_facility:bed=*
+| 11. |core|inpatient-service (3)| Number of full time beds, number of part time beds | Hospital, Medical and Orthopaedic clinics| bed_count: "5",
 | 12. |core|ancillary-services| Operating theater, laboratory, imaging equipment, intensive care unit, Emergency department | Hospital, Medical and Orthopaedic clinics| -----------------
 | 13. |core |activities| medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care | Hospital, Medical and Orthopaedic clinics| -----------------
-| 14. |core|staff (4)| X full time equivalent doctors and Y full time equivalent Nurse, Level of competency of the Health workers | Hospital, Medical and Orthopaedic clinics| medical_staff:=
+| 14. |core|staff (4)| X full time equivalent doctors and Y full time equivalent Nurse, Level of competency of the Health workers | Hospital, Medical and Orthopaedic clinics| nurses_num: "7",doctors_num: "0",
 | 15. |core|ownership| public, private not for profit, private commercial | Hospital, Medical and Orthopaedic clinics| operator:type=*
 | 16. |core|raw-data-archive-URL (5) | a link to the raw data file (.csv ect) | Hospital, Medical and Orthopaedic clinics| -----------------
 

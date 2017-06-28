@@ -1,5 +1,5 @@
 # Healthsites attribute development
-Please links on 
+Please reference links on 
 https://github.com/healthsites/healthsites/wiki/Healthsites-data-model when developing the tables below
 
 # Healthsites data import validation rules

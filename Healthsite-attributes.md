@@ -40,7 +40,7 @@
 
 | No. | Validation | Healthsite Attribute | value | Data Type | Max Length | Name in OSM |
 | ----|-------|-------- |----- |----- |----- |----- |
-| 1. | mandatory | uuid | unique id | char | 32 | 
+| 1. | core | ....... | unique id | char | 32 | medical_system:*=yes/no
 
 
 

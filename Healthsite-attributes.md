@@ -38,9 +38,9 @@
 
 # Suggested attributes to include
 
-No. |Validation | Healthsite Attribute | value | Data Type | Max Length | Name in OSM
-----|-------|-------- |----- |----- |----- |----- |-----
-1. | Suggested |status| open:closed | char |  |-----
+| No. | Validation | Healthsite Attribute | value | Data Type | Max Length | Name in OSM |
+| ----|-------|-------- |----- |----- |----- |----- |
+| 1. | mandatory | uuid | unique id | char | 32 | 
 
 
 

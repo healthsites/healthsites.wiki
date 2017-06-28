@@ -22,7 +22,7 @@ https://github.com/healthsites/healthsites/wiki/Healthsites-data-model when deve
 # Core
 **All of core attributes use "Text" Data Type**
 
-| No. |validation  | Healthsite Attribute | value | Type | Name in OSM
+| No. |validation  | Healthsite Attribute | value | Data Type | Name in OSM
 |----|-------|--------| ----------------- | -----------------| -----------------
 | 5. |core |type | Hospital, Medical and Orthopaedic clinics | - | health_facility:type
 | 6. |core |physical-address (1)| address | Hospital, Medical and Orthopaedic clinics| addr:full=* .

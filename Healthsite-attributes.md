@@ -1,3 +1,7 @@
+# Healthsites attribute development
+Please reference .. 
+https://github.com/healthsites/healthsites/wiki/Healthsites-data-model
+
 # Healthsites data import validation rules
 
 * mandatory - don't import data unless data present

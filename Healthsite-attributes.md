@@ -47,7 +47,12 @@
 | 5. | core | ....... | unique id | char | 32 | tags: {
 | 6. | core | ....... | unique id | char | 32 | dispensing: "yes",
 | 6. | core | ....... | unique id | char | 32 | healthcare:speciality: "OIC",
-| 6. | core | ....... | unique id | char | 32 | 
+| 6. | core | ....... | unique id | char | 32 | healthcare=midwife
+| 6. | core | ....... | unique id | char | 32 | healthcare=midwife
+| 6. | core | ....... | unique id | char | 32 | healthcare=midwife
+| 6. | core | ....... | unique id | char | 32 | healthcare=midwife
+| 6. | core | ....... | unique id | char | 32 | healthcare=midwife
+| 6. | core | ....... | unique id | char | 32 | healthcare=midwife
 
 
 

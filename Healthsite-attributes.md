@@ -22,20 +22,20 @@ https://github.com/healthsites/healthsites/wiki/Healthsites-data-model when deve
 # Core
 **All of core attributes use "Text" Data Type**
 
-| No. |validation  | Healthsite Attribute | value | Data Type | Name in OSM
-|----|-------|--------| ----------------- | -----------------| -----------------
-| 5. |core |type | Hospital, Medical and Orthopaedic clinics | char | health_facility:type
-| 6. |core |physical-address (1)| address | char| addr:full=* .
-| 7. |core |contact-number| number including international dialing code (+250 252 588888) | char| contact:phone*
-| 8. |core|nature-of-facility| clinic without beds, clinic with beds, first referral hospital, second referral hospital or General hospital, tertiary level including University hospital | char| nature_of_facility: "Must to cement with zinc",
-| 9. |core|scope-of-service| all type of services, specialized care, general acute care, rehabilitation care, old age/hospice care. | char| facility:
-| 10. |core|operation (2) | 24/24 &7/7 ; open only during business hours ; other (specify) | char| opening_hours=*
-| 11. |core|inpatient-service (3)| Number of full time beds, number of part time beds | char| bed_count: "5",
-| 12. |core|ancillary-services| Operating theater, laboratory, imaging equipment, intensive care unit, Emergency department | char| -----------------
-| 13. |core |activities| medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care | char| -----------------
-| 14. |core|staff (4)| X full time equivalent doctors and Y full time equivalent Nurse, Level of competency of the Health workers | char| nurses_num: "7",doctors_num: "0",
-| 15. |core|ownership| public, private not for profit, private commercial | char| operator:type=*
-| 16. |core|raw-data-archive-URL (5) | a link to the raw data file (.csv ect) | char| -----------------
+| No. | Validation | Healthsite Attribute | value | Data Type | Max Length | Name in OSM |
+| ----|-------|-------- |----- |----- |----- |----- |
+| 5. |core |type | Hospital, Medical and Orthopaedic clinics | char | 32 |health_facility:type
+| 6. |core |physical-address (1)| address | char| 32 |addr:full=* .
+| 7. |core |contact-number| number including international dialing code (+250 252 588888) | char| 32 |contact:phone*
+| 8. |core|nature-of-facility| clinic without beds, clinic with beds, first referral hospital, second referral hospital or General hospital, tertiary level including University hospital | char| 32 |nature_of_facility: "Must to cement with zinc",
+| 9. |core|scope-of-service| all type of services, specialized care, general acute care, rehabilitation care, old age/hospice care. | char| 32 |facility:
+| 10. |core|operation (2) | 24/24 &7/7 ; open only during business hours ; other (specify) | char| 32 |opening_hours=*
+| 11. |core|inpatient-service (3)| Number of full time beds, number of part time beds | char| 32 |bed_count: "5",
+| 12. |core|ancillary-services| Operating theater, laboratory, imaging equipment, intensive care unit, Emergency department | char| 32 |-----------------
+| 13. |core |activities| medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care | char| 32 |-----------------
+| 14. |core|staff (4)| X full time equivalent doctors and Y full time equivalent Nurse, Level of competency of the Health workers | char| 32 |nurses_num: "7",doctors_num: "0",
+| 15. |core|ownership| public, private not for profit, private commercial | char| 32 |operator:type=*
+| 16. |core|raw-data-archive-URL (5) | a link to the raw data file (.csv ect) | char| 32 |-----------------
 
 
 

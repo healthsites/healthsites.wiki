@@ -32,7 +32,7 @@ https://github.com/healthsites/healthsites/wiki/Healthsites-data-model when deve
 | 10. |core|operation (2) | 24/24 &7/7 ; open only during business hours ; other (specify) | char| opening_hours=*
 | 11. |core|inpatient-service (3)| Number of full time beds, number of part time beds | char| bed_count: "5",
 | 12. |core|ancillary-services| Operating theater, laboratory, imaging equipment, intensive care unit, Emergency department | char| -----------------
-| 13. |core |activities| medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care | Hospital, Medical and Orthopaedic clinics| -----------------
+| 13. |core |activities| medicine and medical specialties, surgery and surgical specialties, Maternal and women health, pediatric care, mental health, geriatric care, social care | char| -----------------
 | 14. |core|staff (4)| X full time equivalent doctors and Y full time equivalent Nurse, Level of competency of the Health workers | char| nurses_num: "7",doctors_num: "0",
 | 15. |core|ownership| public, private not for profit, private commercial | char| operator:type=*
 | 16. |core|raw-data-archive-URL (5) | a link to the raw data file (.csv ect) | char| -----------------

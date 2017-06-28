@@ -41,6 +41,11 @@
 | No. | Validation | Healthsite Attribute | value | Data Type | Max Length | Name in OSM |
 | ----|-------|-------- |----- |----- |----- |----- |
 | 1. | core | ....... | unique id | char | 32 | medical_system:*=yes/no
+| 2. | core | ....... | unique id | char | 32 | water_source: "tubewell"
+| 3. | core | ....... | unique id | char | 32 | operator: "ngo",
+| 4. | core | ....... | unique id | char | 32 | electricity: "solar",
+| 5. | core | ....... | unique id | char | 32 | 
+| 6. | core | ....... | unique id | char | 32 | 
 
 
 

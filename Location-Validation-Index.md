@@ -11,3 +11,5 @@ We differentiate ourselves from other great open data projects like OpenStreetMa
 * LVI calculation will be based on all collected history of changes, validator results, user reputations, ...
 
 # MissingMaps validation page
+
+http://wiki.openstreetmap.org/wiki/OSM_Tasking_Manager/Validating_data

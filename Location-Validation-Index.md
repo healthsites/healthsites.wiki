@@ -12,4 +12,4 @@ We differentiate ourselves from other great open data projects like OpenStreetMa
 
 # MissingMaps validation page
 
-http://wiki.openstreetmap.org/wiki/OSM_Tasking_Manager/Validating_data
+http://www.missingmaps.org/validate/

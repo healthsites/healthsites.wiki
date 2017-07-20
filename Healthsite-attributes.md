@@ -53,7 +53,7 @@ https://github.com/healthsites/healthsites/wiki/Healthsites-data-model when deve
 | 6. | core | ....... | unique id | char | 32 | healthcare=midwife
 | 6. | core | ....... | unique id | char | 32 | amenity=
 | 6. | core | ....... | unique id | char | 32 | toilets:*
-| 6. | core | ....... | unique id | char | 32 | healthcare=midwife
+| 6. | core | operational status (yes/no) | unique id | char | 32 | ...?
 | 6. | core | ....... | unique id | char | 32 | healthcare=midwife
 | 6. | core | ....... | unique id | char | 32 | healthcare=midwife
 

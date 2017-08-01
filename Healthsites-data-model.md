@@ -26,6 +26,8 @@ https://github.com/healthsites/healthsites/labels/women%20and%20girls
 
 * https://wheelmap.org/
 
+* http://www.cathyholloway.net/2017/07/31/redesigning-wheelchair-learning-engineer/
+
 ## User stories
 https://github.com/healthsites/healthsites/labels/disabilities
 

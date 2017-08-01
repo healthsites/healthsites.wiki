@@ -1,4 +1,7 @@
-## Health facility tagging within OSM
+# Healthsites attribute list
+Healthsites is working to establish a global commons of health facility data with OpenStreetMap. The International Hospital Federation have specified our current attribute list. We are re-visiting this list and looking at how it integrates with OpenStreetMap and supports Health outcomes for Women and Girls and people with Disabilities.
+
+## Health facility tagging within OpenStreetMap
 https://github.com/hotosm/health/wiki/Health-facility-tagging-within-OSM-(proposal)
 
 ## healthsites.io upload CSV

@@ -6,10 +6,11 @@ http://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html
 
 # Import status
 
-* **Under review** - the data is being reviewed
+* **Under review** - the data is being prepared
 
 ## Status options
 
+* **Under review** - the data is being prepared
 * **Under review** - the data is being reviewed
 * **Imported needs QA** - the data has been loaded but someone needs to check it
 * **Import completed** - all done here Bruce!

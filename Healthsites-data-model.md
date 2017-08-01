@@ -27,6 +27,9 @@ https://github.com/healthsites/healthsites/labels/disabilities
 https://www.washinhcf.org/home/
 http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags/WASH
 
+## User stories
+https://github.com/healthsites/healthsites/labels/WASH
+
 # Kathmandu Living Labs/exposuresurvey
 
 http://wiki.openstreetmap.org/wiki/Kathmandu_Living_Labs/exposuresurvey#Health_Facility

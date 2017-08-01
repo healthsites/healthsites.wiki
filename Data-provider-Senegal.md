@@ -1,7 +1,7 @@
 # Source
 http://www.sante.gouv.sn/
 
-[List of locations]()
+
 
 
 # Import status

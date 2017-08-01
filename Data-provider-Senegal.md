@@ -1,12 +1,12 @@
 # Source
-
+http://www.sante.gouv.sn/
 
 [List of locations]()
 
 
 # Import status
 
-* **Under review** - the data is being prepared
+* **Policy discussion with MoH** - the data has been requested
 
 ## Status options
 

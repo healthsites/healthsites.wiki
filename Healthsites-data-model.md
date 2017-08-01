@@ -8,6 +8,18 @@ https://github.com/hotosm/health/wiki/Health-facility-tagging-within-OSM-(propos
 
 http://wiki.openstreetmap.org/wiki/Tagging_in_Support_of_Women_and_Girls
 
+## User stories
+https://github.com/healthsites/healthsites/labels/women%20and%20girls
+
+
+
+# People with Disabilities
+
+http://wiki.openstreetmap.org/wiki/Disabilities
+
+## User stories
+https://github.com/healthsites/healthsites/labels/disabilities
+
 # Water, sanitation and hygiene (WASH) in health care facilities
 
 "water_source": "tubewell"

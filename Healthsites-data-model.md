@@ -15,9 +15,13 @@ https://github.com/healthsites/healthsites/labels/women%20and%20girls
 
 # People with Disabilities
 
-http://wiki.openstreetmap.org/wiki/Disabilities
+* http://wiki.openstreetmap.org/wiki/Disabilities
 
-http://www.cap4access.eu/intro.html
+* http://www.cap4access.eu/intro.html
+
+* https://www.arccs.org/
+
+* https://wheelmap.org/
 
 ## User stories
 https://github.com/healthsites/healthsites/labels/disabilities

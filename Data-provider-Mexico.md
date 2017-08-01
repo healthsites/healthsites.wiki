@@ -6,7 +6,7 @@ http://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html
 
 # Import status
 
-* **Under review** - the data is being prepared
+* **Under review** - the data is being prepared (Headers translated)
 
 ## Status options
 

@@ -17,6 +17,8 @@ https://github.com/healthsites/healthsites/labels/women%20and%20girls
 
 http://wiki.openstreetmap.org/wiki/Disabilities
 
+http://www.cap4access.eu/intro.html
+
 ## User stories
 https://github.com/healthsites/healthsites/labels/disabilities
 

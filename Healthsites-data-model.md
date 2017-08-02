@@ -1,14 +1,16 @@
 # Healthsites attribute list
 Healthsites is working to establish a global commons of health facility data with OpenStreetMap. The International Hospital Federation have specified our current attribute list. We are re-visiting this list and looking at how it integrates with OpenStreetMap and supports Health outcomes for Women and Girls and people with Disabilities.
 
-## Health facility tagging within OpenStreetMap
-https://github.com/hotosm/health/wiki/Health-facility-tagging-within-OSM-(proposal)
-
 ## healthsites.io upload CSV
 [.CSV template](https://docs.google.com/spreadsheets/d/14Mqva1w6O-XMTCj4WoV7CAEZ5Jo4c2qm-fud_sH4RYg/edit?usp=sharing) of healthsite.io attributes
 
 ## healthsites.io survey form
 https://github.com/healthsites/form-templates
+
+## Health facility tagging within OpenStreetMap
+This is where we are working to update the Healthsite attributes to align with OpenStreetMap
+https://github.com/hotosm/health/wiki/Health-facility-tagging-within-OSM-(proposal)
+
 
 # OpenStreetMap attributes in support of women and girls
 

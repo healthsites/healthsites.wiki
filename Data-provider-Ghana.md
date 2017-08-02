@@ -10,6 +10,8 @@ http://data.gov.gh/dataset/health-facilities
 
 * **Imported needs QA** - the data has been loaded but someone needs to check it
 
+https://staging.healthsites.io/map?country=Ghana
+
 ## Status options
 
 * **Under review** - the data is being prepared

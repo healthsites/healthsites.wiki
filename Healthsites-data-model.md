@@ -1,5 +1,5 @@
 # Healthsites attribute list
-Healthsites is working to establish a global commons of health facility data with OpenStreetMap. The International Hospital Federation have specified our current attribute list. We are re-visiting this list and looking at how it integrates with OpenStreetMap and supports Health outcomes for Women and Girls and people with Disabilities.
+Healthsites is working to establish a global commons of health facility data with OpenStreetMap. The International Hospital Federation have specified our current attribute list. We are re-visiting this list and looking at how it integrates with OpenStreetMap. In addition we are interested in understanding the OSM tagging structures that supports Health outcomes for Women and Girls and people with Disabilities.
 
 ## healthsites.io upload CSV
 [.CSV template](https://docs.google.com/spreadsheets/d/14Mqva1w6O-XMTCj4WoV7CAEZ5Jo4c2qm-fud_sH4RYg/edit?usp=sharing) of healthsite.io attributes
@@ -7,21 +7,19 @@ Healthsites is working to establish a global commons of health facility data wit
 ## healthsites.io survey form
 https://github.com/healthsites/form-templates
 
-## Health facility tagging within OpenStreetMap
+# Health facility tagging within OpenStreetMap
 This is where we are working to update the Healthsite attributes to align with OpenStreetMap
 https://github.com/hotosm/health/wiki/Health-facility-tagging-within-OSM-(proposal)
 
 
-# OpenStreetMap attributes in support of women and girls
+## OpenStreetMap attributes in support of women and girls
 
 http://wiki.openstreetmap.org/wiki/Tagging_in_Support_of_Women_and_Girls
 
 ## User stories
 https://github.com/healthsites/healthsites/labels/women%20and%20girls
 
-
-
-# People with Disabilities
+## People with Disabilities
 
 * http://wiki.openstreetmap.org/wiki/Disabilities
 
@@ -36,7 +34,7 @@ https://github.com/healthsites/healthsites/labels/women%20and%20girls
 ## User stories
 https://github.com/healthsites/healthsites/labels/disabilities
 
-# Water, sanitation and hygiene (WASH) in health care facilities
+## Water, sanitation and hygiene (WASH) in health care facilities
 
 "water_source": "tubewell"
 
@@ -46,7 +44,7 @@ http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags/WASH
 ## User stories
 https://github.com/healthsites/healthsites/labels/WASH
 
-# Veterinary Health
+## Veterinary Health
 http://www.onehealthinitiative.com/
 
 ## User stories

@@ -8,6 +8,7 @@ https://github.com/hotosm/health/wiki/Health-facility-tagging-within-OSM-(propos
 [.CSV template](https://docs.google.com/spreadsheets/d/14Mqva1w6O-XMTCj4WoV7CAEZ5Jo4c2qm-fud_sH4RYg/edit?usp=sharing) of healthsite.io attributes
 
 ## healthsites.io survey form
+https://github.com/healthsites/form-templates
 
 # OpenStreetMap attributes in support of women and girls
 

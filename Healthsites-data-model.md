@@ -2,7 +2,7 @@
 Healthsites is working to establish a global commons of health facility data with OpenStreetMap. The International Hospital Federation have specified our current attribute list. 
 We are currently re-visiting this list and looking at how it integrates with OpenStreetMap. In addition we are interested in understanding the OSM tagging structures that support Health outcomes for Women and Girls and people with Disabilities.
 
-Healthsites is part of a consortium mapping the [Risk of disease outbreaks](https://github.com/healthsites/mRIIDS/wiki). In the context of understanding the capacity of Health facilities we are interested in sanitation scores of Health facilities and Onehealth.
+Healthsites is part of a consortium mapping the [Risk of disease outbreaks](https://github.com/healthsites/mRIIDS/wiki). In the context of understanding the capacity of Health facilities we are interested in sanitation scores of Health facilities and [Onehealth](http://www.onehealthinitiative.com/).
 
 ## healthsites.io upload CSV
 [.CSV template](https://docs.google.com/spreadsheets/d/14Mqva1w6O-XMTCj4WoV7CAEZ5Jo4c2qm-fud_sH4RYg/edit?usp=sharing) of healthsite.io attributes

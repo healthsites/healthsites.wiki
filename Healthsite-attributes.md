@@ -70,6 +70,38 @@ https://github.com/healthsites/healthsites/wiki/Healthsites-data-model when deve
 1. [staff](https://github.com/healthsites/healthsites/issues/265)
 1. This should be the original data source link
 
+## 040817 - Attribute session at MSF
+
+medical_system:western=yes
+amenity
+healthcare
+name=
+addr:*
+phone
+amenity=doctors + health_facility:type
+amenity=clinic + health_facility:type
+amenity=hospital + health_facility:type
+health_specialty:emergency_medicine
+health_specialty:obstetrics:antenatal
+health_specialty:obstetrics:caesarean_section
+health_specialty:paediatrics
+health_service:prevention:vaccination=
+capacity:beds=
+capacity:women=
+capacity:disability=
+opening_hours
+doctors_num
+nurses_num
+staff
+operator
+operator_name
+source=
+operator:type=
+source:date
+power_supply=
+Note
+
+
 ## Updated attribute list based on IHF recommendations
 This list was shared by the International Hospital Federation
 

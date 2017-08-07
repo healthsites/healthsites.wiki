@@ -4,11 +4,14 @@ Data received was in a spreadsheet that needed to be worked on so that it could 
 1. ..
 
 # Source
-http://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html
+[Source of data](http://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html)
+It was difficult to load this page from London.
 
 [List of locations](https://drive.google.com/file/d/0B5CAbAqCEH-VeHIyZnZ3bGtOV3M/view?usp=sharing)
+The source data has been loaded to a spreadsheet here.
 
 [070817-Updated list](https://docs.google.com/spreadsheets/d/1lYZiRuZcWq5YF8AcA_M3dcv4ICS7SkPsr3C92sqBbm8/edit?usp=sharing)
+The source data has been cleaned and prepared for loading to Healthsites. It needs to be checked and then transferred into the Healthsites template.
 
 
 # Import status

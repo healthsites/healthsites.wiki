@@ -1,3 +1,8 @@
+# Overview
+Data received was in a spreadsheet that needed to be worked on so that it could be loaded to Healthsites.
+1. The column headers have been translated. 
+1. ..
+
 # Source
 http://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html
 

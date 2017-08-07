@@ -3,6 +3,8 @@ http://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html
 
 [List of locations](https://drive.google.com/file/d/0B5CAbAqCEH-VeHIyZnZ3bGtOV3M/view?usp=sharing)
 
+[070817-Updated list](https://docs.google.com/spreadsheets/d/1lYZiRuZcWq5YF8AcA_M3dcv4ICS7SkPsr3C92sqBbm8/edit?usp=sharing)
+
 
 # Import status
 

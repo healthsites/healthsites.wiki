@@ -3,7 +3,7 @@ Data received was in a spreadsheet that needed to be worked on so that it could 
 1. The column headers have been translated. 
 1. ..
 
-# Source
+# Data
 [Source of data](http://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html)
 It was difficult to load this page from London.
 

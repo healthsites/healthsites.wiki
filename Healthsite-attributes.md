@@ -72,34 +72,34 @@ https://github.com/healthsites/healthsites/wiki/Healthsites-data-model when deve
 
 ## 040817 - Attribute session at MSF
 
-medical_system:western=yes
-amenity
-healthcare
-name=
-addr:*
-phone
-amenity=doctors + health_facility:type
-amenity=clinic + health_facility:type
-amenity=hospital + health_facility:type
-health_specialty:emergency_medicine
-health_specialty:obstetrics:antenatal
-health_specialty:obstetrics:caesarean_section
-health_specialty:paediatrics
-health_service:prevention:vaccination=
-capacity:beds=
-capacity:women=
-capacity:disability=
-opening_hours
-doctors_num
-nurses_num
-staff
-operator
-operator_name
-source=
-operator:type=
-source:date
-power_supply=
-Note
+1. medical_system:western=yes
+1. amenity
+1. healthcare
+1. name=
+1. addr:*
+1. phone
+1. amenity=doctors + health_facility:type
+1. amenity=clinic + health_facility:type
+1. amenity=hospital + health_facility:type
+1. health_specialty:emergency_medicine
+1. health_specialty:obstetrics:antenatal
+1. health_specialty:obstetrics:caesarean_section
+1. health_specialty:paediatrics
+1. health_service:prevention:vaccination=
+1. capacity:beds=
+1. capacity:women=
+1. capacity:disability=
+1. opening_hours
+1. doctors_num
+1. nurses_num
+1. staff
+1. operator
+1. operator_name
+1. source=
+1. operator:type=
+1. source:date
+1. power_supply=
+1. Note
 
 
 ## Updated attribute list based on IHF recommendations

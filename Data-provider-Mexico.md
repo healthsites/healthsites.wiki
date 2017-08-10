@@ -1,7 +1,8 @@
 # Overview
 Data received was in a spreadsheet that needed to be worked on so that it could be loaded to Healthsites.
 1. The column headers have been translated. 
-1. ..
+2. An extraction of relevant columns for HS.io have been done. These columns are [CLUES	ENTITY NAME	NAME OF THE MUNICIPALITY	NAME OF LOCALITY	NAME OF THE JURISDICTION	NAME TYPE ESTABLISHMENT	TYPOLOGY NAME	NAME OF SUBTIPOLOGY	TOTAL OF OFFICES	TOTAL BEDS	SETTLEMENT	OUTDOOR NUMBER	OPERATING STATUS	POSTAL CODE	LONGITUD	LATITUD	OBSERVATIONS OF THE ADDRESS].
+
 
 # Data
 [Source of data](http://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html)

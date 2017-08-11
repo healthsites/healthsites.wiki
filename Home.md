@@ -71,7 +71,7 @@ In this model:
 * A **value** defines the particular state for a given attribute for a single locality.
 
 
-# Conceptual mappings
+# Conceptual-mappings
 
 In order to import data into the data model, you need to provide a conceptual mapping between the source dataset and the Healthsites domain (group) schema.
 

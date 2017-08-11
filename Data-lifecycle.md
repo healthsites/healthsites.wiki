@@ -1,4 +1,3 @@
-[Conceptual mappings](https://github.com/healthsites/healthsites/wiki#Conceptual-mappings)
 
 ![healthsites-architecture](https://cloud.githubusercontent.com/assets/38838/22547877/1d6e0108-e944-11e6-89fc-4ff7bbe62a9e.png)
 

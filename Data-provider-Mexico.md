@@ -22,7 +22,7 @@ These columns are:
 1. *LATITUD (Latitude)
 1. OBSERVATIONS OF THE ADDRESS (?)
 
-* Can be shared to Healthsites. (OPERATING STATUS is planned for inclusion in the updated attributes)
+* Can be shared to Healthsites. (OPERATING STATUS is planned for inclusion in the [updated attributes](https://github.com/healthsites/healthsites/wiki/Healthsites-data-model) )
 
 # Data
 [Source of data](http://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html)

@@ -5,23 +5,24 @@ Data received was in a spreadsheet that needed to be worked on so that it could 
 
 These columns are:
 
-1. CLUES	ENTITY NAME	
-1. NAME OF THE MUNICIPALITY	
-1. NAME OF LOCALITY	
-1. NAME OF THE JURISDICTION	
-1. NAME TYPE ESTABLISHMENT	
-1. TYPOLOGY NAME	
-1. NAME OF SUBTIPOLOGY	
-1. TOTAL OF OFFICES	
-1. TOTAL BEDS	
-1. SETTLEMENT	
-1. OUTDOOR NUMBER	
-1. OPERATING STATUS	
-1. POSTAL CODE	
-1. LONGITUD	
-1. LATITUD	
-1. OBSERVATIONS OF THE ADDRESS
+1. CLUES ENTITY NAME ( what is CLUES?)
+1. NAME OF THE MUNICIPALITY (Name of Municipality)	
+1. *NAME OF LOCALITY (Health facility name)	
+1. NAME OF THE JURISDICTION (Name of Juridiction)
+1. *NAME TYPE ESTABLISHMENT (Health facility type)	
+1. TYPOLOGY NAME (Health facility type..?)	
+1. NAME OF SUBTIPOLOGY ((Health facility sub type..?)	
+1. TOTAL OF OFFICES (Number of buildings?_	
+1. *TOTAL BEDS	(Number of hospital beds)
+1. SETTLEMENT (Village name..?)
+1. OUTDOOR NUMBER (Address number of the facility)	
+1. *OPERATING STATUS (Open, closed)	
+1. POSTAL CODE	(Address)
+1. *LONGITUD (Longitude)	
+1. *LATITUD (Latitude)
+1. OBSERVATIONS OF THE ADDRESS (?)
 
+* Can be shared to Healthsites. (OPERATING STATUS is planned for inclusion in the updated attributes)
 
 # Data
 [Source of data](http://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html)

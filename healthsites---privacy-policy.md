@@ -1,7 +1,6 @@
 # Privacy policy
 
-The Long Sox Ltd, trading as healthsites.io, is a Limited Liability Company. It is incorporated in England & Wales with company number 06155449. VAT Registration № GB 918945382. Registered office address: 34 Lower Richmond Road, London, SW15 1JP, Greater London
-United Kingdom
+The Healthsites Ltd, trading as healthsites.io, is a Limited Liability Company. It is incorporated in England & Wales with company number 06155449. VAT Registration № GB 918945382. Registered office address: Lower Ground Floor Castlewood House, 77/91 New Oxford Street, London, WC1A 1DG, United Kingdom
 
 healthsites.io collect no more data about you than most other websites. This policy describes our approach to your personal data. 
 
@@ -13,7 +12,6 @@ Under the Data Protection Act, you may at any time request a copy of the informa
 
 This privacy policy will be reviewed, and may be revised, from time to time. You may wish to revisit it regularly.
 
-
 # Public data and publishing
 Browsing this site doesn’t reveal your identity publicly, though see Private Logging later in this document for more information.
 
@@ -24,7 +22,6 @@ Page edits, comments, trackbacks, and pingbacks and other activity on healthsite
 If you are concerned about attempts to match your IP address to your identity, you may wish to use an anonymous browsing service or attempt some means to obfuscate your real IP address.
 
 If so, you might like to try Tor, an anonymous browsing service. Please see Tor for more details.
-
 
 # Cookies
 healthsites.io makes use of cookies. This is often as a convenience for you to enable certain site features. You may wish to clear these cookies and the browser cache if you wish to refrain from revealing any identifying information, especially if you are using a public or shared computer. You may also wish to disable your browser from accepting cookies.

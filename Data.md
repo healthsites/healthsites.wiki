@@ -8,7 +8,7 @@ Data that is submitted to the Healthsites service by users and systems is availa
 
 * Code: Free BSD License
 
-Copyright 2017 Long Sox Pty Ltd
+Copyright 2017 Healthsites Pty Ltd
 
 Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
 

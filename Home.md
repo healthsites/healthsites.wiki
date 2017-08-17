@@ -6,7 +6,7 @@ To build a curated, open data commons of health facility data with OpenStreetMap
 
 # Supporting objectives
 
-* Our objective is to have accessible health sites data that is accurate and complete
+* Our objective is to publish accessible health sites data to OPenStreetMap that is accurate and complete
 * Accessible data
 * People must be able to access accurate health care information in their area through a spatial lookup
 * Healthsites.io must be interoperable with other systems

@@ -1,4 +1,3 @@
-[Vision](https://github.com/konektaz/healthsites/wiki/Vision)
 
 [Healthsites roadmap](https://github.com/konektaz/healthsites/wiki/Healthsites-roadmap)
 

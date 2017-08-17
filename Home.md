@@ -1,4 +1,4 @@
-Healthsites is a framework for capturing, publishing and sharing critical health and sanitation related data to help make these facilities more accessible and relevant to the communities they serve. 
+Healthsites is a framework for capturing, publishing and sharing baseline health facility data to help make these facilities more accessible and relevant to the communities they serve. 
 
 # Vision
 

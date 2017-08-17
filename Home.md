@@ -20,7 +20,7 @@ To build a curated, open data commons of health facility data with OpenStreetMap
 * The data is up to date and accurate
 * The data is part of a lifecycle
 * The data is validated by users
-* The has provenance so it is traceable back to its source
+* The data has provenance so it is traceable back to its source
 
 # Complete
 * We've managed to fill all the attributes for a location

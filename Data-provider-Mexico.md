@@ -1,3 +1,25 @@
+# Import status
+
+* **Under review** - the data is being prepared (Headers translated)
+
+## Status options
+
+* **Under review** - the data is being prepared
+* **Under review** - the data is being reviewed
+* **Imported needs QA** - the data has been loaded but someone needs to check it
+* **Import completed** - all done here Bruce!
+* **Needs update** - there have been updates / improvements to the upstream dataset, so it should be re-imported
+
+# Data
+
+[070817-Updated list](https://docs.google.com/spreadsheets/d/1lYZiRuZcWq5YF8AcA_M3dcv4ICS7SkPsr3C92sqBbm8/edit?usp=sharing)
+The source data has been cleaned and prepared for loading to Healthsites. It needs to be checked and then transferred into the Healthsites template.
+
+[Source of data](http://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html)
+
+[List of locations](https://drive.google.com/file/d/0B5CAbAqCEH-VeHIyZnZ3bGtOV3M/view?usp=sharing)
+The source data has been loaded to a spreadsheet here.
+
 # Overview
 Data received was in a spreadsheet that needed to be worked on so that it could be loaded to Healthsites.
 1. The column headers have been translated. 
@@ -24,25 +46,3 @@ These columns are:
 
 *Can be shared to Healthsites. (OPERATING STATUS is planned for inclusion in the [updated attributes](https://github.com/healthsites/healthsites/wiki/Healthsites-data-model) )
 
-# Data
-
-[070817-Updated list](https://docs.google.com/spreadsheets/d/1lYZiRuZcWq5YF8AcA_M3dcv4ICS7SkPsr3C92sqBbm8/edit?usp=sharing)
-The source data has been cleaned and prepared for loading to Healthsites. It needs to be checked and then transferred into the Healthsites template.
-
-[Source of data](http://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html)
-It was difficult to load this page from London.
-
-[List of locations](https://drive.google.com/file/d/0B5CAbAqCEH-VeHIyZnZ3bGtOV3M/view?usp=sharing)
-The source data has been loaded to a spreadsheet here.
-
-# Import status
-
-* **Under review** - the data is being prepared (Headers translated)
-
-## Status options
-
-* **Under review** - the data is being prepared
-* **Under review** - the data is being reviewed
-* **Imported needs QA** - the data has been loaded but someone needs to check it
-* **Import completed** - all done here Bruce!
-* **Needs update** - there have been updates / improvements to the upstream dataset, so it should be re-imported

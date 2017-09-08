@@ -25,16 +25,15 @@ These columns are:
 *Can be shared to Healthsites. (OPERATING STATUS is planned for inclusion in the [updated attributes](https://github.com/healthsites/healthsites/wiki/Healthsites-data-model) )
 
 # Data
+
+[070817-Updated list](https://docs.google.com/spreadsheets/d/1lYZiRuZcWq5YF8AcA_M3dcv4ICS7SkPsr3C92sqBbm8/edit?usp=sharing)
+The source data has been cleaned and prepared for loading to Healthsites. It needs to be checked and then transferred into the Healthsites template.
+
 [Source of data](http://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html)
 It was difficult to load this page from London.
 
 [List of locations](https://drive.google.com/file/d/0B5CAbAqCEH-VeHIyZnZ3bGtOV3M/view?usp=sharing)
 The source data has been loaded to a spreadsheet here.
-
-[070817-Updated list](https://docs.google.com/spreadsheets/d/1lYZiRuZcWq5YF8AcA_M3dcv4ICS7SkPsr3C92sqBbm8/edit?usp=sharing)
-The source data has been cleaned and prepared for loading to Healthsites. It needs to be checked and then transferred into the Healthsites template.
-
-The data doesn't include health district's names. The column CLUES is a unique identifier that maybe can be use to get the names using a probable existing database with the names.
 
 # Import status
 

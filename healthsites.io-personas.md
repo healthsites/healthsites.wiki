@@ -4,7 +4,7 @@ Quote - 'I work in the health sector and have an intimate knowledge of the healt
 ![validation-agent1](https://cloud.githubusercontent.com/assets/38838/16729135/7b699c24-4762-11e6-8530-67dd02b908b0.jpg)
 
 ## Needs
-Accurate healthsite data so that health administration can be accurately and timorously performed
+Accurate healthsite data so that health administration can be accurately and timeously performed
 
 ## Serve by
 Making it easy to receive updates from the field and either accept, reject or modify 

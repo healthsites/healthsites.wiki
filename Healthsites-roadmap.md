@@ -5,6 +5,9 @@ These are the major milestones planned for Healthsites.
 To partner with us and help develop this roadmap please get in [contact](https://healthsites.io/contact/).
 [@sharehealthdata](https://twitter.com/sharehealthdata)
 
+## Validation methods
+'As a trusted user I want to publish updates to Healthsites so that I can help to validate the data.'
+
 ## OSM data editing module
 We will update the healthsite.io editing feature to write directly to the OSM data infrastructure. 
 The healthsites.io database will be used to cache the data in order to efficiently display/search/group/aggregate data as well as triage and validate data before pushing it to the OSM project.

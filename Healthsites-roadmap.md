@@ -20,6 +20,7 @@ The Oauth service will be updated to enable OSM users to login with their OSM pr
 ## OSM synchronisation
 
 We will query the OSM DB for updates and ensure that these updates get pulled through to the healthsites.io database.
+
 [Product backlog](https://github.com/healthsites/healthsites/labels/OSM-sync)
 
 ## Integration with DHIS2

@@ -1,6 +1,6 @@
 # Healthsites roadmap
 
-These are the major milestones planned for Healthsites. 
+Healthsites [Kanban board](https://waffle.io/healthsites/healthsites?milestone=Version%202.1). 
 
 To partner with us and help develop this roadmap please get in [contact](https://healthsites.io/contact/).
 [@sharehealthdata](https://twitter.com/sharehealthdata)

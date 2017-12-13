@@ -26,6 +26,7 @@ https://github.com/healthsites/healthsites/wiki/healthsites.io-personas
 * https://openrouteservice.org/
 * https://www.w3.org/WAI/
 * https://www.accessibility.cloud/
+* [Disability indicators for the SDGs](http://www.un.org/disabilities/documents/disability_indicators_oct2015.docx)
 
 
 

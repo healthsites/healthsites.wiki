@@ -12,6 +12,10 @@
 
 [Memorandum of Understanding](https://drive.google.com/file/d/1G96ZkChd8JK2zZZHGru99YoJRpD_Dg3K/view?usp=sharing)
 
+## International Hospital Federation
+
+[Memorandum of Understanding](https://drive.google.com/file/d/1D7YNa8OwaD88fHOGEfT-baSnT0q1wF7t/view?usp=sharing)
+
 # Governance
 
 [Governance for healthsites.io](https://drive.google.com/file/d/0B5CAbAqCEH-VMGhiS0M2d0U0NUE/view?usp=sharing)

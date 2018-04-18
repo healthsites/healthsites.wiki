@@ -98,4 +98,4 @@ As we expect a lot of data, we opted for server based clustering approach. First
 * Network of reputation will serve as a basis for calculating Locality Validity Index (LVI) - key indicator of a Locality information quality.
 * Enable user to define “areas of local knowledge” - contributions in those areas will contribute more to the LVI.
 * Location Validation Framework
-* Each change in state should be accompanied by a uniquely referenceable version state for that record. e.g. http://healthsites.io/77867247632/1 would give the status as at version 1 of the record identified by UUID 77867247632
+* Each change in state should be accompanied by a uniquely referenceable version state for that record. e.g. https://healthsites.io/map#!/locality/8c86327b0ef84dda89c310cb739d0604 / 1 would give the status as at version 1 of the record identified by UUID 8c86327b0ef84dda89c310cb739d0604

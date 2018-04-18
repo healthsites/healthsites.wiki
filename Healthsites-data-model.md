@@ -70,7 +70,7 @@ http://wiki.openstreetmap.org/wiki/Kathmandu_Living_Labs/exposuresurvey#Health_F
 Due to the nature of validations, most will be executed as a asynchronous tasks, which will as a result create more validation tasks that require user feedback, for example: a Locality similarity validator might detect two similar Localities so a user needs to manually mark one of the similar Localities as duplicate
 LVI calculation will be based on all collected history of changes, validator results, user reputations, ...
 
-* We need to have a flexible data model and import process
+# Flexible data model and import process
 
 ## A Locality is defined by its Domain. 	
 

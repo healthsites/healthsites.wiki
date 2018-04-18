@@ -5,7 +5,8 @@ We are currently re-visiting this list and looking at how it integrates with Ope
 Healthsites is part of a consortium mapping the [Risk of disease outbreaks](https://github.com/healthsites/mRIIDS/wiki). In the context of understanding the capacity of Health facilities we are interested in [WASH](http://www.who.int/water_sanitation_health/publications/wash-health-care-facilities/en/) scores of Health facilities and [Onehealth](http://www.onehealthinitiative.com/).
 
 ## healthsites.io upload CSV
-[.CSV template](https://docs.google.com/spreadsheets/d/14Mqva1w6O-XMTCj4WoV7CAEZ5Jo4c2qm-fud_sH4RYg/edit?usp=sharing) of healthsite.io attributes
+
+[.CSV template](https://docs.google.com/spreadsheets/d/1BM6trEk0QXPm1VgWNw3qFI9v6VI5HzlgBRTv4wiJ534/edit?usp=sharing) of healthsite.io attributes
 
 ## healthsites.io survey form
 https://github.com/healthsites/form-templates

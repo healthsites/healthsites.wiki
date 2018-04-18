@@ -59,7 +59,7 @@ http://www.onehealthinitiative.com/
 
 http://wiki.openstreetmap.org/wiki/Kathmandu_Living_Labs/exposuresurvey#Health_Facility
 
-## healthsites data model concepts
+# Healthsites data model concepts
 
 * Every attribute can have one or more associated validators, 
 * validator functionality can range from a simple: 

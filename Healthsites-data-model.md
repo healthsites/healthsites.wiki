@@ -68,7 +68,7 @@ http://wiki.openstreetmap.org/wiki/Kathmandu_Living_Labs/exposuresurvey#Health_F
   * to more complex which even rely on external services like: *check if the Locality address is similar to results returned by external geocoding services* 
   * or *check if the telephone number is correct by manually calling the number and verifying*
 
-Due to the nature of validations, most will be executed as a asynchronous tasks, which will as a result create more validation tasks that require user feedback, for example: a Locality similarity validator might detect two similar Localities so a user needs to manually mark one of the similar Localities as duplicate
+Due to the nature of validations, most will be executed as asynchronous tasks, which will as a result create more validation tasks that require user feedback, for example: a Locality similarity validator might detect two similar Localities so a user needs to manually mark one of the similar Localities as duplicate
 LVI calculation will be based on all collected history of changes, validator results, user reputations, ...
 
 # Flexible data model and import process

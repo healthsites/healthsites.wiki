@@ -52,4 +52,4 @@ Enabling the administrator to manage Healthsite data
 Enabling the administror to establish networks of validation agents and trusted users to support the maintenance of health facility data
 
 ## User stories
-
+https://github.com/healthsites/healthsites/labels/Health%20Administrator%20-%20Ministry%20of%20Health

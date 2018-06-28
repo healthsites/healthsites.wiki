@@ -11,6 +11,7 @@ To be able to do her work while 'seemlessly' doing updates for 'head office'
 Integrating data updates with existing processes
 Presenting Healthsite update service through a ODK mobile app
 
+## User stories
 
 # Healthsite trusted user
 
@@ -23,6 +24,8 @@ Presenting healthsite update service through a ODK mobile app.
 Presenting incentives to communicate with validation agents
 Make the communication process straighforward and forfilling
 
+## User stories
+
 # Healthsite validation agent
 
 Quote - 'I work in the health sector and have an intimate knowledge of the healthsites in my region'
@@ -34,6 +37,8 @@ Accurate healthsite data so that health administration can be accurately and tim
 ## Serve by
 Making it easy to receive updates from the field and either accept, reject or modify 
 Establishing an asset through which to incentivise trusted Healthsite users
+
+## User stories
 
 # Health Administrator - Ministry of Health
 

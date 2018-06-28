@@ -53,3 +53,15 @@ Enabling the administror to establish networks of validation agents and trusted 
 
 ## User stories
 https://github.com/healthsites/healthsites/labels/Health%20Administrator%20-%20Ministry%20of%20Health
+
+# Healthsites Administrator
+
+## Needs
+
+## Serve by
+Enabling management of users, groups and associated permissions on Healthsites.
+
+
+
+## User stories
+https://github.com/healthsites/healthsites/labels/Health%20Administrator%20-%20Ministry%20of%20Health

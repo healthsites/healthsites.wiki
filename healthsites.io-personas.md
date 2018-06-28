@@ -9,7 +9,7 @@ To be able to do her work while 'seemlessly' doing updates for 'head office'
 
 ## Serve by
 Integrating data updates with existing processes
-Presenting healthsite update service through a ODK mobile app
+Presenting Healthsite update service through a ODK mobile app
 
 
 # Healthsite trusted user
@@ -19,7 +19,9 @@ Ability to easily update healthsite data
 Feedback from validation agent regarding proposed update
 
 ## Serve by
-Presenting healthsite update service through a medium that is seamless (mobile app...?)
+Presenting healthsite update service through a ODK mobile app.
+Presenting incentives to communicate with validation agents
+Make the communication process straighforward and forfilling
 
 # Healthsite validation agent
 
@@ -31,12 +33,15 @@ Accurate healthsite data so that health administration can be accurately and tim
 
 ## Serve by
 Making it easy to receive updates from the field and either accept, reject or modify 
+Establishing an asset through which to incentivise trusted Healthsite users
 
 # Health Administrator - Ministry of Health
 
 ## Needs
 
 ## Serve by
+Enabling the administrator to manage Healthsite data
+Enabling the administror to establish networks of validation agents and trusted users to support the maintenance of health facility data
 
 ## User stories
 

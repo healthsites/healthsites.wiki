@@ -41,6 +41,7 @@ Making it easy to receive updates from the field and either accept, reject or mo
 Establishing an asset through which to incentivise trusted Healthsite users
 
 ## User stories
+https://github.com/healthsites/healthsites/labels/validation%20agent
 
 # Health Administrator - Ministry of Health
 

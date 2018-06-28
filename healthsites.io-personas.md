@@ -25,6 +25,7 @@ Presenting incentives to communicate with validation agents
 Make the communication process straighforward and forfilling
 
 ## User stories
+https://github.com/healthsites/healthsites/labels/trusted%20user
 
 # Healthsite validation agent
 

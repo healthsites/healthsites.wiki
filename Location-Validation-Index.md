@@ -10,6 +10,10 @@ We differentiate ourselves from other great open data projects like OpenStreetMa
 * Due to the nature of validations, most will be executed as a asynchronous tasks, which will as a result create more validation tasks that require user feedback, for example: a Locality similarity validator might detect two similar Localities so a user needs to manually mark one of the similar Localities as duplicate
 * LVI calculation will be based on all collected history of changes, validator results, user reputations, ...
 
+# Listing of Independent Health Facilities
+
+http://www.health.gov.on.ca/en/public/programs/ihf/facilities.aspx
+
 # MissingMaps validation page
 
 http://www.missingmaps.org/validate/

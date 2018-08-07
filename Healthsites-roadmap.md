@@ -1,6 +1,6 @@
 # Healthsites roadmap
 
-Healthsites [Kanban board](https://github.com/healthsites/healthsites/projects/5). 
+Healthsites [Kanban board](https://waffle.io/healthsites/healthsites). 
 
 To partner with us and help develop this roadmap please get in [contact](https://healthsites.io/contact/).
 [@sharehealthdata](https://twitter.com/sharehealthdata)

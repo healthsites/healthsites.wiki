@@ -11,9 +11,9 @@
 
 [Personas](https://github.com/healthsites/healthsites/wiki/healthsites.io-personas)
 
-[Healthsites MoU](https://github.com/healthsites/healthsites/wiki/Healthsites-MoU)
+[Global Open Facility Registry](https://github.com/healthsites/healthsites/wiki/Global-Open-Facility-Registry)
 
-[Burundi FOD](https://github.com/healthsites/healthsites/wiki/Data-provider-Burundi)
+[Healthsites MoU](https://github.com/healthsites/healthsites/wiki/Healthsites-MoU)
 
 [Healthsite-accessibility](https://github.com/healthsites/healthsites/wiki/Healthsite-accessibility)
 

@@ -11,6 +11,8 @@
 
 [Personas](https://github.com/healthsites/healthsites/wiki/healthsites.io-personas)
 
+[OpenHIE](https://github.com/healthsites/healthsites/wiki/OpenHIE)
+
 [Global Open Facility Registry](https://github.com/healthsites/healthsites/wiki/Global-Open-Facility-Registry)
 
 [Healthsites MoU](https://github.com/healthsites/healthsites/wiki/Healthsites-MoU)

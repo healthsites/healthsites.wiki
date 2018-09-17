@@ -29,9 +29,10 @@ Feedback from validation agent regarding proposed update
 ## User stories
 https://github.com/healthsites/healthsites/labels/trusted%20user
 
-# Healthsite validation agent
+# Health data Administrator 
 
-Quote - 'I work in the health sector and have an intimate knowledge of the healthsites in my region'
+Quote - Quote - 'I manage the Master facility list and have contact with trusted users in the health cluster
+
 ![validation-agent1](https://cloud.githubusercontent.com/assets/38838/16729135/7b699c24-4762-11e6-8530-67dd02b908b0.jpg)
 
 ## Needs
@@ -44,27 +45,17 @@ Accurate healthsite data so that health administration can be accurately and tim
 ## User stories
 https://github.com/healthsites/healthsites/labels/validation%20agent
 
-# Health Administrator - Ministry of Health
+# Health manager - Ministry of Health
 
 ![system-administrator](https://user-images.githubusercontent.com/38838/45607131-6d5da500-ba4a-11e8-8b61-f93588b61da6.jpg)
 ## Needs
+Access to data visualisation that helps decision making and co-ordination activities
 
 ## Serve by
-* Enabling the administrator to manage Healthsite data
-* Enabling the administrator to establish networks of validation agents and trusted users to support the maintenance of health facility data
+* Presenting opportunities to communicate with other Health Administrators 
+* Presenting opportunities to work with the data. Sliders, data export, data visualisation
 
 ## User stories
 https://github.com/healthsites/healthsites/labels/Health%20Administrator%20-%20Ministry%20of%20Health
 
-# Healthsites Administrator
 
-
-## Needs
-
-## Serve by
-* Enabling management of users, groups and associated permissions on Healthsites.
-
-
-
-## User stories
-https://github.com/healthsites/healthsites/labels/Health%20Administrator%20-%20Ministry%20of%20Health

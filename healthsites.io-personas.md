@@ -15,6 +15,7 @@ To be able to do her work while 'seemlessly' doing updates for 'head office'
 https://github.com/healthsites/healthsites/labels/ODK
 
 # Healthsite trusted user
+![trusted-user](https://user-images.githubusercontent.com/38838/45607174-c3324d00-ba4a-11e8-848a-1934a07436ec.jpg)
 
 ## Needs
 Ability to easily update healthsite data

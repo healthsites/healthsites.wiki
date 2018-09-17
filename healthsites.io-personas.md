@@ -47,7 +47,7 @@ https://github.com/healthsites/healthsites/labels/validation%20agent
 
 # Health manager - Ministry of Health
 
-![system-administrator](https://user-images.githubusercontent.com/38838/45607131-6d5da500-ba4a-11e8-8b61-f93588b61da6.jpg)
+![administrator](https://user-images.githubusercontent.com/38838/45608535-c41bac80-ba53-11e8-8cdb-b474b277ac12.jpg)
 ## Needs
 Access to data visualisation that helps decision making and co-ordination activities
 

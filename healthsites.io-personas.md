@@ -2,7 +2,7 @@
 
 Quote - 'I look for opportunities to support SDG 3.8'
 
-![Healthsites Infopreneur](![healthsites-infopreneur](https://user-images.githubusercontent.com/38838/47016740-d96a2080-d150-11e8-9546-1fad4e587db8.jpg)
+![Healthsites Infopreneur](https://user-images.githubusercontent.com/38838/47016740-d96a2080-d150-11e8-9546-1fad4e587db8.jpg)
 
 ## Needs
 To be able to take advantage of opportunties to earn money from digital transactions related to SDG 3.8 '

@@ -1,3 +1,19 @@
+# Infopreneur
+
+Quote - 'I look for opportunities to support SDG 3.8'
+
+![Healthsites Infopreneur](![healthsites-infopreneur](https://user-images.githubusercontent.com/38838/47016740-d96a2080-d150-11e8-9546-1fad4e587db8.jpg)
+
+## Needs
+To be able to take advantage of opportunties to earn money from digital transactions related to SDG 3.8 '
+
+## Serve by
+* Identifying digital transactions that can be monitised
+* Presenting the monitisation opportunities through a mobile app
+
+## User stories
+https://github.com/healthsites/healthsites/labels/trusted%20user
+
 # Validation agent
 
 Quote - 'I work in a Primary health care organisation and visit health facilites regularly'

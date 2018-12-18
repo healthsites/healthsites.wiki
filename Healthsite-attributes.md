@@ -59,12 +59,12 @@ https://github.com/healthsites/healthsites/wiki/Healthsites-data-model when deve
 
 See also the various OSM wiki pages documenting the using of health facility related tags:
 
- * https://wiki.openstreetmap.org/wiki/Category:Health ( great starting place to find other health related tags)
+ * https://wiki.openstreetmap.org/wiki/Category:Health ( great starting place to find other health-related tags)
  * https://wiki.openstreetmap.org/wiki/Key:healthcare
  * https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dhospital
  * https://wiki.openstreetmap.org/wiki/Proposed_features/Healthcare_2.0/Examples
 
-
+Also see the HOT healt facilities proposal: https://github.com/hotosm/health/wiki/Health-facility-tagging-within-OSM-(proposal)
 
 [Spreadsheet template](https://docs.google.com/spreadsheets/d/1ZJGEA5htgzWMhGG_QeZNz31Jp9vQyWovRLcuIuibTWw/edit?usp=sharing)
 

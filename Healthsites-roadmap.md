@@ -5,6 +5,8 @@ Healthsites [Kanban board](https://waffle.io/healthsites/healthsites).
 To partner with us and help develop this roadmap please get in [contact](https://healthsites.io/contact/).
 [@sharehealthdata](https://twitter.com/sharehealthdata)
 
+
+
 ## Field data submission via ODK
 
 In order to allow field workers to easily submit new health facilities or update existing records, the functionality to directly submit data from ODK to Healthsites.io will be created. The geo-coordinates of each submitted record will be matched against existing records in order to determine if the submission is a new facility or an update to an existing record.
@@ -19,8 +21,7 @@ In order to achieve the field data submission via ODK, the following activities 
 
 ## Revision and update process for health facility information
 
-The revision system we propose will track changes to a speci c healthsite as represented in OSM over time. With this functionality we will be able to see what changes were made in any given revision and provide ourselves with the potential to resolve system or human contention over
-changes to a given record.
+The revision system we propose will track changes to a specific healthsite as represented in OSM over time. With this functionality we will be able to see what changes were made in any given revision and provide ourselves with the potential to resolve system or human contention over changes to a given record.
 
 ## healthsites.io data publishing to HDX and CKAN
 

@@ -15,6 +15,31 @@ In order to achieve the field data submission via ODK, the following activities 
 2. Create data schema and mapping to describe that collected data
 3. Create a publisher plugin to hand this data to Healthsites for verification
 
+## Revision and update process for health facility information
+
+The revision system we propose will track changes to a speci c healthsite as represented in OSM over time. With this functionality we will be able to see what changes were made in any given revision and provide ourselves with the potential to resolve system or human contention over
+changes to a given record.
+
+## healthsites.io data publishing to HDX and CKAN
+
+The Aether platform is designed to be extended, utilizing a simple plugin model, in order to connect with external systems. Once a plugin has been created, it can be reused through a configuration process. The following activities will be required to support sending data to HDX via the CKAN connector:
+1. Verify that the existing (currently in development) CKAN connector supports the Humanitarian Data Exchange and modify if required.
+2. Configure the HDX connector to push data to a specific location in the Humanitarian Data Exchange including the support for HXL.
+
+[Publication to HDX and CKAN](https://waffle.io/healthsites/healthsites?search=hdx)
+
+## OSM data life cycle support
+
+1. Implement logic when partners upload new datasets to determine if the records are already lodged in OSM.
+2. Publish non conflicting records to a rest service for insertion into OSM via Aether.
+3. Implement and deploy the holding table for new records that cannot be directly inserted into OSM
+4. Implement the conflict resolution user interface which will allow making a determination as to how to resolve records in conflict.
+5. Implement the metastore for storing additional attributes that do not ‘belong’ in OSM (organisational record identifier’s etc.)
+6. Implement historic versioning for records so that the changes to a healthsite record over time can be reviewed.
+7. Support for single record inserts / edits directly against OSM
+
+[OSM life cycle](https://waffle.io/healthsites/healthsites?search=osm)
+
 ## Validation methods
 'As a trusted user I want to publish updates to Healthsites so that I can help to validate the data.'
 
@@ -59,5 +84,5 @@ Development of a Mobile application that extends the primary healthsite function
 ## API 
 We will further develop the API to make the data more accessible and useful 
 
-[Product backlog](https://github.com/healthsites/healthsites/labels/API)
+[Product backlog](https://waffle.io/healthsites/healthsites?search=api)
 

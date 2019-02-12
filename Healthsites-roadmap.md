@@ -5,6 +5,16 @@ Healthsites [Kanban board](https://waffle.io/healthsites/healthsites).
 To partner with us and help develop this roadmap please get in [contact](https://healthsites.io/contact/).
 [@sharehealthdata](https://twitter.com/sharehealthdata)
 
+## Field data submission via ODK
+
+In order to allow field workers to easily submit new health facilities or update existing records, the functionality to directly submit data from ODK to Healthsites.io will be created. The geo-coordinates of each submitted record will be matched against existing records in order to determine if the submission is a new facility or an update to an existing record.
+
+In order to achieve the field data submission via ODK, the following activities are required:
+
+1. Create the form that will be filled in by a fieldworker collecting facility data including it’s location
+2. Create data schema and mapping to describe that collected data
+3. Create a publisher plugin to hand this data to Healthsites for verification
+
 ## Validation methods
 'As a trusted user I want to publish updates to Healthsites so that I can help to validate the data.'
 

@@ -15,6 +15,8 @@ In order to achieve the field data submission via ODK, the following activities 
 2. Create data schema and mapping to describe that collected data
 3. Create a publisher plugin to hand this data to Healthsites for verification
 
+[ODK updates](https://waffle.io/healthsites/healthsites?search=odk)
+
 ## Revision and update process for health facility information
 
 The revision system we propose will track changes to a speci c healthsite as represented in OSM over time. With this functionality we will be able to see what changes were made in any given revision and provide ourselves with the potential to resolve system or human contention over

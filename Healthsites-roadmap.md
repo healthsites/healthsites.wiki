@@ -5,7 +5,7 @@ Healthsites [Kanban board](https://waffle.io/healthsites/healthsites).
 To partner with us and help develop this roadmap please get in [contact](https://healthsites.io/contact/).
 [@sharehealthdata](https://twitter.com/sharehealthdata)
 
-
+![healthsites io-digitalsquare-simplifiedarchitecture](https://user-images.githubusercontent.com/38838/52655635-e6c3cb80-2ef4-11e9-8cb6-bdf1e1b60774.png)
 
 ## Field data submission via ODK
 

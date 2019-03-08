@@ -57,7 +57,7 @@ Quote - Quote - 'I manage the Master facility list and have contact with trusted
 Accurate healthsite data so that health administration can be accurately and timeously performed
 
 ## Serve by
-* Making it easy to receive updates from the field and either accept, reject or modify 
+* Making it easy to receive and send updates from a DHIS2 instance 
 * Establishing an asset through which to incentivise trusted Healthsite users
 
 ## User stories

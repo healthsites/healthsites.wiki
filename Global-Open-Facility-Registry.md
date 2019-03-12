@@ -15,3 +15,6 @@ https://wiki.digitalsquare.io/index.php/Digital_Square_Investments_in_Global_Goo
 
 ## PEPFAR facility registry
 http://facilityregistry.org/
+
+GOFR demo: https://www.facilitymatch.org/home/disclaimer
+GOFR Documentation: https://facility-recon.readthedocs.io

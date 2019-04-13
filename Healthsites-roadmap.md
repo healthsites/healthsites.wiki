@@ -85,5 +85,5 @@ Development of a Mobile application that extends the primary healthsite function
 ## API 
 We will further develop the API to make the data more accessible and useful 
 
-[Product backlog](https://waffle.io/healthsites/healthsites?search=api)
+[Healthsites chat](https://gitter.im/healthsites/healthsites)
 

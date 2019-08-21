@@ -1,7 +1,7 @@
 
 ![healthsites-location-validation-process-2](https://cloud.githubusercontent.com/assets/38838/17620836/045ea91a-6087-11e6-8ec6-e471a041cb19.png)
 
-### The Location Validation Index combines the user status, attribute completion and temporal nature of each update into an LVI score the the health facility.
+### The Location Validation Index combines the user status, attribute completion and temporal nature of each update into an LVI score for the health facility.
 
 We plan to use a reputation system where each Healthsite is awarded points that speak to the credibility of the data at that site. Points are awarded based on interactions with the site, and lost when no interactions occur. For example if 100 people validate a site as being correct over a year, we will score the data highly. If nobody validates a site over a time period, it may lose credibility points. Validators will be pluggable and we invite software developers to create new validators.
 

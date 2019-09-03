@@ -3,7 +3,7 @@ To partner with us and help develop this roadmap please get in [contact](https:/
 
 ![healthsites io-digitalsquare-simplifiedarchitecture](https://user-images.githubusercontent.com/38838/52655635-e6c3cb80-2ef4-11e9-8cb6-bdf1e1b60774.png)
 
-## healthsites.io data publishing to HDX and CKAN
+## healthsites.io data publishing to HDX and CKAN - BUSY
 
 The Aether platform is designed to be extended, utilizing a simple plugin model, in order to connect with external systems. Once a plugin has been created, it can be reused through a configuration process. The following activities will be required to support sending data to HDX via the CKAN connector:
 1. Verify that the existing (currently in development) CKAN connector supports the Humanitarian Data Exchange and modify if required.
@@ -11,7 +11,7 @@ The Aether platform is designed to be extended, utilizing a simple plugin model,
 
 [Publication to HDX and CKAN](https://waffle.io/healthsites/healthsites?search=hdx)
 
-## OSM data life cycle support
+## OSM data life cycle support - BUSY
 
 1. Implement logic when partners upload new datasets to determine if the records are already lodged in OSM.
 2. Publish non conflicting records to a rest service for insertion into OSM via Aether.
@@ -52,6 +52,7 @@ _Anyone can contribute to Healthsites. Join partners like the Humanitarian OpenS
 [Product backlog](https://github.com/healthsites/healthsites/labels/homepage-design)
 
 ## Mobile app development
+
 Development of a Mobile application that extends the primary healthsite functionality to mobile users.
 
 ## API 

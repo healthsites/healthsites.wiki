@@ -1,4 +1,8 @@
 
+[Healthsites API](https://github.com/healthsites/healthsites/wiki/API)
+
+[Healthsites OpenStreetmap Wiki page](https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project)
+
 [Healthsites roadmap](https://github.com/konektaz/healthsites/wiki/Healthsites-roadmap)
 
 [Healthsites data life cycle](https://github.com/healthsites/healthsites/wiki/Data-lifecycle)
@@ -21,4 +25,4 @@
 
 [OSM data import](https://github.com/konektaz/healthsites/wiki/OSM-data-import)
 
-[Healthsites API](https://github.com/healthsites/healthsites/wiki/API)
+

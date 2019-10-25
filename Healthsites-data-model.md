@@ -10,7 +10,7 @@ Healthsites is part of a consortium mapping the [Risk of disease outbreaks](http
 
 ## healthsites.io upload CSV
 
-[.CSV template](https://docs.google.com/spreadsheets/d/1BM6trEk0QXPm1VgWNw3qFI9v6VI5HzlgBRTv4wiJ534/edit?usp=sharing) of healthsite.io attributes
+[.CSV template](https://drive.google.com/file/d/1TQoYXZAZwKikt62-q1SQLa745GAolpIg/view?usp=sharing) of healthsite.io attributes
 
 ## healthsites.io survey form
 https://github.com/healthsites/form-templates

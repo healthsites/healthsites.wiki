@@ -15,9 +15,6 @@ Healthsites is part of a consortium mapping the [Risk of disease outbreaks](http
 ## healthsites.io survey form
 https://github.com/healthsites/form-templates
 
-# Health facility tagging within OpenStreetMap
-This is where we are working to update the Healthsite attributes to align with OpenStreetMap
-https://github.com/hotosm/health/wiki/Health-facility-tagging-within-OSM-(proposal)
 
 
 ## OpenStreetMap attributes in support of women and girls

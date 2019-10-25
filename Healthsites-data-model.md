@@ -1,4 +1,7 @@
 # Healthsites attribute list
+
+https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project#Data_Model
+
 Healthsites is working to establish a global commons of health facility data with OpenStreetMap. The International Hospital Federation have specified our current attribute list. 
 We are currently re-visiting this list and looking at how it integrates with OpenStreetMap. In addition we are interested in understanding the OSM tagging structures that support Health outcomes for Women and Girls and people with Disabilities.
 

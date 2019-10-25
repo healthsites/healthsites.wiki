@@ -1,6 +1,8 @@
-# Healthsites attribute development
+# Healthsites attributes
 
-[Healthsites <> OSM - V1](https://docs.google.com/spreadsheets/d/1P11VJPocQ5EkmoFaTMItg3z6Rdon2A1M2kIqqjIc-Cw/edit?usp=sharing)
+
+https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project#Data_Model
+
 
 Please reference links on 
 https://github.com/healthsites/healthsites/wiki/Healthsites-data-model when developing the tables below

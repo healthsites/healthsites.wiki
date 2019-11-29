@@ -2,7 +2,7 @@
 
 ## GIScience Research Group, Institute of Geography, Heidelberg University
 
-[Memorandum of Understanding] (https://drive.google.com/file/d/1bctVbzhQtgtR2eB73uRNXA96sqfUb4Yu/view?usp=sharing)
+[Memorandum of Understanding](https://drive.google.com/file/d/1bctVbzhQtgtR2eB73uRNXA96sqfUb4Yu/view?usp=sharing)
 
 ## ICRC
 

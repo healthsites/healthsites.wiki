@@ -3,13 +3,12 @@ To partner with us and help develop this roadmap please get in [contact](https:/
 
 ![healthsites io-digitalsquare-simplifiedarchitecture](https://user-images.githubusercontent.com/38838/52655635-e6c3cb80-2ef4-11e9-8cb6-bdf1e1b60774.png)
 
-## healthsites.io data publishing to HDX and CKAN - BUSY
+## healthsites.io data publishing to HDX  - BUSY
 
-The Aether platform is designed to be extended, utilizing a simple plugin model, in order to connect with external systems. Once a plugin has been created, it can be reused through a configuration process. The following activities will be required to support sending data to HDX via the CKAN connector:
-1. Verify that the existing (currently in development) CKAN connector supports the Humanitarian Data Exchange and modify if required.
-2. Configure the HDX connector to push data to a specific location in the Humanitarian Data Exchange including the support for HXL.
+ The following activities will be required to support sending data to HDX:
+1. Configure the HDX connector to push data to a specific location in the Humanitarian Data Exchange including the support for HXL.
 
-[Publication to HDX and CKAN](https://waffle.io/healthsites/healthsites?search=hdx)
+[User story](https://github.com/healthsites/healthsites/issues/973)
 
 ## OSM data life cycle support - BUSY
 
@@ -34,8 +33,6 @@ The Aether platform is designed to be extended, utilizing a simple plugin model,
 ## FHIR support
 
 'As a healthsite data administrator I want to integrate with a national https://www.dhis2.org/ instance so that I can publish accurate healthsite data'
-
-
 
 ![healthsites-DHIS2-simplifiedarchitecture](https://user-images.githubusercontent.com/38838/64191487-e54df680-ce78-11e9-9787-36f5cbef8f15.png)
 

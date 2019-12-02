@@ -31,7 +31,7 @@ The Aether platform is designed to be extended, utilizing a simple plugin model,
 
 [Product backlog](https://github.com/healthsites/healthsites/labels/data-validation)
 
-## Integration with DHIS2
+## FHIR support
 
 'As a healthsite data administrator I want to integrate with a national https://www.dhis2.org/ instance so that I can publish accurate healthsite data'
 

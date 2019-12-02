@@ -25,6 +25,8 @@ The Aether platform is designed to be extended, utilizing a simple plugin model,
 
 ## Validation methods
 
+![healthsites-location-validation-process-2](https://cloud.githubusercontent.com/assets/38838/17620836/045ea91a-6087-11e6-8ec6-e471a041cb19.png)
+
 'As a trusted user I want to publish updates to Healthsites so that I can help to validate the data.'
 
 [Product backlog](https://github.com/healthsites/healthsites/labels/data-validation)

@@ -54,9 +54,17 @@ _Anyone can contribute to Healthsites. Join partners like the Humanitarian OpenS
 
 [Product backlog](https://github.com/healthsites/healthsites/labels/homepage-design)
 
-## Mobile app development
+## Field data submission via ODK 
 
-Development of a Mobile application that extends the primary healthsite functionality to mobile users.
+In order to allow field workers to easily submit new health facilities or update existing records, the functionality to directly submit data from ODK to Healthsites.io will be created. The geo-coordinates of each submitted record will be matched against existing records in order to determine if the submission is a new facility or an update to an existing record.
+
+In order to achieve the field data submission via ODK, the following activities are required:
+
+1. Create the form that will be filled in by a fieldworker collecting facility data including it’s location
+2. Create data schema and mapping to describe that collected data
+3. Create a publisher plugin to hand this data to Healthsites for verification
+
+[ODK updates](https://waffle.io/healthsites/healthsites?search=odk)
 
 ## API 
 We will further develop the API to make the data more accessible and useful 
@@ -77,17 +85,7 @@ We will query the OSM DB for updates and ensure that these updates get pulled th
 
 [Product backlog](https://github.com/healthsites/healthsites/labels/OSM-sync)
 
-## Field data submission via ODK - DONE
 
-In order to allow field workers to easily submit new health facilities or update existing records, the functionality to directly submit data from ODK to Healthsites.io will be created. The geo-coordinates of each submitted record will be matched against existing records in order to determine if the submission is a new facility or an update to an existing record.
-
-In order to achieve the field data submission via ODK, the following activities are required:
-
-1. Create the form that will be filled in by a fieldworker collecting facility data including it’s location
-2. Create data schema and mapping to describe that collected data
-3. Create a publisher plugin to hand this data to Healthsites for verification
-
-[ODK updates](https://waffle.io/healthsites/healthsites?search=odk)
 
 ## Revision and update process for health facility information
 

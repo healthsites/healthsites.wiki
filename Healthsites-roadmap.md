@@ -3,14 +3,14 @@ To partner with us and help develop this roadmap please get in [contact](https:/
 
 ![healthsites io-digitalsquare-simplifiedarchitecture](https://user-images.githubusercontent.com/38838/52655635-e6c3cb80-2ef4-11e9-8cb6-bdf1e1b60774.png)
 
-## healthsites.io data publishing to HDX  - BUSY
+## healthsites.io data publishing to HDX  
 
  The following activities will be required to support sending data to HDX:
 1. Configure the HDX connector to push data to a specific location in the Humanitarian Data Exchange including the support for HXL.
 
 [User story](https://github.com/healthsites/healthsites/issues/973)
 
-## OSM data life cycle support - BUSY
+## OSM data life cycle support 
 
 1. Implement logic when partners upload new datasets to determine if the records are already lodged in OSM.
 2. Publish non conflicting records to a rest service for insertion into OSM via Aether.
@@ -71,7 +71,7 @@ We will further develop the API to make the data more accessible and useful
 
 [Healthsites chat](https://gitter.im/healthsites/healthsites)
 
-## OSM data editing module - DONE
+## OSM data editing module 
 
 We will update the healthsite.io editing feature to write directly to the OSM data infrastructure. 
 The healthsites.io database will be used to cache the data in order to efficiently display/search/group/aggregate data as well as triage and validate data before pushing it to the OSM project.
@@ -79,7 +79,7 @@ The Oauth service will be updated to enable OSM users to login with their OSM pr
 
 [Product backlog](https://github.com/healthsites/healthsites/labels/OSM-editing-module)
 
-## OSM synchronisation - DONE
+## OSM synchronisation 
 
 We will query the OSM DB for updates and ensure that these updates get pulled through to the healthsites.io database.
 

@@ -1,10 +1,14 @@
 # Memorandum of Understanding
 
+## Kartoza
+
+[Memorandum of Understanding](https://drive.google.com/file/d/1YgaiLyKlkqIJvHaZR4nKYEHeBJfa9-1F/view?usp=sharing)
+
 ## GIScience Research Group, Institute of Geography, Heidelberg University
 
 [Memorandum of Understanding](https://drive.google.com/file/d/1bctVbzhQtgtR2eB73uRNXA96sqfUb4Yu/view?usp=sharing)
 
-## ICRC
+## International Committee of the Red Cross
 
 [Memorandum of Understanding](https://drive.google.com/file/d/0B5CAbAqCEH-VUmduVWo1LW1tT3M/view?usp=sharing)
 

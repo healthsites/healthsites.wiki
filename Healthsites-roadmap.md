@@ -1,26 +1,8 @@
 To partner with us and help develop this roadmap please get in [contact](https://healthsites.io/contact/).
 [@sharehealthdata](https://twitter.com/sharehealthdata)
 
-![healthsites io-digitalsquare-simplifiedarchitecture](https://user-images.githubusercontent.com/38838/52655635-e6c3cb80-2ef4-11e9-8cb6-bdf1e1b60774.png)
-
-## healthsites.io data publishing to HDX  
-
- The following activities will be required to support sending data to HDX:
-1. Configure the HDX connector to push data to a specific location in the Humanitarian Data Exchange including the support for HXL.
-
-[User story](https://github.com/healthsites/healthsites/issues/973)
-
-## OSM data life cycle support 
-
-1. Implement logic when partners upload new datasets to determine if the records are already lodged in OSM.
-2. Publish non conflicting records to a rest service for insertion into OSM via Aether.
-3. Implement and deploy the holding table for new records that cannot be directly inserted into OSM
-4. Implement the conflict resolution user interface which will allow making a determination as to how to resolve records in conflict.
-5. Implement the metastore for storing additional attributes that do not ‘belong’ in OSM (organisational record identifier’s etc.)
-6. Implement historic versioning for records so that the changes to a healthsite record over time can be reviewed.
-7. Support for single record inserts / edits directly against OSM
-
-[OSM life cycle](https://waffle.io/healthsites/healthsites?search=osm)
+## Current backlog
+https://github.com/healthsites/healthsites/projects/8
 
 ## Validation methods
 

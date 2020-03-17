@@ -1,5 +1,5 @@
 To partner with us and help develop this roadmap please get in [contact](https://healthsites.io/contact/).
-[@sharehealthdata](https://twitter.com/sharehealthdata) [chat space](https://gitter.im/healthsites/healthsites)
+[@sharehealthdata](https://twitter.com/sharehealthdata) / [chat space](https://gitter.im/healthsites/healthsites)
 
 ## Current backlog prioritisation
 https://github.com/healthsites/healthsites/projects/8

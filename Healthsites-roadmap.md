@@ -4,6 +4,17 @@ To partner with us and help develop this roadmap please get in [contact](https:/
 ## Current backlog prioritisation
 https://github.com/healthsites/healthsites/projects/8
 
+
+## FHIR support
+
+'As a healthsite data administrator I want to integrate with a national https://www.dhis2.org/ instance so that I can publish accurate healthsite data'
+
+'As a Ministry data administrator I want to connect to the Healthsites API so that I can use baseline health facility data from OpenStreetmap to help maintain my master facility list.'
+
+![healthsites-DHIS2-simplifiedarchitecture](https://user-images.githubusercontent.com/38838/64191487-e54df680-ce78-11e9-9787-36f5cbef8f15.png)
+
+[Product backlog](https://github.com/healthsites/healthsites/labels/DHIS2)
+
 ## Location validation Index
 
 ![healthsites-location-validation-process-2](https://cloud.githubusercontent.com/assets/38838/17620836/045ea91a-6087-11e6-8ec6-e471a041cb19.png)
@@ -15,15 +26,6 @@ We plan to use a reputation system where each Healthsite is awarded points that 
 
 [Product backlog](https://github.com/healthsites/healthsites/labels/data-validation)
 
-## FHIR support
-
-'As a healthsite data administrator I want to integrate with a national https://www.dhis2.org/ instance so that I can publish accurate healthsite data'
-
-'As a Ministry data administrator I want to connect to the Healthsites API so that I can use baseline health facility data from OpenStreetmap to help maintain my master facility list.'
-
-![healthsites-DHIS2-simplifiedarchitecture](https://user-images.githubusercontent.com/38838/64191487-e54df680-ce78-11e9-9787-36f5cbef8f15.png)
-
-[Product backlog](https://github.com/healthsites/healthsites/labels/DHIS2)
 
 ## Openrouteservice
 

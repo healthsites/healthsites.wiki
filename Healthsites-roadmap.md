@@ -23,14 +23,6 @@ We plan to use a reputation system where each Healthsite is awarded points that 
 
 [Product backlog](https://github.com/healthsites/healthsites/labels/DHIS2)
 
-## Masterisation process
-
-We will review the Masterisation functionality and present opportunities for MissingMaps tasks.
-This could take the form of presenting opportunities on healthsites.io for masterisation to ‘trusted users’
-We could also present .csv healthsite lists for Maproulette users to use.
-
-[Product backlog](https://github.com/healthsites/healthsites/labels/masterisation)
-
 ## Openrouteservice
 
 Deploy the service in support of SDG 3.8
@@ -42,7 +34,6 @@ The Directions Service determines travel routes and navigation information accor
 ## Health facility catchment areas
 
 For Ministries of Health and medical organizations such as WHO and MSF, health boundaries are necessary for reliable surveillance systems which underpin fast and effective responses to outbreaks. 
-
 
 ## API 
 We will further develop the API to make the data more accessible and useful 

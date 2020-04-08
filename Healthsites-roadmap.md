@@ -38,5 +38,11 @@ For Ministries of Health and medical organizations such as WHO and MSF, health b
 ## API 
 We will further develop the API to make the data more accessible and useful 
 
+## OpenStreetMap History Data Analytics Platform (ohsome)
+
+Make OpenStreetMap’s full-history data more easily accessible for various kinds of data analytics tasks on a global scale
+
+https://heigit.org/big-spatial-data-analytics-en/ohsome/
+
 [Healthsites chat](https://gitter.im/healthsites/healthsites)
 

@@ -4,7 +4,6 @@ To partner with us and help develop this roadmap please get in [contact](https:/
 ## Current backlog prioritisation
 https://github.com/healthsites/healthsites/projects/8
 
-
 ## FHIR support
 
 'As a healthsite data administrator I want to integrate with a national https://www.dhis2.org/ instance so that I can publish accurate healthsite data'
@@ -25,7 +24,6 @@ The Location Validation Index combines the user status, attribute completion and
 We plan to use a reputation system where each Healthsite is awarded points that speak to the credibility of the data at that site. Points are awarded based on interactions with the site, and lost when no interactions occur. For example if 100 people validate a site as being correct over a year, we will score the data highly. If nobody validates a site over a time period, it may lose credibility points. Validators will be pluggable and we invite software developers to create new validators.
 
 [Product backlog](https://github.com/healthsites/healthsites/labels/data-validation)
-
 
 ## Openrouteservice
 
@@ -49,4 +47,3 @@ Make OpenStreetMap’s full-history data more easily accessible for various kind
 https://heigit.org/big-spatial-data-analytics-en/ohsome/
 
 [Healthsites chat](https://gitter.im/healthsites/healthsites)
-

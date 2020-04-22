@@ -1,5 +1,9 @@
 # Memorandum of Understanding
 
+## Afrimapr
+
+[Memorandum of Understanding](https://drive.google.com/file/d/1lUmyLmhgm8s4PDioPFLC_PhtWMzPb5HP/view?usp=sharing)
+
 ## Kartoza
 
 [Memorandum of Understanding](https://drive.google.com/file/d/1YgaiLyKlkqIJvHaZR4nKYEHeBJfa9-1F/view?usp=sharing)

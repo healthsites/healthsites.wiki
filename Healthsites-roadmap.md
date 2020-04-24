@@ -26,6 +26,9 @@ The Location Validation Index combines the user status, attribute completion and
 
 We plan to use a reputation system where each Healthsite is awarded points that speak to the credibility of the data at that site. Points are awarded based on interactions with the site, and lost when no interactions occur. For example if 100 people validate a site as being correct over a year, we will score the data highly. If nobody validates a site over a time period, it may lose credibility points. Validators will be pluggable and we invite software developers to create new validators.
 
+### OpenStreetMap History Data Analytics Platform (ohsome)
+http://k1z.blog.uni-heidelberg.de/2020/04/17/osm-completeness-of-health-facilities-in-sub-sahara-africa/
+
 [Product backlog](https://github.com/healthsites/healthsites/labels/data-validation)
 
 ## Openrouteservice
@@ -43,10 +46,8 @@ For Ministries of Health and medical organizations such as WHO and MSF, health b
 ## API 
 We will further develop the API to make the data more accessible and useful 
 
-## OpenStreetMap History Data Analytics Platform (ohsome)
 
-Make OpenStreetMap’s full-history data more easily accessible for various kinds of data analytics tasks on a global scale
 
-https://heigit.org/big-spatial-data-analytics-en/ohsome/
+
 
 [Healthsites chat](https://gitter.im/healthsites/healthsites)

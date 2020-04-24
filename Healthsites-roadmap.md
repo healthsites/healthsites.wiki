@@ -7,7 +7,7 @@ To partner with us and help develop this roadmap please get in [contact](https:/
 
 'As a Ministry data administrator I want to connect to the Healthsites API so that I can use baseline health facility data from OpenStreetmap to help maintain my master facility list.'
 
-![healthsites-DHIS2-simplifiedarchitecture](https://user-images.githubusercontent.com/38838/64191487-e54df680-ce78-11e9-9787-36f5cbef8f15.png)
+![Healthsites OpenHIE integration-FHIR](https://user-images.githubusercontent.com/38838/80184739-6f66ed00-860b-11ea-87b1-070298382d90.png)
 
 [Product backlog](https://github.com/healthsites/healthsites/labels/DHIS2)
 

@@ -21,6 +21,9 @@ https://github.com/healthsites/healthsites/projects/8
 'As a trusted user I want to publish updates to Healthsites so that I can help to validate the data.'
 
 The Location Validation Index combines the user status, attribute completion and temporal nature of each update into an LVI score for the health facility.
+
+![ohsome1](https://user-images.githubusercontent.com/38838/80184208-74776c80-860a-11ea-83fa-a6ba0d9931ce.png)
+
 We plan to use a reputation system where each Healthsite is awarded points that speak to the credibility of the data at that site. Points are awarded based on interactions with the site, and lost when no interactions occur. For example if 100 people validate a site as being correct over a year, we will score the data highly. If nobody validates a site over a time period, it may lose credibility points. Validators will be pluggable and we invite software developers to create new validators.
 
 [Product backlog](https://github.com/healthsites/healthsites/labels/data-validation)

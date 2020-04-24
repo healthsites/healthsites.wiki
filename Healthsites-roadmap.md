@@ -1,9 +1,6 @@
 To partner with us and help develop this roadmap please get in [contact](https://healthsites.io/contact/).
 [@sharehealthdata](https://twitter.com/sharehealthdata) / [chat space](https://gitter.im/healthsites/healthsites)
 
-## Current backlog prioritisation
-https://github.com/healthsites/healthsites/projects/8
-
 ## OpenStreetmap Master Facility List integration (FHIR support)
 
 'As a healthsite data administrator I want to integrate with a national https://www.dhis2.org/ instance so that I can publish accurate healthsite data'
@@ -47,6 +44,8 @@ For Ministries of Health and medical organizations such as WHO and MSF, health b
 We will further develop the API to make the data more accessible and useful 
 
 
+## Current backlog prioritisation
+https://github.com/healthsites/healthsites/projects/8
 
 
 

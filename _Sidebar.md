@@ -7,11 +7,9 @@
 
 [Health-catchment-areas](https://github.com/healthsites/healthsites/wiki/Health-catchment-areas)
 
-[Healthsites data life cycle](https://github.com/healthsites/healthsites/wiki/Data-lifecycle)
-
 [Healthsites data model](https://github.com/healthsites/healthsites/wiki/Healthsites-data-model)
 
-[Healthsite attributes](https://github.com/healthsites/healthsites/wiki/Healthsite-attributes)
+[Healthsite attributes](https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project#Data_Model)
 
 [Location Validation Index](https://github.com/healthsites/healthsites/wiki/Location-Validation-Index)
 
@@ -25,6 +23,5 @@
 
 [Healthsite-accessibility](https://github.com/healthsites/healthsites/wiki/Healthsite-accessibility)
 
-[OSM data import](https://github.com/konektaz/healthsites/wiki/OSM-data-import)
 
 

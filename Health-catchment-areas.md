@@ -11,6 +11,8 @@ MSF, WHO, Healthsites.io, HDX and other humanitarian organizations and academics
 
 # Goal
 To create a system that enables each country to manage it’s health boundary data in collaboration with WHO and stakeholders in the Health cluster.
+# Problem statement
+
 
 ## Objectives
 * Establish a workshop structure that explains the method and invites participation

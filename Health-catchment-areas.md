@@ -11,6 +11,7 @@ MSF, WHO, Healthsites.io, HDX and other humanitarian organizations and academics
 
 # Goal
 To create a system that enables each country to manage it’s health boundary data in collaboration with WHO and stakeholders in the Health cluster.
+
 # Problem statement
 
 
@@ -22,6 +23,7 @@ To create a system that enables each country to manage it’s health boundary da
 * Establish the naming convention
 
 # User stories
+..
 
 As a < type of user >, I want < some goal including health facility attributes > so that <  some reason >.
 

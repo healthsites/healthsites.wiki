@@ -14,6 +14,8 @@ To create a system that enables each country to manage it’s health boundary da
 
 # Problem statement
 
+..........
+
 
 ## Objectives
 * Establish a workshop structure that explains the method and invites participation
@@ -23,7 +25,6 @@ To create a system that enables each country to manage it’s health boundary da
 * Establish the naming convention
 
 # User stories
-..
 
 As a < type of user >, I want < some goal including health facility attributes > so that <  some reason >.
 

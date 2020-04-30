@@ -9,6 +9,28 @@ Unfortunately, health facility catchment areas spatial datasets are not yet alwa
 
 MSF, WHO, Healthsites.io, HDX and other humanitarian organizations and academics want to join their effort to contribute to the creation of a centralized operational health facility catchment areas spatial database.
 
+# Goal
+To create a system that enables each country to manage it’s health boundary data in collaboration with WHO and stakeholders in the Health cluster.
+
+## Objectives
+* Establish a workshop structure that explains the method and invites participation
+* Identify experts who can lead the workshop and support stakeholders
+* Define the benefit of such a system
+* Publish the finished product to HDX
+* Establish the naming convention
+
+# User stories
+
+As a < type of user >, I want < some goal including health facility attributes > so that <  some reason >.
+
+1. As a Health Ministry official I want to know the health zoning of a facility so that I can understand health catchment areas AND population. 
+1. As a Health Ministry official I can improve my outbreak surveillance system
+1. As a Health Ministry official I want to know the health zoning of a facility so that I can prevent stockouts
+1. As a Health Ministry official I want to know the health zoning of a facility so that I can understand what human resources are needed in each zone
+1. As a Health Ministry official I want to know the health zoning of a facility so that I can perform aggregation exercises to the national level
+
+
+
 [Logical Framework](https://docs.google.com/document/d/10L5gZTMVAqWby9YhS8NyrXqqpJRep14Mzi8mdvwCRD4/edit?usp=sharing)
 
 

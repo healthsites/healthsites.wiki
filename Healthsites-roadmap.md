@@ -46,6 +46,8 @@ The Directions Service determines travel routes and navigation information accor
 
 For Ministries of Health and medical organizations such as WHO and MSF, health boundaries are necessary for reliable surveillance systems which underpin fast and effective responses to outbreaks. 
 
+https://github.com/healthsites/healthsites/wiki/Health-catchment-areas
+
 ## API 
 
 We will further develop the API to make the data more accessible and useful 

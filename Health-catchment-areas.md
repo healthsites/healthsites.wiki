@@ -41,3 +41,5 @@ As a < type of user >, I want < some goal including health facility attributes >
 
 # Appendix
 [MSF HDX](https://data.humdata.org/organization/msf)
+
+[Most Maps of the New Ebola Outbreak Are Wrong](https://www.theatlantic.com/health/archive/2018/05/most-maps-of-the-new-ebola-outbreak-are-wrong/560777/)

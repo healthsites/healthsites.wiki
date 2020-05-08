@@ -1,7 +1,5 @@
 # HEALTHSITES API DOCUMENTATION
 
-Register on https://healthsites.io/ to access an API token from your /profile page. 
-
 Step 1 - Establish an OpenStreetMap account:
 https://www.openstreetmap.org/user/new 
 

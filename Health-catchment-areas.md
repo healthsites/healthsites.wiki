@@ -15,7 +15,14 @@ To create a system that enables each country to manage it’s health boundary da
 # Problem statement
 
 ..........
-
+# Steps
+* clearly define health catchment area
+* obtain health facilities masterlists from MoHs
+* obtain list of villages per catchment areas
+* collect geolocation of villages and health facilities
+* create a clear methodology to create geospatial health catchment areas using those data uploaded to OSM
+* establish a clear validation process on the method to create health catchment area (similar to the official admin boundaries provided by OCHA)
+* define a proper maintenance system of the database
 
 ## Objectives
 * Establish a workshop structure that explains the method and invites participation

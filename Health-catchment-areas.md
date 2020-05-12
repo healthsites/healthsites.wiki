@@ -14,15 +14,8 @@ To create a system that enables each country to manage it’s health boundary da
 
 # Problem statement
 
-..........
-# Steps
-* clearly define health catchment area
-* obtain health facilities masterlists from MoHs
-* obtain list of villages per catchment areas
-* collect geolocation of villages and health facilities
-* create a clear methodology to create geospatial health catchment areas using those data uploaded to OSM
-* establish a clear validation process on the method to create health catchment area (similar to the official admin boundaries provided by OCHA)
-* define a proper maintenance system of the database
+Health catchment areas geospatial database doesn't exist today or is not properly maintained in many areas where medical actors like MSF operates (DRC, CAR, Chad...).
+
 
 ## Objectives
 * Establish a workshop structure that explains the method and invites participation
@@ -30,6 +23,16 @@ To create a system that enables each country to manage it’s health boundary da
 * Define the benefit of such a system
 * Publish the finished product to HDX
 * Establish the naming convention
+
+# Steps
+* clearly define health catchment area
+* create an inventory of (non-) existing health catchment areas
+* obtain health facilities masterlists from MoHs
+* obtain list of villages per catchment areas
+* collect geolocation of villages and health facilities
+* create a clear methodology to create geospatial health catchment areas using those data uploaded to OSM
+* establish a clear validation process on the method to create health catchment area (similar to the official admin boundaries provided by OCHA)
+* define a proper maintenance system of the database
 
 # User stories
 
@@ -40,7 +43,6 @@ As a < type of user >, I want < some goal including health facility attributes >
 1. As a Health Ministry official I want to know the health zoning of a facility so that I can prevent stockouts
 1. As a Health Ministry official I want to know the health zoning of a facility so that I can understand what human resources are needed in each zone
 1. As a Health Ministry official I want to know the health zoning of a facility so that I can perform aggregation exercises to the national level
-
 
 
 [Logical Framework](https://docs.google.com/document/d/10L5gZTMVAqWby9YhS8NyrXqqpJRep14Mzi8mdvwCRD4/edit?usp=sharing)

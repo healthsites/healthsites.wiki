@@ -25,7 +25,7 @@ Health catchment areas geospatial database doesn't exist today or is not properl
 * Establish the naming convention
 
 # Steps
-* clearly define health catchment area
+* Clearly define health catchment area and different levels of health catchment area (per main health facility type - i.e: hospital, health centre)
 * create an inventory of (non-) existing health catchment areas
 * obtain health facilities masterlists from MoHs
 * obtain list of villages per catchment areas

@@ -26,13 +26,13 @@ Health catchment areas geospatial database doesn't exist today or is not properl
 
 # Steps
 * Clearly define health catchment area and different levels of health catchment area (per main health facility type - i.e: hospital, health centre)
-* create an inventory of (non-) existing health catchment areas
-* obtain health facilities masterlists from MoHs
-* obtain list of villages per catchment areas
-* collect geolocation of villages and health facilities
-* create a clear methodology to create geospatial health catchment areas using those data uploaded to OSM
-* establish a clear validation process on the method to create health catchment area (similar to the official admin boundaries provided by OCHA)
-* define a proper maintenance system of the database
+* Create an inventory of (non-) existing health catchment areas
+* Obtain health facilities masterlists from MoHs
+* Obtain list of villages per catchment areas
+* Collect geolocation of villages and health facilities
+* Create a clear methodology to create geospatial health catchment areas using those data uploaded to OSM
+* Establish a clear validation process on the method to create health catchment area (similar to the official admin boundaries provided by OCHA)
+* Define a proper maintenance system of the database
 
 # User stories
 

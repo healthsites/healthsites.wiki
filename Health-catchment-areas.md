@@ -28,6 +28,7 @@ Health catchment areas geospatial database doesn't exist today or is not properl
 * Clearly define health catchment area and different levels of health catchment area (per main health facility type - i.e: hospital, health centre)
 * Create an inventory of (non-) existing health catchment areas
 * Obtain health facilities masterlists from MoHs
+![Catchment area](https://user-images.githubusercontent.com/63583180/82387330-9d82f580-9a2e-11ea-8399-5de276943ae5.png)
 * Obtain list of villages per catchment areas
 * Collect geolocation of villages and health facilities
 * Define the structure of the geo-data (attributes, pcodes...)

@@ -58,8 +58,8 @@ As a < type of user >, I want < some goal including health facility attributes >
 
 [CartONG - Data collaborative project in DRC](https://cartong.org/news/challenge-localizing-sdgs-data-collaborative-drc)
 
-[?](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2838157/)
+[Identification of Hospital Catchment Areas Using Clustering](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2838157/)
 
 [WHO Polio database] (https://www.who.int/bulletin/volumes/92/3/13-125260/en/) 
 
-[?] (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4512361/) 
+[?](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4512361/) 

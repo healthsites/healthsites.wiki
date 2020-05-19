@@ -4,8 +4,8 @@ Health catchment area : A region served by a health care facility or health plan
 
 (Source: McGraw-Hill Concise Dictionary of Modern Medicine. © 2002 by The McGraw-Hill Companies, Inc.) 
 
-For Ministries of Health and medical organizations such as WHO and MSF, health facility catchment areas are necessary for reliable health surveillance systems which underpin fast and effective responses to outbreaks.  
-Unfortunately, health facility catchment areas spatial datasets are not yet always officially available or simply don't exist.
+For Ministries of Health and medical organizations such as WHO and MSF, health catchment areas are necessary for reliable health surveillance systems which underpin fast and effective responses to outbreaks.  
+Unfortunately, health catchment areas spatial datasets are not yet always officially available or simply don't exist.
 
 MSF, WHO, Healthsites.io, HDX and other humanitarian organizations and academics want to join their effort to contribute to the creation of a centralized operational health facility catchment areas spatial database.
 
@@ -57,3 +57,9 @@ As a < type of user >, I want < some goal including health facility attributes >
 [Geo boundaries](https://www.geoboundaries.org/)
 
 [CartONG - Data collaborative project in DRC](https://cartong.org/news/challenge-localizing-sdgs-data-collaborative-drc)
+
+[?](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2838157/)
+
+[WHO Polio database] (https://www.who.int/bulletin/volumes/92/3/13-125260/en/) 
+
+[?] (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4512361/) 

@@ -45,6 +45,16 @@ As a < type of user >, I want < some goal including health facility attributes >
 1. As a Health Ministry official I want to know the health zoning of a facility so that I can understand what human resources are needed in each zone
 1. As a Health Ministry official I want to know the health zoning of a facility so that I can perform aggregation exercises to the national level
 
+FAQ
+# FAQ:  
+
+Is this work supposed to replace the existing role of the ministries of health in defining their own official health boundaries? 
+
+No, the idea is to work together with authorities and other actors to improve their datasets by offering a new methodology to get more accurate data. 
+
+ 
+
+What about maintenance? What about official buy in? Data ownership? Licensing 
 
 [Logical Framework](https://docs.google.com/document/d/10L5gZTMVAqWby9YhS8NyrXqqpJRep14Mzi8mdvwCRD4/edit?usp=sharing)
 

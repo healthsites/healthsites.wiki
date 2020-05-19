@@ -62,4 +62,4 @@ As a < type of user >, I want < some goal including health facility attributes >
 
 [WHO Polio database] (https://www.who.int/bulletin/volumes/92/3/13-125260/en/) 
 
-[?](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4512361/) 
+[A Novel Method for Defining Health Facility Catchment Areas in a Low Income Country](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4512361/) 

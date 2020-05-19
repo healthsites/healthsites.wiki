@@ -56,4 +56,4 @@ As a < type of user >, I want < some goal including health facility attributes >
 
 [Geo boundaries](https://www.geoboundaries.org/)
 
-[CartONG - Data collaborative project in DRC) https://cartong.org/news/challenge-localizing-sdgs-data-collaborative-drc)
+[CartONG - Data collaborative project in DRC](https://cartong.org/news/challenge-localizing-sdgs-data-collaborative-drc)

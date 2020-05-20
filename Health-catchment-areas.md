@@ -8,7 +8,7 @@ As Ministries of Health and medical organizations, health catchment areas are th
 When not available, operational health catchment areas datasets can  be created following specific methodologies. The generated files will be shared in the Humanitarian Data Exchange (HDX) platform and accessible to all humanitarian actors.
 Whatever the chosen method is, public health facilities master lists, lists of villages per catchment areas
 and geolocation of respective villages and health facilities will be needed.
-Thanks to all contributions we can improve those  data to allow a faster and effective response to outbreaks.
+Thanks to this collaborative and coordinated approach we can improve those  data to allow a faster and effective response to outbreaks.
 
 MSF, WHO, Healthsites.io, HDX and other humanitarian organizations and academics want to join their effort to contribute to the creation of a centralized operational health catchment areas spatial database.
 

@@ -74,7 +74,7 @@ What about maintenance? What about official buy in? Data ownership? Licensing
 
 [Determining health-care facility catchment areas in Uganda using data on malaria-related visits](https://www.who.int/bulletin/volumes/92/3/13-125260/en/) 
 
-[WHO Global health admin boundaries](http://polioboundaries-who.hub.arcgis.com/datasets/6b44e83b8efe45c89e22d2721ec824bb_4)
+[Polio global eradication initiative - health admin boundaries](http://polioboundaries-who.hub.arcgis.com/datasets/6b44e83b8efe45c89e22d2721ec824bb_4)
 
 [A Novel Method for Defining Health Facility Catchment Areas in a Low Income Country](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4512361/) 
 

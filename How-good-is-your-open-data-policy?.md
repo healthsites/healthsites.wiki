@@ -17,13 +17,13 @@ A Human Centered Design approach to design drives the requirements and functiona
 
 Let’s look at some tangible examples, one from chatting with an expectant mother and one from a conversation with a civil servant working for a health ministry:
 
-As a pregnant mom expecting twins I would like to know where the nearest emergency care facility is so that I can  plan for potential complications during childbirth.
+As a pregnant mom expecting twins I would like to know where the nearest **emergency care facility** is so that I can  plan for potential complications during childbirth.
 
-As a ministry of health data administrator, I want to know how long it takes citizens to get to health facilities so that I can optimize access to health care.
+As a ministry of health data administrator, I want to know **how long it takes** citizens to get to health facilities so that I can optimize access to health care.
 
-As a ministry of health data administrator, I want to know the geographic coordinates of health facilities so that I can perform a spatial analysis.
+As a ministry of health data administrator, I want to know the geographic **coordinates of health facilities** so that I can perform a spatial analysis.
 
-As a PATH health data administrator, I want to know where the operational clinics are so that I can plan a vaccination rollout campaign.
+As a PATH health data administrator, I want to know where the **operational clinics** are so that I can plan a vaccination rollout campaign.
 
 
 Collating these stories from users of the platform for different persona’s in the healthcare environment provides us with an understanding  of what problems need to be solved and what data are needed to solve them.
@@ -32,7 +32,7 @@ Collating these stories from users of the platform for different persona’s in 
 
 When we deconstruct user stories, we can understand what kind of information is needed to support the story. Taking our examples above we can see:
 
-Who | What | Why
+**Who | What | Why**
 ------------ | ------------- | -------------
 Expectant mother | Emergency care | plan for potential complications during childbirth
 Ministry of Health data administrator | how long it takes citizens to get to health facilities | optimize access to health care
@@ -41,7 +41,7 @@ PATH health data administrator | know where the operational clinics are | plan a
 
 In 2018 the Healthsites project decided to switch to a data model built almost entirely upon the OpenStreetMap.org (OSM) platform. As well as leveraging the power of the world’s most amazing open data project, this approach also introduces constraints in the design of our platform and how we can mobilise data to meet the needs of our users that emerge through their stories. The constraints are the normative guidelines that the OSM project places on the capture of data for any feature (healthcare or otherwise). For example, it is difficult to introduce new concepts on the platform which is shy of ‘concept proliferation’, and considerable effort needs to be made to understand the existing concepts within the OSM tagging system. So, to meet the needs of people interested in healthcare data, we need to ‘map’ concepts. Taking the ‘what’ column from the above table, we can identify which attributes in the Healthistes schema are the most important to focus on.
 
-No. | Key | Value | Description
+**No. | Key | Value | Description**
 ------------ | ------------- | ------------- | -------------
 1|amenity|clinic, doctors, hospital, dentist, pharmacy|For describing useful and important facilities for visitors and residents
 2|healthcare|doctor, pharmacy, hospital, clinic, dentist, physiotherapist, alternative, laboratory, optometrist, rehabilitation, blood_donation, birthing_center|A key to tag all places that provide healthcare (are part of the healthcare sector) 

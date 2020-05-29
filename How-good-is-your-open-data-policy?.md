@@ -92,7 +92,9 @@ In a three day workshop ‘ Developing a Strategic Agenda around Outbreak and Hu
 * Timely, standardised, shared data
 * Improved focus on 'climate induced humanitarian emergencies'
 
-[A joint way forward in developing tools, methods, training and dissemination with a consortium of global partners](https://www.tephinet.org/workshop-on-%E2%80%9Cdeveloping-a-strategic-agenda-around-outbreak-and-humanitarian-data-collection-and)
+
+
+You can read more about the workshops findings on [A joint way forward in developing tools, methods, training and dissemination with a consortium of global partners](https://www.tephinet.org/workshop-on-%E2%80%9Cdeveloping-a-strategic-agenda-around-outbreak-and-humanitarian-data-collection-and) in our workshop review
 
 The COVID-19 pandemic is generating new user stories. These need to be understood and communicated.
 

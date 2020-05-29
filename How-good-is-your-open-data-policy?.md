@@ -78,3 +78,32 @@ No|Key|Value|Description
 20|electricity|grid, generator, solar, other, none|Used to indicate the source of the power generated
 21|url|url of source data|Specifying a url related to a feature, in this case the wiki page if it is linked to an organised mapping effort, both through surveying and importing
 22|source|source of data|Used to indicate the source of information (i.e. meta data) added to OpenStreetMap
+
+https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project
+
+# Open data policy development
+In this context stakeholders in the health cluster can define open data policies that support these user stories and improve base line health facility data.
+
+In a three day workshop ‘ Developing a Strategic Agenda around Outbreak and Humanitarian Data Collection and Analytics’ held at the Wellcome Trust between 20-22 March 2019 the following recommendations were established:
+
+* Cross functional teams need to be part of the conversation and include field staff
+* Lack of a labour market to retain trained staff is a significant threat to sustainability.
+* Countries require the data infrastructure, human resources and computational capacity to predict and model both climate risks and mitigation strategies.
+* Timely, standardised, shared data
+* Improved focus on 'climate induced humanitarian emergencies'
+
+[A joint way forward in developing tools, methods, training and dissemination with a consortium of global partners](https://www.tephinet.org/workshop-on-%E2%80%9Cdeveloping-a-strategic-agenda-around-outbreak-and-humanitarian-data-collection-and)
+
+The COVID-19 pandemic is generating new user stories. These need to be understood and communicated.
+
+As both TB and COVID-19 share similar clinical presentation (cough, fever, shortness of breath etc.) and are transmitted through respiratory droplets and aerosols, a combined strategy needs to be applied. This would utilise resources effectively while providing both short term and long term benefits. - [Impact of COVID-19 intervention on TB testing in South Africa.](https://www.nicd.ac.za/wp-content/uploads/2020/05/Impact-of-Covid-19-interventions-on-TB-testing-in-South-Africa-10-May-2020.pdf)
+
+## Healthsites invites local practitioners to [make contact](https://healthsites.io/contact/) and help define user stories that drive the development of baseline health facility data where it is needed most.
+
+The Healthsites team
+[https://healthsites.io/](https://healthsites.io/)
+[https://twitter.com/sharehealthdata](https://healthsites.io/)
+
+
+
+

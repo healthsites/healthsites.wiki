@@ -48,7 +48,7 @@ Collating these stories from users of the platform for different persona’s in 
 When we deconstruct user stories, we can understand what kind of information is needed to support the story. Taking our examples above we can see:
 
 Who | What | Why
------------- | -------------
+------------ | ------------- | -------------
 Expectant mother | Emergency care | plan for potential complications during childbirth
 Ministry of Health data administrator | how long it takes citizens to get to health facilities | optimize access to health care
 Ministry of Health data administrator | know the geographic coordinates of health facilities | perform a spatial analysis

@@ -58,10 +58,7 @@ In 2018 the Healthsites project decided to switch to a data model built almost e
 
 No. | Key | Value | Description
 ------------ | ------------- | ------------- | -------------
-1|
-amenity|
-clinic, doctors, hospital, dentist, pharmacy|
-For describing useful and important facilities for visitors and residents
+1|amenity|clinic, doctors, hospital, dentist, pharmacy|For describing useful and important facilities for visitors and residents
 
 
 

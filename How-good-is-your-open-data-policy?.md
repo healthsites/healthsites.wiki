@@ -1,18 +1,3 @@
----
-layout: post
-title: [Human Centered Design to drive the development of baseline health facility data with Healthsites – A Year of Blogs – May 2020]
-postID: [unique-post-id]
-category: [category]
-banner: [url of banner image]
-date: 2020-05-29
-author: [Mark Herringer]
-excerpt: [In this article we concentrate on Human Centered Design and how it will help us to build a platform that meets the needs of the people using it.]
-published: true
-tags: [tag1, tag2]
-permalink: /blog/:year/:month/:day/:title/
-lang: en
----
-
 # Human Centered Design to drive the development of baseline health facility data with Healthsites – A Year of Blogs – May 2020
 
 <figure>

@@ -100,10 +100,8 @@ As both TB and COVID-19 share similar clinical presentation (cough, fever, short
 
 ## Healthsites invites local practitioners to [make contact](https://healthsites.io/contact/) and help define user stories that drive the development of baseline health facility data where it is needed most.
 
-The Healthsites team
-
-[https://healthsites.io/](https://healthsites.io/)
-
+The Healthsites team  
+[https://healthsites.io/](https://healthsites.io/)  
 [https://twitter.com/sharehealthdata](https://healthsites.io/)
 
 

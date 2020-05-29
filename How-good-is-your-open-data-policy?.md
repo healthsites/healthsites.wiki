@@ -87,14 +87,12 @@ In this context stakeholders in the health cluster can define open data policies
 In a three day workshop ‘ Developing a Strategic Agenda around Outbreak and Humanitarian Data Collection and Analytics’ held at the Wellcome Trust between 20-22 March 2019 the following recommendations were established:
 
 * Cross functional teams need to be part of the conversation and include field staff
-* Lack of a labour market to retain trained staff is a significant threat to sustainability.
-* Countries require the data infrastructure, human resources and computational capacity to predict and model both climate risks and mitigation strategies.
+* Lack of a labour market to retain trained staff is a significant threat to sustainability
+* Countries require the data infrastructure, human resources and computational capacity to predict and model both climate risks and mitigation strategies
 * Timely, standardised, shared data
 * Improved focus on 'climate induced humanitarian emergencies'
 
-
-
-You can read more about the workshops findings on [A joint way forward in developing tools, methods, training and dissemination with a consortium of global partners](https://www.tephinet.org/workshop-on-%E2%80%9Cdeveloping-a-strategic-agenda-around-outbreak-and-humanitarian-data-collection-and) in our workshop review
+You can read more about the workshops findings here [A joint way forward in developing tools, methods, training and dissemination with a consortium of global partners](https://www.tephinet.org/workshop-on-%E2%80%9Cdeveloping-a-strategic-agenda-around-outbreak-and-humanitarian-data-collection-and) 
 
 The COVID-19 pandemic is generating new user stories. These need to be understood and communicated.
 

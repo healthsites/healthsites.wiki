@@ -54,5 +54,14 @@ Ministry of Health data administrator | how long it takes citizens to get to hea
 Ministry of Health data administrator | know the geographic coordinates of health facilities | perform a spatial analysis
 PATH health data administrator | know where the operational clinics are | plan a vaccination rollout campaign
 
+In 2018 the Healthsites project decided to switch to a data model built almost entirely upon the OpenStreetMap.org (OSM) platform. As well as leveraging the power of the world’s most amazing open data project, this approach also introduces constraints in the design of our platform and how we can mobilise data to meet the needs of our users that emerge through their stories. The constraints are the normative guidelines that the OSM project places on the capture of data for any feature (healthcare or otherwise). For example, it is difficult to introduce new concepts on the platform which is shy of ‘concept proliferation’, and considerable effort needs to be made to understand the existing concepts within the OSM tagging system. So, to meet the needs of people interested in healthcare data, we need to ‘map’ concepts. Taking the ‘what’ column from the above table, we can identify which attributes in the Healthistes schema are the most important to focus on.
+
+No. | Key | Value | Description
+------------ | ------------- | ------------- | -------------
+1|
+amenity|
+clinic, doctors, hospital, dentist, pharmacy|
+For describing useful and important facilities for visitors and residents
+
 
 

@@ -44,7 +44,7 @@ In 2018 the Healthsites project decided to switch to a data model built almost e
 No. | Key | Value | Description
 ------------ | ------------- | ------------- | -------------
 1|amenity|clinic, doctors, hospital, dentist, pharmacy|For describing useful and important facilities for visitors and residents
-2|healthcare|doctor, pharmacy, hospital, clinic, dentist, physiotherapist, alternative, laboratory, optometrist, rehabilitation, blood_donation, birthing_center|A key to tag all places that provide healthcare (are part of the healthcare sector)
+2|healthcare|doctor, pharmacy, hospital, clinic, dentist, physiotherapist, alternative, laboratory, optometrist, rehabilitation, blood_donation, birthing_center|A key to tag all places that provide healthcare (are part of the healthcare sector) 
 3|healthcare:speciality|biology, blood_check, clinical_pathology, diagnostic_radiology, medical_physics, medical_engineering, radiology|A key to detail the special services provided by a healthcare facility. To be used in conjunction with the 'healthcare=*' tag. For example 'healthcare=laboratory', and 'healthcare:speciality=blood_check'
 4|name|name of health facility|The primary tag used for naming an element
 5|operator|name of operator|The operator tag is used to name a company, corporation, person or any other entity who is directly in charge of the current operation of a map object

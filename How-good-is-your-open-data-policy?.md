@@ -19,15 +19,11 @@ A Human Centered Design approach to design drives the requirements and functiona
 
 Let’s look at some tangible examples, one from chatting with an expectant mother and one from a conversation with a civil servant working for a health ministry:
 
-**As a** pregnant mom expecting twins **I would like to** know where the nearest emergency care facility is **so that I can**  plan for potential complications during childbirth.
-
-**As a** pregnant mom** I would like to** know where the nearest birthing center is **so that I can** plan for the birth of my child.
-
-**As a** ministry of health data administrator, **I want to** know how long it takes citizens to get to health facilities **so that I can** optimize access to health care.
-
-**As a** ministry of health data administrator,** I want to** know the geographic coordinates of health facilities **so that I can** perform a spatial analysis.
-
-**As a** PATH health data administrator, **I want to** know where the operational clinics are **so that I can** plan a vaccination rollout campaign.
+1. **As a** pregnant mom expecting twins **I would like to** know where the nearest emergency care facility is **so that I can**  plan for potential complications during childbirth.
+1. **As a** pregnant mom** I would like to** know where the nearest birthing center is **so that I can** plan for the birth of my child.
+1. **As a** ministry of health data administrator, **I want to** know how long it takes citizens to get to health facilities **so that I can** optimize access to health care.
+1. **As a** ministry of health data administrator,** I want to** know the geographic coordinates of health facilities **so that I can** perform a spatial analysis.
+1. **As a** PATH health data administrator, **I want to** know where the operational clinics are **so that I can** plan a vaccination rollout campaign.
 
 
 Collating these stories from users of the platform for different persona’s in the healthcare environment provides us with an understanding  of what problems need to be solved and what data are needed to solve them.

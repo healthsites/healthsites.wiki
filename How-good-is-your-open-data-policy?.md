@@ -2,7 +2,9 @@
 
 <figure>
 <img src="https://arcmaps.s3.amazonaws.com/share/blog-pictures/missingmaps-blog_20200529_photo1.png">
-<p class="caption">[Lamine Ndiaye](https://twitter.com/lamineyasey/) Mapping health facilities in Saint Louis, Senegal</p>
+<p class="caption">
+[Lamine Ndiaye](https://twitter.com/lamineyasey/)Mapping health facilities in Saint Louis, Senegal
+</p>
 </figure>
 
 Gathering an open, global dataset for healthcare data is something that healthsites.io is passionate about. Deciding how and what to gather for such a global dataset is a challenge. There are many stakeholders and many aspects of a given facility that could be collected. Healthsites is embarking on this with a user centered design approach. Our goal is to build a platform that collates data that is relevant to the questions that healthcare facility users need answered. In this article we concentrate on Human Centered Design and how it will help us to build a platform that meets the needs of the people using it.

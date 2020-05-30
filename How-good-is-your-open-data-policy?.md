@@ -34,8 +34,8 @@ When we deconstruct user stories, we can understand what kind of information is 
 
 **Who | What | Why**
 ------------ | ------------- | -------------
-Expectant mother | Emergency care | plan for potential complications during childbirth
-Expectant mother | know where the nearest birthing center is | plan for the birth of my child
+Pregnant mom | Emergency care | plan for potential complications during childbirth
+Pregnant mom | know where the nearest birthing center is | plan for the birth of my child
 Ministry of Health data administrator | how long it takes citizens to get to health facilities | optimize access to health care
 Ministry of Health data administrator | know the geographic coordinates of health facilities | perform a spatial analysis
 PATH health data administrator | know where the operational clinics are | plan a vaccination rollout campaign

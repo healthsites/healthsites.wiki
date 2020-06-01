@@ -3,7 +3,7 @@
 <figure>
 <img src="https://arcmaps.s3.amazonaws.com/share/blog-pictures/missingmaps-blog_20200529_photo1.png">
 <p class="caption">
-[Lamine Ndiaye](https://twitter.com/lamineyasey/)Mapping health facilities in Saint Louis, Senegal
+[@lamineyasey](https://twitter.com/lamineyasey/)Mapping health facilities in Saint Louis, Senegal
 </p>
 </figure>
 

@@ -77,7 +77,7 @@ As both TB and COVID-19 share similar clinical presentation (cough, fever, short
 
 The Healthsites team  
 [https://healthsites.io/](https://healthsites.io/)  
-[https://twitter.com/sharehealthdata](https://healthsites.io/)
+[@sharehealthdata](https://twitter.com/sharehealthdata)
 
 
 

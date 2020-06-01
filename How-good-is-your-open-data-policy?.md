@@ -15,7 +15,7 @@ We want you to share user stories.
 
 A Human Centered Design approach to design drives the requirements and functionality of a platform based on the direct needs expressed by its users. We can express these needs in simple sentences that share a common structure : 
 
-### As a <..........> I would to <..........> so that I can <..........>
+### As a <..........> I would like to <..........> so that I can <..........>
 
 Let’s look at some tangible examples, one from chatting with an expectant mother and one from a conversation with a civil servant working for a health ministry:
 

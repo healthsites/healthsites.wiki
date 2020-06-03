@@ -4,6 +4,8 @@ Health catchment area : A region served by a health care facility or health plan
 
 (Source: McGraw-Hill Concise Dictionary of Modern Medicine. © 2002 by The McGraw-Hill Companies, Inc.) 
 
+[![video](https://user-images.githubusercontent.com/63583180/83612243-10858380-a57a-11ea-80dc-787a370daf30.jpg)](https://youtu.be/jQZRnLoORs0)
+
 As Ministries of Health and medical organizations, health catchment areas are the minimum baseline health spatial data necessary to monitor health surveillance. 
 When not available, operational health catchment areas datasets can  be created following specific methodologies. The generated files will be shared in the Humanitarian Data Exchange (HDX) platform and accessible to all humanitarian actors.
 Whatever the chosen method is, public health facilities master lists, lists of villages per catchment areas

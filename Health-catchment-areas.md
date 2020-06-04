@@ -19,11 +19,11 @@ To create a system that enables each country to manage it’s health boundary da
 
 # Problem statement
 
-Health catchment areas geospatial database doesn't exist today or is not properly maintained in many areas where medical actors like MSF operates (DRC, CAR, Chad...).
+Health catchment areas geospatial database doesn't exist today or is not properly maintained in many areas where medical actors like MSF operates (DRC, CAR, Chad...). 
 
 
 ## Objectives
-* Establish a workshop structure that explains the method and invites participation
+* Establish a workshop structure that explains the method of sharing and invites participation
 * Identify experts who can lead the workshop and support stakeholders
 * Define the benefit of such a system
 * Publish the finished product to HDX

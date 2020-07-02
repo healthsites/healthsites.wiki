@@ -64,7 +64,7 @@ What about maintenance? What about official buy in? Data ownership? Licensing
 
 # Interested? 
 
-[Join the discussion every Thursday at 2 pm GMT](https://meet.google.com/ptc-kwrs-kfw)
+[Join the discussion every Thursday at 2 pm GMT](https://meet.google.com/ptc-kwrs-kfw) Any issue with the link, just email: raphael.brechard@london.msf.org
 
 # Appendix
 [MSF HDX](https://data.humdata.org/organization/msf)

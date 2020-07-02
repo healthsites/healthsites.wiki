@@ -1,4 +1,6 @@
 
+[Join the discussion every Thursday at 1 pm GMT](https://meet.google.com/ptc-kwrs-kfw)
+
 [Healthsites API](https://github.com/healthsites/healthsites/wiki/API)
 
 [Healthsites OpenStreetmap Wiki page](https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project)

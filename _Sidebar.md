@@ -1,5 +1,5 @@
 
-[Join the discussion every Thursday at 1 pm GMT](https://meet.google.com/ptc-kwrs-kfw)
+[Join the discussion every Thursday at 2 pm GMT](https://meet.google.com/ptc-kwrs-kfw)
 
 [Healthsites API](https://github.com/healthsites/healthsites/wiki/API)
 

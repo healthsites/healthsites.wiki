@@ -62,6 +62,9 @@ What about maintenance? What about official buy in? Data ownership? Licensing
 
 [Logical Framework](https://docs.google.com/document/d/10L5gZTMVAqWby9YhS8NyrXqqpJRep14Mzi8mdvwCRD4/edit?usp=sharing)
 
+# Interested? 
+
+[Join the discussion every Thursday at 2 pm GMT](https://meet.google.com/ptc-kwrs-kfw)
 
 # Appendix
 [MSF HDX](https://data.humdata.org/organization/msf)

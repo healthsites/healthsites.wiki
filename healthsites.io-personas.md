@@ -47,6 +47,24 @@ Feedback from validation agent regarding proposed update
 ## User stories
 https://github.com/healthsites/healthsites/labels/trusted%20user
 
+
+
+# Epidemiologist 
+
+Quote - Quote - 'I use baseline health facility data to plan vaccination campaigns'
+
+![validation-agent1](https://cloud.githubusercontent.com/assets/38838/16729135/7b699c24-4762-11e6-8530-67dd02b908b0.jpg)
+
+## Needs
+Accurate healthsite data so that campaign can be calculated
+
+## Serve by
+* Make it easy to update valideated baseline data before generating a campaign  
+* Enabling Open data integration through ODbL with others stakeholders.
+
+## User stories
+https://github.com/healthsites/healthsites/labels/validation%20agent
+
 # Health data Administrator 
 
 Quote - Quote - 'I manage the Master facility list and have contact with trusted users in the health cluster

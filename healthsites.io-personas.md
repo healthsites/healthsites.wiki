@@ -14,7 +14,7 @@ To be able to take advantage of opportunties to earn money from digital transact
 * Presenting the monitisation opportunities through a mobile app
 
 ## User stories
-https://github.com/healthsites/healthsites/labels/trusted%20user
+https://github.com/healthsites/healthsites/labels/Epidemiologist
 
 # Validation agent
 

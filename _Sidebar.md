@@ -4,7 +4,7 @@
 
 [Healthsites roadmap](https://github.com/konektaz/healthsites/wiki/Healthsites-roadmap)
 
-[Senegal--Emergency-health-data-campaign](https://github.com/healthsites/healthsites/wiki/Senegal--Emergency-health-data-campaign)
+[Senegal Emergency health data campaign](https://github.com/healthsites/healthsites/wiki/Senegal--Emergency-health-data-campaign)
 
 [Health-catchment-areas](https://github.com/healthsites/healthsites/wiki/Health-catchment-areas)
 

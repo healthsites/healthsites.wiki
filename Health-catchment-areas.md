@@ -28,6 +28,7 @@ Health catchment areas geospatial database doesn't exist today or is not properl
 * Define the benefit of such a system
 * Publish the finished product to HDX
 * Establish the naming convention
+* Define a [Logical framework approach](https://docs.google.com/document/d/10L5gZTMVAqWby9YhS8NyrXqqpJRep14Mzi8mdvwCRD4/edit?usp=sharing)
 
 # Steps
 * Clearly define health catchment area and different levels of health catchment area (per main health facility type - i.e: hospital, health centre)

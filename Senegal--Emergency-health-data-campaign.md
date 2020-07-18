@@ -12,6 +12,7 @@ Accurate emergency health facility data
 
 * [Access to emergency hospital care provided by the public sector in sub-Saharan Africa in 2015: a geocoded inventory and spatial analysis](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(17)30488-6/fulltext)
 
+* [A rapid and reproducible picture of open access health facility data in Africa to support the COVID-19 response [version 1; peer review: awaiting peer review]](https://wellcomeopenresearch.org/articles/5-157/v1)
 
 ## User stories
 
@@ -26,25 +27,29 @@ As an epidemiologist I want to know the number of hospital beds at a health faci
 As an epidemiologist I want to identify the presence of a COVID19-TEST-Facility in my facility so that people can find me and do the test. (this tag is not yet available in OSM)
 
 
-Attributes
+### Attributes
 https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project#Complete
 
-Priority attributes
+### Priority attributes
 
-Operational status
-Amenity type
-Electricity
-Hospital beds 
-Number of doctors
-Number of nurses
-Isolation room
-ICU beds 
-Ventilators
-
+1. Operational status
+1. Amenity type
+1. Electricity
+1. Hospital beds 
+1. Number of doctors
+1. Number of nurses
+1. Isolation room
+1. ICU beds 
+1. Ventilators
+1. .. 
 
 allergology, biology, blood_check, clinical_pathology, diagnostic_radiology, medical_physics, medical_engineering, radiology
 
-Persona
+## Persona
 
 Epidemiologist
+
+
+
+
 https://www.hotosm.org/updates/rapid-response-microgrants-covid-19/

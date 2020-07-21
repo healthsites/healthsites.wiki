@@ -55,24 +55,22 @@ staff_count:doctors | * | Indicates the number of Doctors at a hospital
 staff_count:nurses | * | Indicates the number of Nurses at a hospital
 Electricity type | grid, generator, solar, other, none | Used to indicate the source of the power generated
 
-ICU beds 
-Ventilators
-Hospital beds 
-Number of Doctors 
-Number of Nurses
-Operating theatre 
-Emergency care facility
-Triage facility
-Paediatric surgery
-Neonatal unit 
-
-
+* ICU beds 
+* Ventilators
+* Hospital beds 
+* Number of Doctors 
+* Number of Nurses
+* Operating theatre 
+* Emergency care facility
+* > Triage facility
+* Paediatric surgery
+* Neonatal unit 
 * Imaging equipment
-* Ultrasound
-* X-ray
-* MRI/CT-scans
+* > Ultrasound
+* > X-ray
+* > MRI/CT-scans
 * Electricity type
-> * Diagnostics available
+* Diagnostics available
 * Microscopy
 * Parasitology determination 
 * Basic blood slide reads (WBC/RBC counts)

@@ -48,9 +48,9 @@ https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project#Complete
 
 **Key | Value	 | Description
 ------------ | ------------- | -------------
-Electricity type | grid, generator, solar, other, none | Used to indicate the source of the power generated
+Electricity type= | grid, generator, solar, other, none | Used to indicate the source of the power generated
 healthcare:speciality= | anaesthetics, cardiac_surgery, diagnostic_radiology, emergency, infectious_diseases, intensive, paediatric_surgery, surgery, tropical, vaccination   | Emergency Health data attributes
-Beds | <number of beds> | Indicates the number of beds in a hotel or hospital
+Beds= | *<number of beds> | Indicates the number of beds in a hotel or hospital
 
 
 allergology, biology, blood_check, clinical_pathology, diagnostic_radiology, medical_physics, medical_engineering, radiology

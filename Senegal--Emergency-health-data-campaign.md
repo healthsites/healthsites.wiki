@@ -28,22 +28,29 @@ Example: As a < type of user >, I want < some goal including health facility att
 
 
 ### Attributes
+
 https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project#Complete
 
-### Priority attributes
+* ICU unit - healthcare:speciality=intensive
+* Ventilators - healthcare:speciality=ventilators
+* Hospital beds - beds:*
+* Number of Doctors 
+* Number of Nurses
+* Operating theatre - healthcare:speciality=surgery
+* Emergency care facility - healthcare:speciality=emergency
+* Paediatric surgery - healthcare:speciality=paediatric_surgery
+* Neonatal unit - healthcare:speciality=Neonatal unit 
+* Imaging equipment - healthcare:speciality=diagnostic_radiology 
+* Diagnostics available - healthcare:speciality=diagnostic_radiology, MRI, Ultrasound, X-ray, MRI/CT-scans, Microscopy, Basic haematology analyses, Serology (ELISA), Molecular detection
+* Electricity type - electricity=grid, generator, solar, other, none
 
-1. ICU unit 
-1. Ventilators
-1. Hospital beds 
-1. Number of Doctors 
-1. Number of Nurses
-1. Operating theatre 
-1. Emergency care facility
-1. Paediatric surgery
-1. Neonatal unit 
-1. Imaging equipment
-1. Diagnostics available
-1. Electricity type
+
+
+**Key | Value	 | Description
+------------ | ------------- | -------------
+Electricity type | grid, generator, solar, other, none | Used to indicate the source of the power generated
+healthcare:speciality= | anaesthetics, cardiac_surgery, diagnostic_radiology, emergency, infectious_diseases, intensive, paediatric_surgery, surgery, tropical, vaccination   | Emergency Health data attributes
+Beds | <number of beds> | Indicates the number of beds in a hotel or hospital
 
 
 allergology, biology, blood_check, clinical_pathology, diagnostic_radiology, medical_physics, medical_engineering, radiology

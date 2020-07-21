@@ -71,16 +71,16 @@ Electricity type | grid, generator, solar, other, none | Used to indicate the so
 * > MRI/CT-scans
 * Electricity type
 * Diagnostics available
-* Microscopy
-* Parasitology determination 
-* Basic blood slide reads (WBC/RBC counts)
-* Basic haematology analyses
-* Haemoglobin measurements
-* CRP Measurement
-* Serology (ELISA)
-* Molecular detection
-* Basic PCR
-* Quantitative PCR
+* > Microscopy
+> > * Parasitology determination 
+> > * Basic blood slide reads (WBC/RBC counts)
+> * Basic haematology analyses
+> > * Haemoglobin measurements
+> > * CRP Measurement
+> * Serology (ELISA)
+> * Molecular detection
+> > * Basic PCR
+> > * Quantitative PCR
 
 
 

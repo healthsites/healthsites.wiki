@@ -31,32 +31,27 @@ Example: As a < type of user >, I want < some goal including health facility att
 
 https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project#Complete
 
-* ICU unit - healthcare:speciality=intensive
-* Ventilators - healthcare:speciality=ventilators
-* Hospital beds - beds:*
-* Number of Doctors 
-* Number of Nurses
-* Operating theatre - healthcare:speciality=surgery
-* Emergency care facility - healthcare:speciality=emergency
-* Paediatric surgery - healthcare:speciality=paediatric_surgery
-* Neonatal unit - healthcare:speciality=Neonatal unit 
-* Imaging equipment - healthcare:speciality=diagnostic_radiology 
-* Diagnostics available - healthcare:speciality=diagnostic_radiology, MRI, Ultrasound, X-ray, MRI/CT-scans, Microscopy, Basic haematology analyses, Serology (ELISA), Molecular detection
-* Electricity type - electricity=grid, generator, solar, other, none
+ICU unit - healthcare:speciality=intensive
+Ventilators - healthcare:speciality=ventilators
+Hospital beds - beds:*
+Number of Doctors - staff_count:doctors:*
+Number of Nurses - staff_count:nurses:*
+Operating theatre - healthcare:speciality=surgery
+Emergency care facility - healthcare:speciality=emergency
+Paediatric surgery - healthcare:speciality=paediatric_surgery
+Neonatal unit - healthcare:speciality=Neonatal unit 
+Imaging equipment - healthcare:speciality=diagnostic_radiology 
+Diagnostics available - healthcare:speciality=diagnostic_radiology, MRI, Ultrasound, X-ray, MRI/CT-scans, Microscopy, Basic haematology analyses, Serology (ELISA), Molecular detection
+Electricity type - electricity=grid, generator, solar, other, none
 
 
 
 **Key | Value	 | Description
 ------------ | ------------- | -------------
-Electricity type= | grid, generator, solar, other, none | Used to indicate the source of the power generated
-healthcare:speciality= | allergology, anaesthetics, blood_check, cardiac_surgery, clinical_pathology, diagnostic_radiology, emergency, infectious_diseases, intensive, medical_physics, medical_engineering, paediatric_surgery, radiology, surgery, tropical, vaccination   | Emergency Health data attributes
-Beds= | *<number of beds> | Indicates the number of beds in a hotel or hospital
-
- 
-
-
-
-
+Electricity type | grid, generator, solar, other, none | Used to indicate the source of the power generated
+healthcare:speciality= | anaesthetics, cardiac_surgery, diagnostic_radiology, emergency, emergency_medicine,  infectious_diseases, intensive, obstetrics:antenatal, obstetrics:caesarean_section, obstetrics:postnatal, paediatrics paediatric_surgery, surgery, tropical, tropical_medicine, vaccination   | Emergency Health data attributes
+Beds | *<number of beds> | Indicates the number of beds in a hotel or hospital
+staff_count:doctors | *<number of beds> | Indicates the number of beds in a hotel or hospital
 
 
 

@@ -32,16 +32,19 @@ https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project#Complete
 
 ### Priority attributes
 
-1. Operational status
-1. Amenity type
-1. Electricity
-1. Hospital beds 
-1. Number of doctors
-1. Number of nurses
-1. Isolation room
 1. ICU beds 
 1. Ventilators
-1. .. 
+1. Hospital beds 
+1. Number of Doctors 
+1. Number of Nurses
+1. Operating theatre 
+1. Emergency care facility
+1. Paediatric surgery
+1. Neonatal unit 
+1. Imaging equipment
+1. Diagnostics available
+1. Electricity type
+
 
 allergology, biology, blood_check, clinical_pathology, diagnostic_radiology, medical_physics, medical_engineering, radiology
 

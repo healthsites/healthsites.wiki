@@ -27,7 +27,7 @@ Example: As a < type of user >, I want < some goal including health facility att
 1. As an epidemiologist I want to identify the presence of a COVID19-TEST-Facility in my facility so that people can find me and do the test. (this tag is not yet available in OSM)
 
 
-### Attributes
+### Emergency health attributes
 
 https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project#Complete
 
@@ -49,11 +49,11 @@ https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project#Complete
 **Key | Value	 | Description
 ------------ | ------------- | -------------
 Electricity type= | grid, generator, solar, other, none | Used to indicate the source of the power generated
-healthcare:speciality= | anaesthetics, cardiac_surgery, diagnostic_radiology, emergency, infectious_diseases, intensive, paediatric_surgery, surgery, tropical, vaccination   | Emergency Health data attributes
+healthcare:speciality= | allergology, anaesthetics, blood_check, cardiac_surgery, clinical_pathology, diagnostic_radiology, emergency, infectious_diseases, intensive, medical_physics, medical_engineering, paediatric_surgery, radiology, surgery, tropical, vaccination   | Emergency Health data attributes
 Beds= | *<number of beds> | Indicates the number of beds in a hotel or hospital
 
+ 
 
-allergology, biology, blood_check, clinical_pathology, diagnostic_radiology, medical_physics, medical_engineering, radiology
 
 
 

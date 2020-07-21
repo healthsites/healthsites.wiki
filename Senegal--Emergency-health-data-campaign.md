@@ -51,7 +51,8 @@ https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project#Complete
 Electricity type | grid, generator, solar, other, none | Used to indicate the source of the power generated
 healthcare:speciality= | anaesthetics, cardiac_surgery, diagnostic_radiology, emergency, emergency_medicine,  infectious_diseases, intensive, obstetrics:antenatal, obstetrics:caesarean_section, obstetrics:postnatal, paediatrics paediatric_surgery, surgery, tropical, tropical_medicine, vaccination   | Emergency Health data attributes
 Beds | *<number of beds> | Indicates the number of beds in a hotel or hospital
-staff_count:doctors | *<number of beds> | Indicates the number of beds in a hotel or hospital
+staff_count:doctors | *<number of doctors> | Indicates the number of doctors in a hospital
+staff_count:nurses | *<number of nurses> | Indicates the number of nurses in a hospital
 
 
 

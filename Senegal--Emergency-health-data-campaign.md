@@ -55,6 +55,8 @@ staff_count:doctors | * | Indicates the number of Doctors at a hospital
 staff_count:nurses | * | Indicates the number of Nurses at a hospital
 Electricity type | grid, generator, solar, other, none | Used to indicate the source of the power generated
 
+### Emergency health attributes (DRAFT)
+
 * ICU beds 
 * Ventilators
 * Hospital beds 

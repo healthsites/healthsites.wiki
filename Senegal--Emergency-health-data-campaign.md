@@ -31,18 +31,18 @@ Example: As a < type of user >, I want < some goal including health facility att
 
 https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project#Complete
 
-ICU unit - healthcare:speciality=intensive
-Ventilators - healthcare:speciality=ventilators
-Hospital beds - beds:*
-Number of Doctors - staff_count:doctors:*
-Number of Nurses - staff_count:nurses:*
-Operating theatre - healthcare:speciality=surgery
-Emergency care facility - healthcare:speciality=emergency
-Paediatric surgery - healthcare:speciality=paediatric_surgery
-Neonatal unit - healthcare:speciality=Neonatal unit 
-Imaging equipment - healthcare:speciality=diagnostic_radiology 
-Diagnostics available - healthcare:speciality=diagnostic_radiology, MRI, Ultrasound, X-ray, MRI/CT-scans, Microscopy, Basic haematology analyses, Serology (ELISA), Molecular detection
-Electricity type - electricity=grid, generator, solar, other, none
+* ICU unit - healthcare:speciality=intensive
+* Ventilators - healthcare:speciality=ventilators
+* Hospital beds - beds:*
+* Number of Doctors - staff_count:doctors:*
+* Number of Nurses - staff_count:nurses:*
+* Operating theatre - healthcare:speciality=surgery
+* Emergency care facility - healthcare:speciality=emergency
+* Paediatric surgery - healthcare:speciality=paediatric_surgery
+* Neonatal unit - healthcare:speciality=Neonatal unit 
+* Imaging equipment - healthcare:speciality=diagnostic_radiology 
+* Diagnostics available - healthcare:speciality=diagnostic_radiology, MRI, Ultrasound, X-ray, MRI/CT-scans, Microscopy, Basic haematology analyses, Serology (ELISA), Molecular detection
+* Electricity type - electricity=grid, generator, solar, other, none
 
 
 

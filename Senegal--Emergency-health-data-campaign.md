@@ -32,7 +32,7 @@ https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project#Complete
 
 ### Priority attributes
 
-1. ICU beds 
+1. ICU unit 
 1. Ventilators
 1. Hospital beds 
 1. Number of Doctors 

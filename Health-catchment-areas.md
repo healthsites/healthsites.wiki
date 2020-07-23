@@ -42,8 +42,7 @@ Health catchment areas geospatial database doesn't exist today or is not properl
 * Establish a clear validation process on the method to create health catchment area (similar to the official admin boundaries provided by OCHA)
 * Define a proper maintenance system of the database
 
-Presentation on testing different GIS technical solutions (given by CartONG - 04/06/2020)
-![Link](https://docs.google.com/presentation/d/1-9KvAfjzE2I_3xV0ARMw6Q3F2VVES1J0KjYyCsmW7rU/edit?usp=sharing)
+[Presentation](https://docs.google.com/presentation/d/1-9KvAfjzE2I_3xV0ARMw6Q3F2VVES1J0KjYyCsmW7rU/edit?usp=sharing) on testing the proposed methodology
 
 # User stories
 

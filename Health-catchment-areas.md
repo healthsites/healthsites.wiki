@@ -40,9 +40,10 @@ Health catchment areas geospatial database doesn't exist today or is not properl
 * Define the structure of the geo-data (attributes, pcodes...)
 * Create a clear methodology to create geospatial health catchment areas using those data uploaded to OSM
 * Establish a clear validation process on the method to create health catchment area (similar to the official admin boundaries provided by OCHA)
+[Presentation](https://docs.google.com/presentation/d/1-9KvAfjzE2I_3xV0ARMw6Q3F2VVES1J0KjYyCsmW7rU/edit?usp=sharing) on the technical GIS tests conducted in order to validate the methodology proposed
 * Define a proper maintenance system of the database
 
-[Presentation](https://docs.google.com/presentation/d/1-9KvAfjzE2I_3xV0ARMw6Q3F2VVES1J0KjYyCsmW7rU/edit?usp=sharing) on testing the proposed methodology
+
 
 # User stories
 

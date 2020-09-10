@@ -8,7 +8,7 @@ With no in-person visits to facilities, mappers will contact doctors at each fac
 
 Accurate emergency health facility data
 
-**Definition of the scope, service provision capacities, laboratory capacities, and optimal catchment populations for emergency hospital care should be a priority.** - [Access to emergency hospital care provided by the public sector in sub-Saharan Africa in 2015: a geocoded inventory and spatial analysis](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(17)30488-6/fulltext)
+**'Definition of the scope, service provision capacities, laboratory capacities, and optimal catchment populations for emergency hospital care should be a priority.'** - [Access to emergency hospital care provided by the public sector in sub-Saharan Africa in 2015: a geocoded inventory and spatial analysis](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(17)30488-6/fulltext)
 
 * [A rapid and reproducible picture of open access health facility data in Africa to support the COVID-19 response [version 1; peer review: awaiting peer review]](https://wellcomeopenresearch.org/articles/5-157/v1)
 

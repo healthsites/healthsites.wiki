@@ -91,7 +91,8 @@ Electricity type | grid, generator, solar, other, none | Used to indicate the so
 
 Epidemiologist
 
-
+## Project site
+https://healthsites.github.io/senegal-emergency-health-data/
 
 
 https://www.hotosm.org/updates/rapid-response-microgrants-covid-19/

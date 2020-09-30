@@ -17,7 +17,7 @@ To partner with us and help develop this roadmap please get in [contact](https:/
 
 'As a trusted user I want to publish updates to Healthsites so that I can help to validate the data.'
 
-The Location Validation Index combines the user status, attribute completion and temporal nature of each update into an LVI score for the health facility.
+The [Location Validation Index](https://drive.google.com/file/d/1BWbSXIiM7fm81rW-NmJJ3LuooGdoeIM8/view?usp=sharing) combines the user status, attribute completion and temporal nature of each update into an LVI score for the health facility.
 
 ![ohsome1](https://user-images.githubusercontent.com/38838/80184208-74776c80-860a-11ea-83fa-a6ba0d9931ce.png)
 

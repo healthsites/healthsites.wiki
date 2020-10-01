@@ -88,3 +88,7 @@ What about maintenance? What about official buy in? Data ownership? Licensing
 [A Novel Method for Defining Health Facility Catchment Areas in a Low Income Country](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4512361/) 
 
 [Determining health-care facility catchment areas in Uganda using data on malaria-related visits](https://www.researchgate.net/publication/261374899_Determining_health-care_facility_catchment_areas_in_Uganda_using_data_on_malaria-related_visits)
+
+[Global maps of travel time to healthcare facilities](https://www.nature.com/articles/s41591-020-1059-1)
+
+[Health Spatial Data Infrastructure](https://www.ogc.org/projects/initiatives/healthsdi)

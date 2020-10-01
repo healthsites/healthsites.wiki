@@ -92,3 +92,5 @@ What about maintenance? What about official buy in? Data ownership? Licensing
 [Global maps of travel time to healthcare facilities](https://www.nature.com/articles/s41591-020-1059-1)
 
 [Health Spatial Data Infrastructure](https://www.ogc.org/projects/initiatives/healthsdi)
+
+A list of [Data Types](https://drive.google.com/file/d/17-JkuyxhUyUfNOUxKhcF73COuTJUUs4h/view?usp=sharing) used in [Health Facilities in sub-Saharan Africa](https://data.humdata.org/dataset/health-facilities-in-sub-saharan-africa)

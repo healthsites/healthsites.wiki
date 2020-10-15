@@ -52,6 +52,7 @@ As a < type of user >, I want < some goal including health facility attributes >
 1. As a Health Ministry official I want to know the health zoning of a facility so that I can prevent stockouts
 1. As a Health Ministry official I want to know the health zoning of a facility so that I can understand what human resources are needed in each zone
 1. As a Health Ministry official I want to know the health zoning of a facility so that I can perform aggregation exercises to the national level
+1. As a data analyst I want to know the health zoning of a facility so that I can perform spatial analysis
 
 # FAQ:  
 

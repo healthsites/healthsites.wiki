@@ -55,6 +55,7 @@ As a < type of user >, I want < some goal including health facility attributes >
 1. As a data analyst I want to know the health zoning of a facility so that I can perform spatial analysis
 1. As a district referral coordinator, I want to know the health zoning of all facilities in the district so that I can facilitate transport,  communication and feedback of referrals between these facilities
 1. As a district health director, I want to understand the health zoning of my district so that I can ensure adequate communication and collaboration between health facilities. 
+1. As a health facility administrator I want to load the local villages that come to our clinic so that I can help update health catchment areas
 # FAQ:  
 
 Is this work supposed to replace the existing role of the ministries of health in defining their own official health boundaries? 

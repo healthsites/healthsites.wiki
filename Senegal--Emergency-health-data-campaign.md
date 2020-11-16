@@ -28,10 +28,10 @@ Example: As a < type of user >, I want < some goal including health facility att
 
 ### Maternity care
 
-1. As a pregnant mom I would like to know if a facility has a well staffed operating theatre should I need a C-section. 
-1. As a mother with a newborn baby that has health issues I would like to know if a facility has Paediatric surgery so that I can look after my baby.
-1. As a mother with a newborn baby that has health issues I would like to know if a facility has NICU or neonatal unit or  Providers skilled in emergency obstetric and newborn care (EmONC) so that I can look after my baby. 
-1. As a pregnant mom preparing for birth I would like to visit a facility with an ultrasound to see how my baby is sitting
+1. As a pregnant mom I would like to know if a facility has a well staffed **operating theatre** should I need a C-section. 
+1. As a mother with a newborn baby that has health issues I would like to know if a facility has **Paediatric surgery** so that I can give my baby the best care possible.
+1. As a mother with a newborn baby that has health issues I would like to know if a facility has** NICU or neonatal unit or  Providers skilled in emergency obstetric and newborn care (EmONC)** so that I can give my baby the best care possible. 
+1. As a pregnant mom preparing for birth I would like to visit a facility with an **ultrasound** so that I can give my baby the best care possible.
 
 ### Road accidents and other emergencies
 

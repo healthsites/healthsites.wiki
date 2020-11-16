@@ -12,6 +12,14 @@ Accurate emergency health facility data
 
 * [A rapid and reproducible picture of open access health facility data in Africa to support the COVID-19 response [version 1; peer review: awaiting peer review]](https://wellcomeopenresearch.org/articles/5-157/v1)
 
+## Open development
+Healthsites interprets Open development in a number of ways.
+
+* We invite stakeholders in the health cluster to share baseline health facility under an open data license.
+* We invite specialists to share user stories, participatory video that communicate emergency health needs in parts of the world where service is poor.
+* We invite National statistics offices to work with us in the open to share baseline data.
+
+
 ## User stories
 
 Example: As a < type of user >, I want < some goal including health facility attributes > so that < some reason >.

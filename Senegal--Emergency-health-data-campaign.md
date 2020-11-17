@@ -24,7 +24,7 @@ Healthsites interprets Open development in a number of ways.
 
 Example: As a < type of user >, I want < some goal including health facility attributes > so that < some reason >.
 
-### epidemiologist
+### Epidemiologist
 
 1. As an epidemiologist I want to know where the **diagnostic services** are so that I can perform **clinical_pathology and sample analysis**.
 1. As an epidemiologist I want to know which facilities have **isolation rooms** so that I can **reduce transmission of a disease**

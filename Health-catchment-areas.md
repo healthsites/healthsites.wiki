@@ -69,7 +69,8 @@ What about maintenance? What about official buy in? Data ownership? Licensing
 
 #GeONG 2020
 
-![GeONG 2020]()
+![2020 GeOnG_Poster_final](https://user-images.githubusercontent.com/45817889/99680186-af446480-2a74-11eb-8c51-abdf3e4fd32b.png)](url)
+[HCA - GeONG - 2nd Nov. 2020.pdf](https://github.com/healthsites/healthsites/files/5567408/HCA.-.GeONG.-.2nd.Nov.2020.pdf)
 
 # Interested? 
 

@@ -67,6 +67,10 @@ What about maintenance? What about official buy in? Data ownership? Licensing
 
 [Logical Framework](https://docs.google.com/document/d/10L5gZTMVAqWby9YhS8NyrXqqpJRep14Mzi8mdvwCRD4/edit?usp=sharing)
 
+#GeONG 2020
+
+![GeONG 2020](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.cartong.org%2Fgeong%2F2020&psig=AOvVaw0X48J5Ee9loh_b28rAQW6C&ust=1605882844395000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCODq8u3pju0CFQAAAAAdAAAAABAD)
+
 # Interested? 
 
 [Join the discussion every **first and third Thursday** of the month at 3pm to 4pm GMT](https://meet.google.com/ptc-kwrs-kfw) Any issue with the link, just email: raphael.brechard@london.msf.org

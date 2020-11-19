@@ -69,7 +69,7 @@ What about maintenance? What about official buy in? Data ownership? Licensing
 
 #GeONG 2020
 
-![GeONG 2020](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.cartong.org%2Fgeong%2F2020&psig=AOvVaw0X48J5Ee9loh_b28rAQW6C&ust=1605882844395000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCODq8u3pju0CFQAAAAAdAAAAABAD)
+![GeONG 2020]()
 
 # Interested? 
 

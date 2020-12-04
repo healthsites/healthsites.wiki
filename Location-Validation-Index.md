@@ -13,6 +13,8 @@ https://github.com/healthsites/healthsites/issues/894
 * Due to the nature of validations, most will be executed as a asynchronous tasks, which will as a result create more validation tasks that require user feedback, for example: a Locality similarity validator might detect two similar Localities so a user needs to manually mark one of the similar Localities as duplicate
 * LVI calculation will be based on all collected history of changes, validator results, user reputations, ...
 
+#[Data trustworthiness and user reputation as
+indicators of VGI quality](https://drive.google.com/file/d/1WHnT7kgts02Jrpqe5x_zt2ISnxQauN45/view?usp=sharing)
 
 # MissingMaps validation page
 

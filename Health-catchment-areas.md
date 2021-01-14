@@ -30,6 +30,12 @@ Health catchment areas geospatial database doesn't exist today or is not properl
 * Establish the naming convention
 * Define a [Logical framework approach](https://docs.google.com/document/d/10L5gZTMVAqWby9YhS8NyrXqqpJRep14Mzi8mdvwCRD4/edit?usp=sharing)
 
+# Terms
+
+* Health boundaries- (an official static data point)
+* Health zones - (an official static data point)
+* Health catchment area -(a  dynamic data point used for vaccination dependant on a variety of consideratins)
+
 # Steps
 * Clearly define health catchment area and different levels of health catchment area (per main health facility type - i.e: hospital, health centre)
 * Create an inventory of (non-) existing health catchment areas

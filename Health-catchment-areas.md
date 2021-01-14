@@ -32,8 +32,8 @@ Health catchment areas geospatial database doesn't exist today or is not properl
 
 # Terms
 
-* Health boundaries- (an official static data point)
-* Health zones - (an official static data point)
+* Health boundaries - A tag for health divisions limits and relations (an official static data point)
+* Health zones - A tag for health divisions limits and relations (an official static data point)
 * Health catchment area -(a  dynamic data point used for vaccination dependant on a variety of consideratins)
 
 # Steps

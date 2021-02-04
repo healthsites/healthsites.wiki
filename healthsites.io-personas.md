@@ -4,7 +4,8 @@
 
 Quote - 'As a pregnant mom I would like to know if a facility has a well staffed operating theatre should I need a C-section.'
 
-![Pregnant mom](https://user-images.githubusercontent.com/38838/47016740-d96a2080-d150-11e8-9546-1fad4e587db8.jpg)
+![Pregnant mom](https://user-images.githubusercontent.com/38838/106868618-45307880-66cf-11eb-8af8-680da2200f43.png)
+)
 
 ## Needs
 To be able to make plans to attend the well-staffed with an operating theatre should she need an C-section.'

@@ -1,5 +1,5 @@
 To partner with us and help develop this roadmap please get in [contact](https://healthsites.io/contact/).
-[@sharehealthdata](https://twitter.com/sharehealthdata) / [chat space](healthsites.slack.com)
+[@sharehealthdata](https://twitter.com/sharehealthdata) / [chat space](https://healthsites.slack.com)
 
 ## Location validation Index
 

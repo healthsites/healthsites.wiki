@@ -1,16 +1,6 @@
 To partner with us and help develop this roadmap please get in [contact](https://healthsites.io/contact/).
 [@sharehealthdata](https://twitter.com/sharehealthdata) / [chat space](https://gitter.im/healthsites/healthsites)
 
-## OpenStreetmap Master Facility List integration (FHIR support)
-
-'As a Ministry data administrator I want to connect to the Healthsites API so that I can use baseline health facility data from OpenStreetmap to help maintain my master facility list.'
-
-'As a healthsite data administrator I want to integrate with a national https://www.dhis2.org/ instance so that I can publish accurate healthsite data'
-
-![Healthsites OpenHIE integration-FHIR](https://user-images.githubusercontent.com/38838/80184739-6f66ed00-860b-11ea-87b1-070298382d90.png)
-
-[Product backlog](https://github.com/healthsites/healthsites/labels/DHIS2)
-
 ## Location validation Index
 
 ![healthsites-location-validation-process-2](https://cloud.githubusercontent.com/assets/38838/17620836/045ea91a-6087-11e6-8ec6-e471a041cb19.png)
@@ -22,6 +12,22 @@ The [Location Validation Index](https://drive.google.com/file/d/1BWbSXIiM7fm81rW
 ![ohsome1](https://user-images.githubusercontent.com/38838/80184208-74776c80-860a-11ea-83fa-a6ba0d9931ce.png)
 
 We plan to use a reputation system where each Healthsite is awarded points that speak to the credibility of the data at that site. Points are awarded based on interactions with the site, and lost when no interactions occur. For example if 100 people validate a site as being correct over a year, we will score the data highly. If nobody validates a site over a time period, it may lose credibility points. Validators will be pluggable and we invite software developers to create new validators.
+
+## OpenStreetmap Master Facility List integration (FHIR support)
+
+'As a Ministry data administrator I want to connect to the Healthsites API so that I can use baseline health facility data from OpenStreetmap to help maintain my master facility list.'
+
+'As a healthsite data administrator I want to integrate with a national https://www.dhis2.org/ instance so that I can publish accurate healthsite data'
+
+![Healthsites OpenHIE integration-FHIR](https://user-images.githubusercontent.com/38838/80184739-6f66ed00-860b-11ea-87b1-070298382d90.png)
+
+[Product backlog](https://github.com/healthsites/healthsites/labels/DHIS2)
+
+## Maproulette integration
+
+https://github.com/healthsites/healthsites/issues/1461
+
+
 
 ### OpenStreetMap History Data Analytics Platform (ohsome)
 http://k1z.blog.uni-heidelberg.de/2020/04/17/osm-completeness-of-health-facilities-in-sub-sahara-africa/

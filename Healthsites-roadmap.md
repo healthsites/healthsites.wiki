@@ -11,6 +11,15 @@ The [Location Validation Index](https://drive.google.com/file/d/1BWbSXIiM7fm81rW
 
 We plan to use a reputation system where each Healthsite is awarded points that speak to the credibility of the data at that site. Points are awarded based on interactions with the site, and lost when no interactions occur. For example if 100 people validate a site as being correct over a year, we will score the data highly. If nobody validates a site over a time period, it may lose credibility points. Validators will be pluggable and we invite software developers to create new validators.
 
+
+### OpenStreetMap History Data Analytics Platform (ohsome)
+
+![ohsome1](https://user-images.githubusercontent.com/38838/80184208-74776c80-860a-11ea-83fa-a6ba0d9931ce.png)
+http://k1z.blog.uni-heidelberg.de/2020/04/17/osm-completeness-of-health-facilities-in-sub-sahara-africa/
+
+[Product backlog](https://github.com/healthsites/healthsites/labels/data-validation)
+
+
 ## OpenStreetmap Master Facility List integration (FHIR support)
 
 'As a Ministry data administrator I want to connect to the Healthsites API so that I can use baseline health facility data from OpenStreetmap to help maintain my master facility list.'
@@ -26,13 +35,6 @@ We plan to use a reputation system where each Healthsite is awarded points that 
 https://github.com/healthsites/healthsites/issues/1461
 
 
-
-### OpenStreetMap History Data Analytics Platform (ohsome)
-
-![ohsome1](https://user-images.githubusercontent.com/38838/80184208-74776c80-860a-11ea-83fa-a6ba0d9931ce.png)
-http://k1z.blog.uni-heidelberg.de/2020/04/17/osm-completeness-of-health-facilities-in-sub-sahara-africa/
-
-[Product backlog](https://github.com/healthsites/healthsites/labels/data-validation)
 
 ## Openrouteservice
 

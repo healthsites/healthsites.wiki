@@ -111,4 +111,6 @@ What about maintenance? What about official buy in? Data ownership? Licensing
 
 [Open data registry Place overview](https://index.okfn.org/place/)
 
+[Open Health Information Exchange](https://ohie.org/)
+
 A list of [Data Types](https://drive.google.com/file/d/17-JkuyxhUyUfNOUxKhcF73COuTJUUs4h/view?usp=sharing) used in [Health Facilities in sub-Saharan Africa](https://data.humdata.org/dataset/health-facilities-in-sub-saharan-africa)

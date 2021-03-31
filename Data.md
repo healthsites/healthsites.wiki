@@ -1,7 +1,9 @@
 
 # Licenses
 
-* Data: [Open Database License ODbL 1.0](https://wiki.osmfoundation.org/wiki/Licence)
+## Data 
+
+[Open Database License ODbL 1.0](https://wiki.osmfoundation.org/wiki/Licence)
 
 
 ﻿## ODC Open Database License (ODbL)
@@ -545,7 +547,9 @@ jurisdiction includes additional rights not granted under this License,
 these additional rights are granted in this License in order to meet the
 terms of this License.
 
-* Code: [Free BSD License](https://www.freebsd.org/copyright/freebsd-license.html)
+## Code
+
+[Free BSD License](https://www.freebsd.org/copyright/freebsd-license.html)
 
 Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
 

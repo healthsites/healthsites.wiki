@@ -1,7 +1,8 @@
 
 # Licenses
 
-* Data: Open Database License
+* Data: [Open Database License ODbL 1.0](https://wiki.osmfoundation.org/wiki/Licence)
+
 
 ﻿## ODC Open Database License (ODbL)
 

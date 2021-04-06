@@ -3,10 +3,13 @@ To partner with us and help develop this roadmap please get in [contact](https:/
 
 ## Location validation Index
 
+'As a trusted user I want to publish updates to Healthsites so that I can help to validate the data.'
+
+'As a healthsites.io user I would like to get an accurate representation of data quality so that I can understand the capacity of a health facility.'
+
 ![healthsites-location-validation-process-2](https://cloud.githubusercontent.com/assets/38838/17620836/045ea91a-6087-11e6-8ec6-e471a041cb19.png)
 
-'As a trusted user I want to publish updates to Healthsites so that I can help to validate the data.'
-'As a healthsites.io user I would like to get an accurate representation of data quality so that I can understand the capacity of a health facility.'
+
 
 The [Location Validation Index](https://drive.google.com/file/d/1BWbSXIiM7fm81rW-NmJJ3LuooGdoeIM8/view?usp=sharing) combines the user status, attribute completion and temporal nature of each update into an LVI score for the health facility.
 

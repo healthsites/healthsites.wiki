@@ -30,7 +30,6 @@ https://github.com/healthsites/healthsites/issues/1347
 https://github.com/healthsites/healthsites/issues/1461
 
 
-
 ## Openrouteservice
 
 Deploy the service in support of SDG 3.8
@@ -52,13 +51,6 @@ http://k1z.blog.uni-heidelberg.de/2020/04/17/osm-completeness-of-health-faciliti
 
 [Product backlog](https://github.com/healthsites/healthsites/labels/data-validation)
 
-
-## Health facility catchment areas
-
-For Ministries of Health and medical organizations such as WHO and MSF, health boundaries are necessary for reliable surveillance systems which underpin fast and effective responses to outbreaks. 
-
-https://github.com/healthsites/healthsites/wiki/Health-catchment-areas
-
 ## API 
 
 We will further develop the API to make the data more accessible and useful 
@@ -68,7 +60,7 @@ https://github.com/healthsites/healthsites/wiki/API
 
 ## Current backlog prioritisation
 
-https://github.com/healthsites/healthsites/projects/8
+https://github.com/healthsites/healthsites/projects/12
 
 
 

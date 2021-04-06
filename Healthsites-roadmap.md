@@ -11,13 +11,8 @@ The [Location Validation Index](https://drive.google.com/file/d/1BWbSXIiM7fm81rW
 
 We plan to use a reputation system where each Healthsite is awarded points that speak to the credibility of the data at that site. Points are awarded based on interactions with the site, and lost when no interactions occur. For example if 100 people validate a site as being correct over a year, we will score the data highly. If nobody validates a site over a time period, it may lose credibility points. Validators will be pluggable and we invite software developers to create new validators.
 
-
-### OpenStreetMap History Data Analytics Platform (ohsome)
-
-![ohsome1](https://user-images.githubusercontent.com/38838/80184208-74776c80-860a-11ea-83fa-a6ba0d9931ce.png)
-http://k1z.blog.uni-heidelberg.de/2020/04/17/osm-completeness-of-health-facilities-in-sub-sahara-africa/
-
-[Product backlog](https://github.com/healthsites/healthsites/labels/data-validation)
+## Healthsites.io collection on mobile with Observe
+https://github.com/healthsites/healthsites/issues/1347
 
 
 ## OpenStreetmap Master Facility List integration (FHIR support)
@@ -48,6 +43,14 @@ The Isochrones Service calculates a polygon representing the area that is reacha
 The Directions Service determines travel routes and navigation information according to diverse criteria
 
 ![ors-snowflakes-1](https://user-images.githubusercontent.com/38838/80199395-8b758900-8621-11ea-823a-304346f1937f.jpg)
+
+
+## OpenStreetMap History Data Analytics Platform (ohsome)
+
+![ohsome1](https://user-images.githubusercontent.com/38838/80184208-74776c80-860a-11ea-83fa-a6ba0d9931ce.png)
+http://k1z.blog.uni-heidelberg.de/2020/04/17/osm-completeness-of-health-facilities-in-sub-sahara-africa/
+
+[Product backlog](https://github.com/healthsites/healthsites/labels/data-validation)
 
 
 ## Health facility catchment areas

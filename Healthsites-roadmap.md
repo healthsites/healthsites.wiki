@@ -6,6 +6,7 @@ To partner with us and help develop this roadmap please get in [contact](https:/
 ![healthsites-location-validation-process-2](https://cloud.githubusercontent.com/assets/38838/17620836/045ea91a-6087-11e6-8ec6-e471a041cb19.png)
 
 'As a trusted user I want to publish updates to Healthsites so that I can help to validate the data.'
+'As a healthsites.io user I would like to get an accurate representation of data quality so that I can understand the capacity of a health facility.'
 
 The [Location Validation Index](https://drive.google.com/file/d/1BWbSXIiM7fm81rW-NmJJ3LuooGdoeIM8/view?usp=sharing) combines the user status, attribute completion and temporal nature of each update into an LVI score for the health facility.
 
@@ -27,21 +28,9 @@ https://github.com/healthsites/healthsites/issues/1347
 
 ## Maproulette integration
 
+'As a MapRoulette user, In order to accurately update health site information, I would like to be able to choose Healthsites.io as my editor when using maproulette'
+
 https://github.com/healthsites/healthsites/issues/1461
-
-
-## Openrouteservice
-
-Deploy the service in support of SDG 3.8
-
-The Isochrones Service calculates a polygon representing the area that is reachable within a certain time distance based on a street network around a given location.
-
-![ors-isochrones-1](https://user-images.githubusercontent.com/38838/80199386-8a445c00-8621-11ea-93e9-deb60326d981.jpeg)
-
-
-The Directions Service determines travel routes and navigation information according to diverse criteria
-
-![ors-snowflakes-1](https://user-images.githubusercontent.com/38838/80199395-8b758900-8621-11ea-823a-304346f1937f.jpg)
 
 
 ## OpenStreetMap History Data Analytics Platform (ohsome)
@@ -57,11 +46,24 @@ We will further develop the API to make the data more accessible and useful
 
 https://github.com/healthsites/healthsites/wiki/API
 
+## Openrouteservice
 
-## Current backlog prioritisation
+Deploy the service in support of SDG 3.8
+
+The Isochrones Service calculates a polygon representing the area that is reachable within a certain time distance based on a street network around a given location.
+
+![ors-isochrones-1](https://user-images.githubusercontent.com/38838/80199386-8a445c00-8621-11ea-93e9-deb60326d981.jpeg)
+
+
+The Directions Service determines travel routes and navigation information according to diverse criteria
+
+![ors-snowflakes-1](https://user-images.githubusercontent.com/38838/80199395-8b758900-8621-11ea-823a-304346f1937f.jpg)
+
+
+## Current backlog prioritization
 
 https://github.com/healthsites/healthsites/projects/12
 
 
 
-[Healthsites chat](https://gitter.im/healthsites/healthsites)
+[Healthsites slack](healthsites.slack.com)

@@ -36,12 +36,19 @@ Example: As a < type of user >, I want < some goal including health facility att
 1. As an epidemiologist I want to know the **number of hospital beds** at a health facility so that I can **assess the capacity to manage a disease outbreak event**
 1. As an epidemiologist I want to identify the presence of a COVID19-TEST-Facility in my facility so that people can find me and do the test. (this tag is not yet available in OSM)
 
+![healthsites-senegal-bed-data](https://user-images.githubusercontent.com/38838/117428948-d4476980-af26-11eb-9e2d-0497c723f434.png)
+![healthsites-senegal-ICU-data](https://user-images.githubusercontent.com/38838/117428953-d5789680-af26-11eb-8dfb-88b0ac8ee3fe.png)
+![healthsites-senegal-operating-theatre-data](https://user-images.githubusercontent.com/38838/117428957-d5789680-af26-11eb-8aaa-b5101fe7ec0c.png)
+
 ### Maternity care
 
 1. As a pregnant mom I would like to know if a facility has a well staffed **operating theatre** should I need a C-section. 
 1. As a mother with a newborn baby that has health issues I would like to know if a facility has **Paediatric surgery** so that I can give my baby the best care possible.
 1. As a mother with a newborn baby that has health issues I would like to know if a facility has** NICU or neonatal unit or  Providers skilled in emergency obstetric and newborn care (EmONC)** so that I can give my baby the best care possible. 
 1. As a pregnant mom preparing for birth I would like to visit a facility with an **ultrasound** so that I can give my baby the best care possible.
+
+![healthsites-senegal-travel-time](https://user-images.githubusercontent.com/38838/117428959-d5789680-af26-11eb-890b-342437c52342.png)
+![healthsites-senegal-ultrasound-data](https://user-images.githubusercontent.com/38838/117428962-d6112d00-af26-11eb-95b0-222835f8c3a3.png)
 
 ### Road accidents and other emergencies
 

@@ -1,3 +1,5 @@
+https://www.hotosm.org/updates/mapping-of-emergency-health-data-in-senegal/
+
 OpenStreetMap Senegal and Healthsites.io will be mapping 197 hospitals in Senegal...and maybe more. We will update the data on the emergency health services available at these facilities. 
 
 The work will compare the open data saved to OpenStreetMap with the datasets developed by the WHO KEMRI-Wellcome Research Program in 2018.  This will enable in-country analysis of the healthcare facilities available to support the COVID-19 outbreak. 

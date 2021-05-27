@@ -80,7 +80,7 @@ What about maintenance? What about official buy in? Data ownership? Licensing
 
 # Interested? 
 
-[Join the discussion every **first and third Thursday** of the month at 3pm to 4pm GMT](https://meet.google.com/ptc-kwrs-kfw) Any issue with the link, just email: mark@healthsites.io
+[Join the discussion every **first and third Thursday** of the month at 3pm to 4pm GMT](https://meet.google.com/ptc-kwrs-kfw) Any issue with the link, just [contact us](https://healthsites.io/contact/)
 
 # Appendix
 [MSF HDX](https://data.humdata.org/organization/msf)

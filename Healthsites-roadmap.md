@@ -25,6 +25,8 @@ https://github.com/healthsites/healthsites/issues/1347
 
 'As a Ministry data administrator I want to connect to the Healthsites API so that I can use baseline health facility data from OpenStreetmap to help maintain my master facility list.'
 
+'As a Ministry data administrator I want to connect to the Healthsites API so that I can share updates from the Ministries Master facility list with OpenStreetmap.'
+
 'As a healthsite data administrator I want to integrate with a national https://www.dhis2.org/ instance so that I can publish accurate healthsite data'
 
 ![Healthsites OpenHIE integration-FHIR](https://user-images.githubusercontent.com/38838/80184739-6f66ed00-860b-11ea-87b1-070298382d90.png)

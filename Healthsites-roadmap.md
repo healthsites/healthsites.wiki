@@ -1,6 +1,18 @@
 To partner with us and help develop this roadmap please get in [contact](https://healthsites.io/contact/).
 [@sharehealthdata](https://twitter.com/sharehealthdata) / [chat space](https://healthsites.slack.com)
 
+Healthsites.io is a https://digitalpublicgoods.net/
+
+## Objectives
+
+The five year objectives of the Digital Public Goods Alliance are:
+
+* Digital public goods with high-potential for addressing critical development needs in low- and middle-income countries are discoverable, sustainably managed, and accessible for government institutions and other relevant implementing organisations.
+* UN-institutions, multilateral development banks and other public and private institutions that are of high relevance for implementation of digital technologies in low- and middle-income countries have the knowledge, capacity and incentives to effectively promote and support adoption of DPGs that address critical development needs.
+* Government institutions in low- and middle-income countries have the information, motivation, and capacity to effectively implement DPGs that address critical development needs, including to plan, deploy, maintain and evolve their digital public infrastructures.
+* Low- and middle-income countries have vibrant commercial ecosystems in place to create, maintain, implement and incubate DPGs locally
+
+
 ## Location validation Index
 
 'As a trusted user I want to publish updates to Healthsites so that I can help to validate the data.'

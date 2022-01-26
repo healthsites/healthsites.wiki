@@ -31,6 +31,11 @@ We plan to use a reputation system where each Healthsite is awarded points that 
 
 Healthsites is building a baseline of health facility data with OpenStreetMap. The campaign support application will enable users to drive the development of the data through emergency health user stories that they care about. Users will be able to join campaigns that will focus on user stories that they care about and improve the supporting  data attributes in OpenStreetMap.
 
+## Healthsites.io collection on mobile with Observe
+
+'As a mobile data surveyor I would like to use the Observe application to collect and save healthsites data to OSM so that I can help improve baseline health facility data in OSM.'
+
+https://github.com/healthsites/healthsites/issues/1347
 
 ## OpenStreetmap Master Facility List integration (FHIR support)
 
@@ -44,19 +49,6 @@ Healthsites is building a baseline of health facility data with OpenStreetMap. T
 
 [Product backlog](https://github.com/healthsites/healthsites/labels/DHIS2)
 
-## Maproulette integration
-
-'As a MapRoulette user, In order to accurately update health site information, I would like to be able to choose Healthsites.io as my editor when using maproulette'
-
-https://github.com/healthsites/healthsites/issues/1461
-
-
-## OpenStreetMap History Data Analytics Platform (ohsome)
-
-![ohsome1](https://user-images.githubusercontent.com/38838/80184208-74776c80-860a-11ea-83fa-a6ba0d9931ce.png)
-http://k1z.blog.uni-heidelberg.de/2020/04/17/osm-completeness-of-health-facilities-in-sub-sahara-africa/
-
-[Product backlog](https://github.com/healthsites/healthsites/labels/data-validation)
 
 ## API 
 
@@ -77,11 +69,6 @@ The Directions Service determines travel routes and navigation information accor
 
 ![ors-snowflakes-1](https://user-images.githubusercontent.com/38838/80199395-8b758900-8621-11ea-823a-304346f1937f.jpg)
 
-## Healthsites.io collection on mobile with Observe
-
-'As a mobile data surveyor I would like to use the Observe application to collect and save healthsites data to OSM so that I can help improve baseline health facility data in OSM.'
-
-https://github.com/healthsites/healthsites/issues/1347
 
 ## Current backlog prioritization
 

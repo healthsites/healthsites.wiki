@@ -1,7 +1,7 @@
 To partner with us and help develop this roadmap please get in [contact](https://healthsites.io/contact/).
 [@sharehealthdata](https://twitter.com/sharehealthdata) / [chat space](https://healthsites.slack.com)
 
-Healthsites.io is a https://digitalpublicgoods.net/
+Healthsites.io is a member of the Digital Public Goods Alliance https://digitalpublicgoods.net/ and a [Digital Square funded Global Good](https://digitalsquare.org/global-goods-guidebook).
 
 ## Objectives
 

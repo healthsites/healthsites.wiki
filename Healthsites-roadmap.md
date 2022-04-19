@@ -31,9 +31,9 @@ We plan to use a reputation system where each Healthsite is awarded points that 
 
 Healthsites is building a baseline of health facility data with OpenStreetMap. The campaign support application will enable users to drive the development of the data through emergency health user stories that they care about. Users will be able to join campaigns that will focus on user stories that they care about and improve the supporting  data attributes in OpenStreetMap.
 
-## Healthsites.io collection on mobile with Observe
+## Healthsites.io mobile data collection
 
-'As a mobile data surveyor I would like to use the Observe application to collect and save healthsites data to OSM so that I can help improve baseline health facility data in OSM.'
+'As a mobile data surveyor I would like to use an application on my phone to collect and save healthsites data to OSM so that I can help improve baseline health facility data in OSM.'
 
 https://github.com/healthsites/healthsites/issues/1347
 
@@ -56,24 +56,8 @@ We will further develop the API to make the data more accessible and useful
 
 https://github.com/healthsites/healthsites/wiki/API
 
-## Openrouteservice
-
-Deploy the service in support of SDG 3.8
-
-The Isochrones Service calculates a polygon representing the area that is reachable within a certain time distance based on a street network around a given location.
-
-![ors-isochrones-1](https://user-images.githubusercontent.com/38838/80199386-8a445c00-8621-11ea-93e9-deb60326d981.jpeg)
-
-
-The Directions Service determines travel routes and navigation information according to diverse criteria
-
-![ors-snowflakes-1](https://user-images.githubusercontent.com/38838/80199395-8b758900-8621-11ea-823a-304346f1937f.jpg)
-
-
 ## Current backlog prioritization
 
 https://github.com/healthsites/healthsites/projects/12
-
-
 
 [Healthsites slack](healthsites.slack.com)

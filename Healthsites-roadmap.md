@@ -15,7 +15,7 @@ The five year objectives of the Digital Public Goods Alliance are:
 
 ## Location Validation Index LVI
 
-The LVI presents the data quality for a health facility
+The LVI presents the data quality for a health facility.
 
 'As a trusted user I want to publish updates to Healthsites so that I can help to validate the data.'
 

@@ -41,6 +41,8 @@ https://github.com/healthsites/healthsites/issues/1347
 
 ## OpenStreetmap Master Facility List integration (FHIR support)
 
+Support for Master Facility List maintenance.
+
 'As a Ministry data administrator I want to connect to the Healthsites API so that I can use baseline health facility data from OpenStreetmap to help maintain my master facility list.'
 
 'As a Ministry data administrator I want to connect to the Healthsites API so that I can share updates from the Ministries Master facility list with OpenStreetmap.'

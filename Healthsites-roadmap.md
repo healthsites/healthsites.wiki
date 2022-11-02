@@ -12,6 +12,14 @@ The five year objectives of the Digital Public Goods Alliance are:
 * Government institutions in low- and middle-income countries have the information, motivation, and capacity to effectively implement DPGs that address critical development needs, including to plan, deploy, maintain and evolve their digital public infrastructures.
 * Low- and middle-income countries have vibrant commercial ecosystems in place to create, maintain, implement and incubate DPGs locally
 
+## Open data policy development
+
+### Vision statement
+
+The global ecosystem for health site data is heavily siloed and lacking in openness. This means that when international funders need to respond to health crises, or when they are trying to improve the healthcare sector in normal times, expensive workarounds are needed to understand physical health infrastructure in a country.
+
+The creation of an open data policy for baseline health site data, for ministries of health to govern the publication of data, could make healthcare initiatives in LMICs more impactful for local populaces, and less expensive for international funders. The initial policy can be drafted, contextualised and tested in Senegal with the Healthsites team active there, and then genericised as appropriate for global scalability.
+
 
 ## Location Validation Index LVI
 

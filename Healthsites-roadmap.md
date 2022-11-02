@@ -27,6 +27,8 @@ The global ecosystem for health site data is heavily siloed and lacking in openn
 
 The creation of an open data policy for baseline health site data, for ministries of health to govern the publication of data, could make healthcare initiatives in LMICs more impactful for local populaces, and less expensive for international funders. The initial policy can be drafted, contextualised and tested in Senegal with the Healthsites team active there, and then genericised as appropriate for global scalability.
 
+[Concept note](https://docs.google.com/document/d/1dMDFtBo6rWPPaODhy3jfq-DlXYhrAQXx3Lv8qfA6xAg/edit?usp=sharing)
+
 
 ## Location Validation Index LVI
 

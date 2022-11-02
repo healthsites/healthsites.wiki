@@ -3,6 +3,13 @@ To partner with us and help develop this roadmap please get in [contact](https:/
 
 Healthsites.io is a member of the Digital Public Goods Alliance https://digitalpublicgoods.net/ and a [Digital Square funded Global Good](https://digitalsquare.org/global-goods-guidebook).
 
+## Current backlog prioritization
+
+https://github.com/healthsites/healthsites/projects/13
+
+# Strategy
+Drive the development of health facility data in OpenStreetMap through emergency health [user stories](https://github.com/healthsites/emergency-health-data/wiki).
+
 ## Objectives
 
 The five year objectives of the Digital Public Goods Alliance are:
@@ -68,8 +75,4 @@ We will further develop the API to make the data more accessible and useful
 
 https://github.com/healthsites/healthsites/wiki/API
 
-## Current backlog prioritization
 
-https://github.com/healthsites/healthsites/projects/12
-
-[Healthsites slack](healthsites.slack.com)

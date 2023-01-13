@@ -1,3 +1,5 @@
+![healthsites-context-diagram-osm](https://user-images.githubusercontent.com/38838/54016446-45423980-4183-11e9-82d6-9c38f0deb7a9.png)
+
 To partner with us and help develop this roadmap please get in [contact](https://healthsites.io/contact/).
 [@sharehealthdata](https://twitter.com/sharehealthdata) / [chat space](https://healthsites.slack.com)
 

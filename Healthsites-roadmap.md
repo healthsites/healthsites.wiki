@@ -21,6 +21,12 @@ The five year objectives of the Digital Public Goods Alliance are:
 * Government institutions in low- and middle-income countries have the information, motivation, and capacity to effectively implement DPGs that address critical development needs, including to plan, deploy, maintain and evolve their digital public infrastructures.
 * Low- and middle-income countries have vibrant commercial ecosystems in place to create, maintain, implement and incubate DPGs locally
 
+## Campaign support
+
+Healthsites is building a baseline of health facility data with OpenStreetMap. The campaign support application will enable users to drive the development of the data through emergency health user stories that they care about. Users will be able to join campaigns that will focus on user stories that they care about and improve the supporting  data attributes in OpenStreetMap.
+
+[Healthsites Emergency Health Campaign](https://docs.google.com/presentation/d/1M8AnhXBlOhCFYPdCso23D0F4XOhvmNQdDmZxkkshiZk/edit?usp=sharing)
+
 ## Open data policy development
 
 ### Vision statement
@@ -48,9 +54,7 @@ The [Location Validation Index](https://drive.google.com/file/d/1BWbSXIiM7fm81rW
 We plan to use a reputation system where each Healthsite is awarded points that speak to the credibility of the data at that site. Points are awarded based on interactions with the site, and lost when no interactions occur. For example if 100 people validate a site as being correct over a year, we will score the data highly. If nobody validates a site over a time period, it may lose credibility points. Validators will be pluggable and we invite software developers to create new validators.
 
 
-## Campaign support
 
-Healthsites is building a baseline of health facility data with OpenStreetMap. The campaign support application will enable users to drive the development of the data through emergency health user stories that they care about. Users will be able to join campaigns that will focus on user stories that they care about and improve the supporting  data attributes in OpenStreetMap.
 
 ## Healthsites.io mobile data collection
 

@@ -83,4 +83,6 @@ We will further develop the API to make the data more accessible and useful
 
 https://github.com/healthsites/healthsites/wiki/API
 
+## Humanitarian Data Exchange
 
+We publish to https://data.humdata.org/organization/healthsites

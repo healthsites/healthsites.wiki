@@ -62,7 +62,7 @@ We plan to use a reputation system where each Healthsite is awarded points that 
 
 https://github.com/healthsites/healthsites/issues/1347
 
-## OpenStreetmap Master Facility List integration (FHIR support)
+## Healthsites - Master Facility List integration (FHIR support)
 
 Support for Master Facility List maintenance.
 

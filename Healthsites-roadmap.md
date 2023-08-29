@@ -24,7 +24,7 @@ Drive the development of health facility data in OpenStreetMap through emergency
 
 ## Campaign support
 
-Healthsites is building a baseline of health facility data with OpenStreetMap. The campaign support application will enable users to drive the development of the data through emergency health user stories that they care about. Users will be able to join campaigns that will focus on user stories that they care about and improve the supporting  data attributes in OpenStreetMap.
+Healthsites is building a baseline of health facility data with OpenStreetMap. 
 
 [Healthsites Emergency Health Campaign](https://docs.google.com/presentation/d/1M8AnhXBlOhCFYPdCso23D0F4XOhvmNQdDmZxkkshiZk/edit?usp=sharing)
 

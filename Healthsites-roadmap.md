@@ -12,14 +12,15 @@ https://github.com/healthsites/healthsites/projects/13
 # Strategy
 Drive the development of health facility data in OpenStreetMap through emergency health [user stories](https://github.com/healthsites/emergency-health-data/wiki).
 
-## Objectives
+# Goal - Accurate and open baseline health facility data that lives in OpenStreetMap
 
-The five year objectives of the Digital Public Goods Alliance are:
+## Key activities:
 
-* Digital public goods with high-potential for addressing critical development needs in low- and middle-income countries are discoverable, sustainably managed, and accessible for government institutions and other relevant implementing organisations.
-* UN-institutions, multilateral development banks and other public and private institutions that are of high relevance for implementation of digital technologies in low- and middle-income countries have the knowledge, capacity and incentives to effectively promote and support adoption of DPGs that address critical development needs.
-* Government institutions in low- and middle-income countries have the information, motivation, and capacity to effectively implement DPGs that address critical development needs, including to plan, deploy, maintain and evolve their digital public infrastructures.
-* Low- and middle-income countries have vibrant commercial ecosystems in place to create, maintain, implement and incubate DPGs locally
+* Run Human Centered Design campaigns to drive the development of the data
+* Support stakeholders in the health cluster to share health facility data to OpenStreetMap
+* Support collaboration between national health agencies and OpenStreetMap chapters
+* Connect multiple data streams to build higher quality data
+
 
 ## Campaign support
 

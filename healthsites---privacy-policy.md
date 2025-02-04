@@ -1,7 +1,6 @@
 # Privacy policy
 
-OPEN HEALTHSITE CONSULTING LTD, trading as healthsites.io, is a Limited Liability Company. It is incorporated in England & Wales with company number 06155449. VAT Registration № GB 918945382. Registered office address: The Long Lodge 265-269 Kingston Road, Wimbledon, London, SW19 3NW,
-United Kingdom
+OPEN HEALTHSITE CONSULTING, trading as healthsites.io, is a Sole proprietorship. It is registered in the Netherlands with company number 90806891.
 
 healthsites.io collect no more data about you than most other websites. This policy describes our approach to your personal data. 
 

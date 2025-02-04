@@ -1,6 +1,6 @@
 # Privacy policy
 
-OPEN HEALTHSITE CONSULTING, trading as healthsites.io, is a Sole proprietorship. It is registered in the Netherlands with company number 90806891.
+OPEN HEALTHSITE CONSULTING is a sole proprietorship overseeing the management of the healthsites.io Digital Public Good. Registered in the Netherlands under company number 90806891, it is dedicated to ensuring the accessibility and accuracy of global health facility data.
 
 healthsites.io collect no more data about you than most other websites. This policy describes our approach to your personal data. 
 

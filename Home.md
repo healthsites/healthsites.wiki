@@ -34,7 +34,7 @@ Currently we are working towards the development of the following functionality:
 
 # Overview
 
-For an overview please see our [concept note](https://drive.google.com/file/d/0B5CAbAqCEH-VZGR2ak15RjdOYUE/view?usp=sharing)
+For an overview please see our [concept note](https://drive.google.com/file/d/18AzxcCjem7uShs49rTCfVt9WJQkF-Sn6/view?usp=sharing)
 
 # In scope development
 

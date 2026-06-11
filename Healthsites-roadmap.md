@@ -24,9 +24,12 @@ Drive the development of health facility data in OpenStreetMap through emergency
 
 ## Campaign support
 
-Healthsites is building a baseline of health facility data with OpenStreetMap. 
+Healthsites is building a baseline of health facility data with OpenStreetMap.
 
-[Healthsites Emergency Health Campaign](https://docs.google.com/presentation/d/1M8AnhXBlOhCFYPdCso23D0F4XOhvmNQdDmZxkkshiZk/edit?usp=sharing)
+<img width="1111" height="410" alt="healthsites-campaign-process-flow" src="https://github.com/user-attachments/assets/2cc2f735-6c89-4c24-9aba-e9b8f545c0b6" />
+ 
+
+[Healthsites Emergency Health Campaign](https://github.com/healthsites/emergency-health-data/wiki/Emergency-health-mapping-campaign)
 
 ## Open data policy development
 

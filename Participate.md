@@ -2,11 +2,11 @@
 
 # Join the chat group
 
-https://gitter.im/healthsites/healthsites
+https://discord.gg/VYa9pFjz
 
-# Follow us on twitter
+# Follow us on Bluesky
 
-https://twitter.com/sharehealthdata
+https://bsky.app/profile/sharehealthdata.bsky.social
 
 # Use the #sharehealthdata hashtag
 

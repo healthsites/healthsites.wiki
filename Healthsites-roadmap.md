@@ -69,8 +69,6 @@ We publish to https://data.humdata.org/organization/healthsites
 
 healthsites.io is building a baseline of health facility data with OpenStreetMap through structured mapping campaigns.
 
-![healthsites-campaign-process-flow](https://private-user-images.githubusercontent.com/38838/606252818-2cc2f735-6c89-4c24-9aba-e9b8f545c0b6.png)
-
 Every campaign, whether led by a Ministry of Health, a UN agency, or a local OSM community, runs through a single entry point:
 
 **Start or join a campaign: https://campaigns.healthsites.io/**

@@ -50,33 +50,6 @@ https://github.com/healthsites/healthsites/wiki/API
 
 The [healthsites.io Common Geo-Registry (CGR)](https://github.com/healthsites/healthsites.io-CGR/wiki/healthsites.io-Common-Geo%E2%80%90Registry) closes the identifier gap between the open OSM-based facility commons and national geo-registries. It gives every healthsites.io facility a resolvable, persistent UUID, and a governed two-way bridge to DHIS2, FHIR, and the Global Open Facility Registry, without writing Ministry of Health data directly into OSM. All inbound changes route through a human validation queue, preserving the ODbL open data licence.
 
-## Location Validation Index (LVI) — **Planned**
-
-The LVI is a computable, per-facility data quality score. It is not yet operational; the roadmap below sets out the design intent.
-
-'As a trusted user I want to publish updates to healthsites.io so that I can help validate the data.'
-
-'As a healthsites.io user I would like to get an accurate representation of data quality so that I can understand the capacity of a health facility.'
-
-![healthsites-location-validation-process-2](https://cloud.githubusercontent.com/assets/38838/17620836/045ea91a-6087-11e6-8ec6-e471a041cb19.png)
-
-The [Location Validation Index](https://drive.google.com/file/d/1BWbSXIiM7fm81rW-NmJJ3LuooGdoeIM8/view?usp=sharing) combines user status, attribute completeness, and the recency of each update into a single LVI score for a health facility.
-
-The design is a reputation system in which each healthsite earns points that reflect the credibility of its data. Points are awarded for validating interactions and decay when a site goes unvalidated over time. For example, a site validated by 100 people over a year would score highly; a site with no validation activity in that period would lose credibility points. Validators will be pluggable, and we invite software developers to build new validators.
-
-## healthsites.io — Master Facility List integration (FHIR support) — **In development**
-
-Support for Master Facility List maintenance.
-
-'As a Ministry data administrator I want to connect to the healthsites.io API so that I can use baseline health facility data from OpenStreetMap to help maintain my master facility list.'
-
-'As a Ministry data administrator I want to connect to the healthsites.io API so that I can share updates from the Ministry's master facility list with OpenStreetMap.'
-
-'As a healthsite data administrator I want to integrate with a national [DHIS2](https://www.dhis2.org/) instance so that I can publish accurate healthsite data.'
-
-![Healthsites OpenHIE integration-FHIR](https://user-images.githubusercontent.com/38838/80184739-6f66ed00-860b-11ea-87b1-070298382d90.png)
-
-[Product backlog](https://github.com/healthsites/healthsites/labels/DHIS2)
 
 ## healthsites.io mobile data collection — **Planned**
 

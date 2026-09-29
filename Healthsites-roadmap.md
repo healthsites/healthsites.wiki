@@ -1,97 +1,163 @@
 ![healthsites-context-diagram-osm](https://user-images.githubusercontent.com/38838/54016446-45423980-4183-11e9-82d6-9c38f0deb7a9.png)
 
-To partner with us and help develop this roadmap, please get in [contact](https://healthsites.io/contact/). [@sharehealthdata](https://twitter.com/sharehealthdata) / [chat space](https://healthsites.slack.com)
+healthsites.io builds accurate, open and sustainably maintained health facility data in OpenStreetMap. It is a member of the [Digital Public Goods Alliance](https://digitalpublicgoods.net/) and recognised as a UN Digital Public Good.
 
-healthsites.io is a member of the [Digital Public Goods Alliance](https://digitalpublicgoods.net/) and is recognised as a UN Digital Public Good.
-
-**How to read this page:** items are marked **Live** (in production today), **In development** (funded and underway), or **Planned** (roadmap intent, not yet built). We keep this distinction explicit so partners and funders can see exactly what they can rely on now versus what they are helping to build.
-
-# Strategy
-
-Drive the development of health facility data in OpenStreetMap through emergency health [user stories](https://github.com/healthsites/emergency-health-data/wiki), and build the sustainable revenue and partnership base that keeps this Digital Public Good operating as permanent infrastructure rather than a grant-dependent project.
-
-# Goal — accurate, open, and sustainably maintained health facility data that lives in OpenStreetMap
-
-## Key activities
-
-- Run Human Centred Design campaigns to drive the development of the data
-- Support stakeholders in the health cluster to share health facility data to OpenStreetMap
-- Support collaboration between national health agencies and OpenStreetMap chapters
-- Connect multiple data streams to build higher quality data
-- Build a sustainable business model that funds validation, infrastructure, and governance without compromising the open data commons
+**Partner with us:** [campaigns.healthsites.io](https://campaigns.healthsites.io/) · [contact](https://healthsites.io/contact/) · [@sharehealthdata](https://twitter.com/sharehealthdata) · [chat space](https://healthsites.slack.com)
 
 ---
 
-# Partnerships — **Live and in development**
+## Status key
 
-- **[healthsites.io Common Geo-Registry (CGR)](https://github.com/healthsites/healthsites.io-CGR/wiki/healthsites.io-Common-Geo%E2%80%90Registry)** — open identifier infrastructure connecting healthsites.io facility UUIDs to national geo-registries (GeoPrism), DHIS2, and the Global Open Facility Registry. **In development.**
-- **[DRC Health Facility Data Pipeline](https://github.com/healthsites/drc-ebola-2026/wiki/DRC-Health-Facility-Data-Pipeline)** — a managed pipeline feeding responder-identified facilities into OSM within 48 hours during the DRC Ebola (BDBV2026) response, consumed live by the [BDBV Epidemic Intelligence Dashboard](https://inrb-umie.github.io/BDBV2026-Epidemic_Dashboard/). **Live deployment**, built with INRB, INSP, and the University of Oxford Pandemic Sciences programme.
-https://campaigns.healthsites.io/campaigns/drc/
-- **Mozambique Health Information Platform consortium** — healthsites.io leading Emergency Health Mapping; HOT leading field implementation in Sofala and Nampula. https://campaigns.healthsites.io/campaigns/mozambique/ **In development.**
-- **[Senegal](https://campaigns.healthsites.io/campaigns/senegal/)** — the flagship of the healthsites.io campaign methodology, covering 14 medical regions in partnership with the Senegalese Ministry of Health and Social Action, WHO, UNICEF, and OpenStreetMap Senegal. Saint-Louis completed Étape 1 in 2021 (398 facilities validated and published to OSM) and is now the template for the rest of the country. **Live.**
-- **[Tambacounda, Senegal](https://campaigns.healthsites.io/campaigns/senegal/tambacounda/)** — one of Senegal's largest and most remote regions, with a dispersed rural population and significant data gaps. €60,000 needed to launch Étape 1. **Seeking partnership / funding.**
+| Status | Meaning |
+|---|---|
+| 🟢 **Live** | In production today |
+| 🟡 **In development** | Funded and underway |
+| 🔵 **Seeking funding** | Ready to start once a partner or funder commits |
+| ⚪ **Planned** | Roadmap intent, not yet built |
 
-Partner and funder enquiries: **https://campaigns.healthsites.io/**
+We keep this distinction explicit so partners and funders can see what they can rely on now and what they are helping to build.
 
----
+## At a glance
 
-# Code / DPG framework development
-
-## Current backlog prioritization
-
-https://github.com/healthsites/healthsites/projects/13
-
-## API
-
-We will continue developing the API to make the data more accessible and useful.
-
-https://github.com/healthsites/healthsites/wiki/API
-
-## Open identifier infrastructure — **In development**
-
-The [healthsites.io Common Geo-Registry (CGR)](https://github.com/healthsites/healthsites.io-CGR/wiki/healthsites.io-Common-Geo%E2%80%90Registry) closes the identifier gap between the open OSM-based facility commons and national geo-registries. It gives every healthsites.io facility a resolvable, persistent UUID, and a governed two-way bridge to DHIS2, FHIR, and the Global Open Facility Registry, without writing Ministry of Health data directly into OSM. All inbound changes route through a human validation queue, preserving the ODbL open data licence.
-
-
-## healthsites.io mobile data collection — **Planned**
-
-'As a mobile data surveyor I would like to use an application on my phone to collect and save healthsites data to OSM so that I can help improve baseline health facility data in OSM.'
-
-https://github.com/healthsites/healthsites/issues/1347
-
-## Humanitarian Data Exchange
-
-We publish to https://data.humdata.org/organization/healthsites
+| Workstream | Item | Status |
+|---|---|---|
+| Campaigns | [Campaign support](#campaign-support) | 🟢 Live |
+| Campaigns | [Senegal](#senegal) | 🟢 Live |
+| Campaigns | [Tambacounda, Senegal](#tambacounda-senegal) | 🔵 Seeking funding |
+| Campaigns | [Mozambique](#mozambique) | 🟡 In development |
+| Emergency response | [DRC Health Facility Data Pipeline](#drc-health-facility-data-pipeline) | 🟢 Live |
+| Data infrastructure | [API](#api) | 🟢 Live |
+| Data infrastructure | [Humanitarian Data Exchange](#humanitarian-data-exchange) | 🟢 Live |
+| Data infrastructure | [Common Geo-Registry (CGR)](#common-geo-registry-cgr) | 🟡 In development |
+| Data infrastructure | [Mobile data collection](#mobile-data-collection) | ⚪ Planned |
+| Policy | [Open data policy](#open-data-policy) | 🟡 In development |
+| Sustainability | [Sustainable business model](#sustainable-business-model) | 🟡 In development |
 
 ---
 
-# Campaigns
+## Strategy
 
-## Campaign support — **Live**
+Drive the development of health facility data in OpenStreetMap through emergency health [user stories](https://github.com/healthsites/emergency-health-data/wiki). Build the revenue and partnership base that keeps this Digital Public Good running as permanent infrastructure rather than a grant-dependent project.
 
-healthsites.io is building a baseline of health facility data with OpenStreetMap through structured mapping campaigns.
+**Key activities**
 
-Every campaign, whether led by a Ministry of Health, a UN agency, or a local OSM community, runs through a single entry point:
-
-**Start or join a campaign: https://campaigns.healthsites.io/**
-
-See also: [Healthsites Emergency Health Campaign](https://github.com/healthsites/emergency-health-data/wiki/Emergency-health-mapping-campaign)
-
-## DRC Health Facility Data Pipeline — **Live**
-
-The [DRC Health Facility Data Pipeline](https://github.com/healthsites/drc-ebola-2026/wiki/DRC-Health-Facility-Data-Pipeline) is a live, operational example of healthsites.io's emergency response capability. Built with INRB, INSP, and the University of Oxford Pandemic Sciences programme for the DRC Ebola (BDBV2026) response, it takes responder-identified facility data, validates and publishes it to OpenStreetMap under ODbL within 48 hours, and feeds a real-time facility-density layer into the BDBV Epidemic Intelligence Dashboard's SEIR model.
+- Run Human Centred Design campaigns to develop the data
+- Support health cluster stakeholders to share facility data to OpenStreetMap
+- Connect national health agencies with OpenStreetMap chapters
+- Combine multiple data streams into higher-quality data
+- Fund validation, infrastructure and governance without compromising the open data commons
 
 ---
 
-# Policy
+## 1. Campaigns
 
-## Open data policy development
+### Campaign support
+🟢 **Live**
 
-### Vision statement
+Structured mapping campaigns build a baseline of health facility data in OpenStreetMap. Every campaign, whether led by a Ministry of Health, a UN agency or a local OSM community, starts from one entry point.
 
-The global ecosystem for health site data is heavily siloed and lacking in openness. This means that when international funders need to respond to health crises, or when they are trying to improve the healthcare sector in normal times, expensive workarounds are needed to understand physical health infrastructure in a country.
+- **Start or join a campaign:** [campaigns.healthsites.io](https://campaigns.healthsites.io/)
+- **Method:** [Emergency Health Campaign](https://github.com/healthsites/emergency-health-data/wiki/Emergency-health-mapping-campaign)
 
-The creation of an open data policy for baseline health site data, for ministries of health to govern the publication of data, could make healthcare initiatives in LMICs more impactful for local populations, and less expensive for international funders. The initial policy is being drafted, contextualised, and tested in Senegal with the healthsites.io team active there, then generalised for global scalability.
+### Senegal
+🟢 **Live**
 
-[Concept note](https://docs.google.com/document/d/1dMDFtBo6rWPPaODhy3jfq-DlXYhrAQXx3Lv8qfA6xAg/edit?usp=sharing)
+The flagship of the campaign method, covering 14 medical regions.
 
-[Add a custom footer](https://github.com/healthsites/healthsites/wiki/_new?wiki%5Bname%5D=_Footer)
+- **Partners:** Ministry of Health and Social Action, WHO, UNICEF, OpenStreetMap Senegal
+- **Result:** Saint-Louis completed Étape 1 in 2021, with 398 facilities validated and published to OSM. It is now the template for the rest of the country.
+- **Link:** [campaigns.healthsites.io/campaigns/senegal](https://campaigns.healthsites.io/campaigns/senegal/)
+
+### Tambacounda, Senegal
+🔵 **Seeking funding**
+
+One of Senegal's largest and most remote regions, with a dispersed rural population and significant data gaps.
+
+- **Need:** €60,000 to launch Étape 1
+- **Link:** [campaigns.healthsites.io/campaigns/senegal/tambacounda](https://campaigns.healthsites.io/campaigns/senegal/tambacounda/)
+
+### Mozambique
+🟡 **In development**
+
+Part of the Mozambique Health Information Platform consortium.
+
+- **Roles:** healthsites.io leads Emergency Health Mapping; HOT leads field implementation in Sofala and Nampula
+- **Link:** [campaigns.healthsites.io/campaigns/mozambique](https://campaigns.healthsites.io/campaigns/mozambique/)
+
+---
+
+## 2. Emergency response
+
+### DRC Health Facility Data Pipeline
+🟢 **Live**
+
+A managed pipeline for the DRC Ebola (BDBV2026) response. It takes responder-identified facilities, validates them and publishes them to OpenStreetMap under ODbL within 48 hours. The data feeds a real-time facility-density layer into the SEIR model of the [BDBV Epidemic Intelligence Dashboard](https://inrb-umie.github.io/BDBV2026-Epidemic_Dashboard/).
+
+- **Partners:** INRB, INSP, University of Oxford Pandemic Sciences programme
+- **Links:** [Pipeline documentation](https://github.com/healthsites/drc-ebola-2026/wiki/DRC-Health-Facility-Data-Pipeline) · [Campaign page](https://campaigns.healthsites.io/campaigns/drc/)
+
+---
+
+## 3. Data infrastructure
+
+### API
+🟢 **Live**
+
+We continue to develop the API to make the data more accessible and useful.
+
+- **Documentation:** [API](https://github.com/healthsites/healthsites/wiki/API)
+
+### Humanitarian Data Exchange
+🟢 **Live**
+
+We publish regularly to [HDX](https://data.humdata.org/organization/healthsites).
+
+### Common Geo-Registry (CGR)
+🟡 **In development**
+
+Open identifier infrastructure that closes the gap between the OSM-based facility commons and national geo-registries.
+
+- Gives every healthsites.io facility a resolvable, persistent UUID
+- Provides a governed two-way bridge to national geo-registries (GeoPrism), DHIS2, FHIR and the Global Open Facility Registry
+- Never writes Ministry of Health data directly into OSM: all inbound changes go through a human validation queue, preserving the ODbL licence
+- **Documentation:** [healthsites.io Common Geo-Registry](https://github.com/healthsites/healthsites.io-CGR/wiki/healthsites.io-Common-Geo%E2%80%90Registry)
+
+### Mobile data collection
+⚪ **Planned**
+
+> As a mobile data surveyor, I would like to use an application on my phone to collect and save healthsites data to OSM, so that I can help improve baseline health facility data in OSM.
+
+- **Issue:** [#1347](https://github.com/healthsites/healthsites/issues/1347)
+
+### Backlog
+Current development priorities: [project board](https://github.com/healthsites/healthsites/projects/13)
+
+---
+
+## 4. Policy
+
+### Open data policy
+🟡 **In development**
+
+The global ecosystem for health facility data is siloed and closed. When funders respond to a health crisis, or work to improve a health sector in normal times, they need expensive workarounds just to understand a country's physical health infrastructure.
+
+An open data policy that lets ministries of health govern the publication of baseline facility data would make health initiatives in LMICs more effective for local populations and less expensive for funders. The policy is being drafted and tested in Senegal, then generalised for global use.
+
+- **Read more:** [Concept note](https://docs.google.com/document/d/1dMDFtBo6rWPPaODhy3jfq-DlXYhrAQXx3Lv8qfA6xAg/edit?usp=sharing)
+
+---
+
+## 5. Sustainability
+
+### Sustainable business model
+🟡 **In development**
+
+A revenue and partnership base that funds validation, infrastructure and governance, so healthsites.io operates as permanent infrastructure. The data itself stays open under ODbL.
+
+<!-- Add current offers here, e.g. API subscription tiers, campaign partnerships, managed pipelines. -->
+
+---
+
+## Get involved
+
+To partner with us, fund a campaign or help shape this roadmap: **[campaigns.healthsites.io](https://campaigns.healthsites.io/)** or [contact us](https://healthsites.io/contact/).

@@ -12,6 +12,7 @@ healthsites.io builds accurate, open and sustainably maintained health facility 
 |---|---|
 | 🟢 **Live** | In production today |
 | 🟡 **In development** | Funded and underway |
+| 🟠 **Awaiting decision** | Proposal submitted, waiting for a funding decision |
 | 🔵 **Seeking funding** | Ready to start once a partner or funder commits |
 | ⚪ **Planned** | Roadmap intent, not yet built |
 
@@ -24,11 +25,11 @@ We keep this distinction explicit so partners and funders can see what they can 
 | Campaigns | [Campaign support](#campaign-support) | 🟢 Live |
 | Campaigns | [Senegal](#senegal) | 🟢 Live |
 | Campaigns | [Tambacounda, Senegal](#tambacounda-senegal) | 🔵 Seeking funding |
-| Campaigns | [Mozambique](#mozambique) | 🟡 In development |
+| Campaigns | [Mozambique](#mozambique) | 🟠 Awaiting decision |
 | Emergency response | [DRC Health Facility Data Pipeline](#drc-health-facility-data-pipeline) | 🟢 Live |
 | Data infrastructure | [API](#api) | 🟢 Live |
 | Data infrastructure | [Humanitarian Data Exchange](#humanitarian-data-exchange) | 🟢 Live |
-| Data infrastructure | [Common Geo-Registry (CGR)](#common-geo-registry-cgr) | 🟡 In development |
+| Data infrastructure | [Common Geo-Registry (CGR)](#common-geo-registry-cgr) | 🟠 Awaiting decision |
 | Data infrastructure | [Mobile data collection](#mobile-data-collection) | ⚪ Planned |
 | Policy | [Open data policy](#open-data-policy) | 🟡 In development |
 | Sustainability | [Sustainable business model](#sustainable-business-model) | 🟡 In development |
@@ -77,9 +78,9 @@ One of Senegal's largest and most remote regions, with a dispersed rural populat
 - **Link:** [campaigns.healthsites.io/campaigns/senegal/tambacounda](https://campaigns.healthsites.io/campaigns/senegal/tambacounda/)
 
 ### Mozambique
-🟡 **In development**
+🟠 **Awaiting decision**
 
-Part of the Mozambique Health Information Platform consortium.
+Part of the Mozambique Health Information Platform consortium. The proposal has been submitted and we are waiting for a funding decision.
 
 - **Roles:** healthsites.io leads Emergency Health Mapping; HOT leads field implementation in Sofala and Nampula
 - **Link:** [campaigns.healthsites.io/campaigns/mozambique](https://campaigns.healthsites.io/campaigns/mozambique/)
@@ -113,9 +114,9 @@ We continue to develop the API to make the data more accessible and useful.
 We publish regularly to [HDX](https://data.humdata.org/organization/healthsites).
 
 ### Common Geo-Registry (CGR)
-🟡 **In development**
+🟠 **Awaiting decision**
 
-Open identifier infrastructure that closes the gap between the OSM-based facility commons and national geo-registries.
+Open identifier infrastructure that closes the gap between the OSM-based facility commons and national geo-registries. The proposal has been submitted and we are waiting for a funding decision.
 
 - Gives every healthsites.io facility a resolvable, persistent UUID
 - Provides a governed two-way bridge to national geo-registries (GeoPrism), DHIS2, FHIR and the Global Open Facility Registry

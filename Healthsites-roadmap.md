@@ -2,7 +2,7 @@
 
 healthsites.io builds accurate, open and sustainably maintained health facility data in OpenStreetMap. It is a member of the [Digital Public Goods Alliance](https://digitalpublicgoods.net/) and recognised as a UN Digital Public Good.
 
-**Partner with us:** [campaigns.healthsites.io](https://campaigns.healthsites.io/) · [contact](https://healthsites.io/contact/) · [@sharehealthdata](https://twitter.com/sharehealthdata) · [chat space](https://healthsites.slack.com)
+**Partner with us:** [campaigns.healthsites.io](https://campaigns.healthsites.io/) · [contact](https://healthsites.io/contact) · [@sharehealthdata](https://twitter.com/sharehealthdata) · [chat space](https://healthsites.slack.com)
 
 ---
 
@@ -161,4 +161,4 @@ A revenue and partnership base that funds validation, infrastructure and governa
 
 ## Get involved
 
-To partner with us, fund a campaign or help shape this roadmap: **[campaigns.healthsites.io](https://campaigns.healthsites.io/)** or [contact us](https://healthsites.io/contact/).
+To partner with us, fund a campaign or help shape this roadmap: **[campaigns.healthsites.io](https://campaigns.healthsites.io/)** or [contact us](https://healthsites.io/contact).

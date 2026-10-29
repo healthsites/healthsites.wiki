@@ -1,52 +1,75 @@
 # Privacy policy
 
-OPEN HEALTHSITE CONSULTING is a sole proprietorship overseeing the management of the healthsites.io Digital Public Good. Registered in the Netherlands under company number 90806891, it is dedicated to ensuring the accessibility and accuracy of global health facility data.
+**Version 2.0, 29 October 2026**
 
-healthsites.io collect no more data about you than most other websites. This policy describes our approach to your personal data. 
+This policy explains how we handle personal data when you use healthsites.io, including the website and the API. It follows the EU General Data Protection Regulation (GDPR).
 
-As a general rule, we use information we have collected about you for the purposes you supplied it — for example if you would like to amend a healthsites contact number, then we will use your social media account to give you access to edit healthsites.io using Oauth. We use information we have collected to help us understand how healthsites.io is used in order to improve it or to design new services we might offer.
+## 1. Who is responsible
 
-healthsites.io edits are published, and except in very limited circumstances, will be a permanent part of this site. If you decide to edit a healthsite you must keep this in mind.
+**Open Healthsite Consulting** is the data controller. It is a sole proprietorship registered in the Netherlands (KvK 90806891), which manages the healthsites.io Digital Public Good.
 
-Under the Data Protection Act, you may at any time request a copy of the information we hold on you (for which we may charge a small fee to offset our administration costs) by writing to us (see above).
+Contact: [healthsites.io/contact](https://healthsites.io/contact) or sharehealthdata@healthsites.io.
 
-This privacy policy will be reviewed, and may be revised, from time to time. You may wish to revisit it regularly.
+## 2. What we collect and why
 
-# Public data and publishing
-Browsing this site doesn’t reveal your identity publicly, though see Private Logging later in this document for more information.
+| Data | Why we use it | Legal basis (GDPR) |
+|---|---|---|
+| OpenStreetMap username, when you sign in | To let you sign in, edit facilities and generate an API key | Contract (Art. 6(1)(b)) |
+| API subscribers: name, email, organisation | To issue keys, manage your subscription and contact you about the service | Contract (Art. 6(1)(b)) |
+| API usage logs: API key, IP address, time, endpoint | To enforce limits, keep the service secure, prevent abuse and bill paid use | Legitimate interest (Art. 6(1)(f)) and contract |
+| Website logs and analytics: IP address, browser, pages visited | To keep the site working and understand how it is used | Legitimate interest (Art. 6(1)(f)) |
+| Invoices and payment records (paid subscribers) | To meet tax and accounting obligations | Legal obligation (Art. 6(1)(c)) |
+| Messages you send us | To answer you | Legitimate interest (Art. 6(1)(f)) |
 
-# Author identification
-When editing a healthsite, a social media account will be required and will be published and associated to any edit you make on the site.
-Page edits, comments, trackbacks, and pingbacks and other activity on healthsites.io may be identified by your IP address. These numbers could potentially be traceable to identifying information about you, whether it is your home ISP or the University or Work account where the IP address is registered. Your IP address could potentially be used in conjunction with other data to identify you.
+We do not sell personal data. We do not use it for advertising.
 
-If you are concerned about attempts to match your IP address to your identity, you may wish to use an anonymous browsing service or attempt some means to obfuscate your real IP address.
+## 3. Edits are public
 
-If so, you might like to try Tor, an anonymous browsing service. Please see Tor for more details.
+Facility edits are published with your OpenStreetMap username and stay part of the public record, in line with OpenStreetMap practice. Please do not add personal data about private individuals to facility records.
 
-# Cookies
-healthsites.io makes use of cookies. This is often as a convenience for you to enable certain site features. You may wish to clear these cookies and the browser cache if you wish to refrain from revealing any identifying information, especially if you are using a public or shared computer. You may also wish to disable your browser from accepting cookies.
+## 4. How long we keep it
 
-# Private logging
-Any time you visit a page on the internet, you send quite a bit of information to the server. The webservers that host this site maintain access logs with the information that you send. This information is used to provide site statistics and to get an idea of popular pages and what sites link here. We do not intend to use these logs to identify legitimate users.
+- API usage logs and website logs: up to 12 months
+- Subscriber contact details: while your subscription is active, and up to 2 years after it ends
+- Invoices and payment records: 7 years, as required by Dutch tax law
 
-The data logged may be used by us to solve technical problems with the site and, in cases of abuse of this site, to investigate the abuse.
+## 5. Who we share it with
 
-We also use web analytics services to get a general idea of the kinds of traffic our websites get in order to provide better services and to set benchmarks for how we are doing in meeting healthsites.io goals.
+We share personal data only with service providers that help us run healthsites.io:
 
-Again, if you are concerned about attempts to match your IP address to your identity, you may wish to use an anonymous browsing service or attempt some means to obfuscate your real IP address.
+- Hetzner (hosting, Germany)
+- Cloudflare (content delivery and security)
+- Google (Workspace email, Analytics and reCAPTCHA)
+- the OpenStreetMap Foundation (sign-in and map tiles)
+- developers we contract for maintenance work, who may access our systems while doing that work
 
-# Data release policy
-Our policy is only to release the data we collect in the following circumstances:
+They act on our instructions under data processing agreements where required.
 
-As required by law, such as in response to a valid request from law enforcement.
-To designated third parties to resolve or investigate abuse complaints.
-When the information is related to spiders or bots, usually when investigating technical issues.
-For abusive users, we may release information to assist in attempting to block the abusive user or to complain to that user’s Internet Service Provider.
-If necessary to defend legal claims against us by third parties.
-When we deem it necessary to protect the property or rights of the user community, or this website.
-No selling of information
-We will not sell information collected via this site, such as your social media account name, or healthsite information to third parties.
+Some providers may process data outside the European Economic Area. Where they do, we rely on safeguards such as the EU Standard Contractual Clauses or an EU adequacy decision.
 
-# Information security
-We make no guarantee that the information that you provide us will be secure.
+We may also disclose data when the law requires it, or to investigate abuse or defend legal claims.
 
+## 6. Your rights
+
+You can ask us to:
+
+- give you a copy of your personal data
+- correct or delete it
+- limit or object to how we use it
+- send it to you or another organisation in a portable format
+
+Requests are free. We will reply within one month. Contact us using the details in section 1.
+
+You can also complain to the Dutch Data Protection Authority, the [Autoriteit Persoonsgegevens](https://autoriteitpersoonsgegevens.nl).
+
+## 7. Cookies
+
+The website uses cookies needed to sign in and run the site, and analytics to understand use. You can clear or block cookies in your browser.
+
+## 8. Security
+
+We take reasonable technical and organisational measures to protect personal data. No online service is completely secure.
+
+## 9. Changes
+
+We may update this policy. The version date at the top shows the latest change.

@@ -24,3 +24,9 @@
 
 
 
+
+[API terms](https://github.com/healthsites/healthsites/wiki/API-terms)
+
+[Terms of use](https://github.com/healthsites/healthsites/wiki/Healthsites---terms-of-use)
+
+[Privacy policy](https://github.com/healthsites/healthsites/wiki/healthsites---privacy-policy)

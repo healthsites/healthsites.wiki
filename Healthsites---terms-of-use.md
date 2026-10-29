@@ -1,67 +1,73 @@
-## These are the general terms and conditions on which we supply all our services. If you use our services, you agree to abide by these terms.
+# Terms of use
 
-At healthsites.io we supply a lot of different services. Some of them will have specific terms tailored for them. If that is the case, healthsites.io contract with you for that service will be on these terms, supplemented by any terms specific to the service. In the case of any conflict, service specific terms will take precedence.
-We process personal data in accordance with our [privacy policy](https://github.com/healthsites/healthsites/wiki/healthsites---privacy-policy). As part of this agreement you consent to our doing so. You should read the policy carefully, especially if you have any concerns about your privacy.
-Warning: unless we have agreed a particular level of service with you, we make absolutely no promises about the quality or existence of any of our services . Please read the sections below and our general exclusion of liability.
-All use of our web services are subject to our terms for web users. There are further terms if you have signed up for an account with one of our services and, if you have agreed to pay us for a service, please see the additional terms for paid-for services. At the end are some general terms and definitions.
-If you believe there may be illegal content hosted on our web services please let us know at sharehealthdata@healthsites.io
-# Terms for use of our web services
-Web services include our API's as well as any of our websites.
-## Disclaimer
-While we are proud of the services we provide to the world for free and try to make them reliable and useful, we make no promises about them. All web services are certain to fail some of the time. We adapt and change our services from time to time, so you may find that something that worked for you may cease to work. We may also stop supplying any service, temporarily or permanently or block access to our services to anyone for any reason.
-If you need some guarantee of a particular service level, then please do not hesitate to contact us to discuss whether we could offer you a commercial version of any of our services (assuming one is not already available).
+**Version 2.0, 29 October 2026**
 
-## What you agree
-You agree not to use our websites to do any of the following:
-Anything which is illegal either where you are in the world, or where we are.
-Cause nuisance to other users of our services.
-Interfere with the normal running of our services.
-Try to access our systems in a way other than those advertised by us and, in particular, to use a web crawler that does not respect the robots exclusion policy.
+These terms apply to everyone who uses healthsites.io, including the website and the API. By using healthsites.io, you agree to them.
 
-## Accounts
-Some of our services require you to create an account in order to make certain kinds of, or any, use of the service. All our accounts are subject to the following rules.
-* You must be at least 13 years old and a human being.
-* If asked for any personal details, you must answer truthfully (see our privacy policy for what we do with those details). 
-* You are responsible for the security of your accounts and making sure that any contact details in the account are kept up to date. If we need to contact you but are unable to do so, for example because your e-mail address is no longer valid, then any consequences of that failure will be your responsibility.
-* You must not let anyone else use your account. If pressure is applied to you to do so — for example if an employer demands your username and password — please inform them that their attempt to subvert your agreement with us will mean that they have no permission to use any of our services. We may take action, including criminal prosecution, if they use our services using an account they have obtained in this way.
-* You must let us know of any unauthorised use of your account as soon as you are able to after becoming aware of it.
-* Unless an account is associated with a paid-for service, we may suspend or terminate it at any time. Equally, you may close your account at any time
-# Registered healthsite.io users
-By registering as a user on healthsites.io, you are acknowledging your connection to us. 
+Some services have their own terms, such as the [API terms](https://github.com/healthsites/healthsites/wiki/API-terms). Where they differ from these terms, the service terms apply.
 
-# Content and intellectual property
-## What we do with your content
-If you contribute content to healthsites.io, for example by editing a healthsite, then as a general rule you agree to licence that content to us under our license terms
-https://github.com/healthsites/healthsites/wiki/healthsites.io-license 
+## 1. Who we are
 
-# Our content
-Unless otherwise stated all our services are offered under open content or data licences and you should refer to the provisions of the licence in question to find out what you are allowed to do. 
-Ownership does not change
-As a general rule, this agreement will not change the ownership of any intellectual property belonging to either party. Where your content is used by us or vice versa both you and we would do so under a licence (see above).
-# Liability
-## Indemnities — where you may owe us
-If you breach any of your obligations under this agreement and, as a result, cause us to be sued by anyone else, you will have to compensate us for any loss we have suffered as a result, which includes any costs, such as paying lawyers, or for our own time, we incur defending a claim as well as any damages awarded.
-If your breach causes you to be sued by someone else, you will not sue us for any loss you suffer as a result.
-## Exclusion — what we do not owe you
-We limit our liability in several different ways — all of which we believe to be fair. In case any one of them is found to be unenforceable by a court, each of the following limitations of liability is separate and our liability to you is limited by all of them.
-All exclusions of liability are only in so far as we are allowed to do so by whatever law applies to the situation. For example, the law of England and Wales prevents us from excluding our liability for any personal injury or death caused by our negligence. We do not exclude such liability.
-We will not be liable for any damage that was not reasonably foreseeable at the time we made this agreement.
-Any liability to you is limited by the amount you have paid us for a service, where:
-Our liability is zero for a free service.
-Where you make periodic payments, our liability is limited to the value of the last payment you paid us.
-We are not liable for any loss which is indirect or consequential. That includes any loss of business or profit.
-We exclude, in so far as we are allowed, any warranties that would be implied by law.
-# General conditions
-## This agreement
-We may update these terms and conditions at any time. Any changes will be binding on you from the moment we announce them.
-This agreement is made under the laws of England and Wales.
-Boilerplate
-These final “boilerplate” terms of should go without saying, but we are saying them anyway just to be clear.
-If any part of this agreement is ineffective (for example because it is unlawful) then the rest of the agreement should be read without it.
-This agreement is between you and us and is not intended to give anyone else any rights.
-We may sometimes fail to enforce our rights under this agreement (for example because we decide not to, or we did not realise you were in breach of contract). Just because we have not enforced any of our rights, does not stop us from doing so in the future.
-Neither party is liable for anything which is beyond their reasonable control.
-If for some reason beyond healthsites.io reasonable control, we are unable to or it would not be commercially viable for us to, continue to supply any of our services, we may cease to supply that service, ending any agreement between us for its supply. If we do so, we will return to you a fair proportion of any sum you have paid us in advance for the supply of that service, taking into account the service we have already supplied to you.
+healthsites.io is managed by **Open Healthsite Consulting**, a sole proprietorship registered in the Netherlands (KvK 90806891) ("we", "us").
 
+We process personal data under our [privacy policy](https://github.com/healthsites/healthsites/wiki/healthsites---privacy-policy).
 
+## 2. The data
 
+Unless stated otherwise, healthsites.io data is published under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/). See our [licence page](https://github.com/healthsites/healthsites/wiki/healthsites.io-license). These terms do not change ownership of anyone's intellectual property.
+
+If you contribute content, for example by editing a facility, you license it under the same terms.
+
+## 3. What you agree
+
+You will not use healthsites.io to:
+
+- do anything illegal where you are or in the Netherlands
+- target or harm health facilities, health workers or patients
+- interfere with the service or bypass its limits
+- access our systems other than through the website and API, or use crawlers that ignore our robots rules
+
+## 4. Accounts
+
+- You must be at least 16 years old.
+- Keep your account and API key secure, and do not let others use them.
+- Tell us promptly about any unauthorised use.
+- We may suspend or close free accounts at any time. You can close your account at any time.
+
+## 5. No guarantees
+
+healthsites.io is a community-maintained resource. The data and services are provided **"as is"**. They may be incomplete, out of date, wrong or unavailable. We may change, suspend or stop any service. Unless we have agreed a service level with you in writing, we make no promises about quality, availability or fitness for any purpose.
+
+Do not rely on healthsites.io as the only source for decisions where a mistake could cause harm.
+
+## 6. Limitation of liability
+
+To the fullest extent permitted by law:
+
+1. We are not liable for any loss or damage arising from use of a free service.
+2. For paid services, our total liability is limited to the fees you paid us in the 12 months before the event that caused the claim.
+3. We are never liable for indirect or consequential loss, including loss of profit, revenue, business or data.
+4. We are not liable for content contributed by third parties, including OpenStreetMap contributors.
+
+Nothing in these terms limits liability that cannot be limited under Dutch law, such as liability for intent or deliberate recklessness.
+
+## 7. Your responsibility to us
+
+If you breach these terms and this leads to a claim against us, you will compensate us for the resulting losses and reasonable costs, including legal costs.
+
+## 8. Reporting content
+
+If you believe content on healthsites.io is illegal, infringes rights or puts people at risk, contact us at sharehealthdata@healthsites.io.
+
+## 9. General
+
+- We may update these terms. The version date at the top shows the latest change. We will give notice of significant changes to registered API subscribers by email.
+- If any part of these terms is invalid, the rest still applies.
+- Not enforcing a right does not mean we give it up.
+- Neither party is liable for events outside its reasonable control.
+- These terms are governed by Dutch law. Disputes will be handled by the competent court in Amsterdam.
+
+## 10. Contact
+
+Open Healthsite Consulting, Amsterdam, Netherlands
+[healthsites.io/contact](https://healthsites.io/contact) or sharehealthdata@healthsites.io

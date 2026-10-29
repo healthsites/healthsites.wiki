@@ -31,7 +31,8 @@ Fees, limits and payment terms for paid use are set out in your subscription con
 ## 5. Attribution and share-alike
 
 - Show this attribution wherever the data is displayed, including maps, search results, reports and AI-generated answers:
-  > Health facility data © healthsites.io and OpenStreetMap contributors, ODbL
+  > Health facility data: healthsites.io / © OpenStreetMap contributors (ODbL)
+- See [ATTRIBUTION.md](https://github.com/healthsites/healthsites/blob/develop/ATTRIBUTION.md) for the full requirements.
 - If you publish a database derived from healthsites.io data, it must also be shared under the ODbL.
 
 ## 6. Acceptable use

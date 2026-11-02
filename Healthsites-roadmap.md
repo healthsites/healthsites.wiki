@@ -26,7 +26,7 @@ We keep this distinction explicit so partners and funders can see what they can 
 | Campaigns | [Senegal](#senegal) | 🟢 Live |
 | Campaigns | [Tambacounda, Senegal](#tambacounda-senegal) | 🔵 Seeking funding |
 | Campaigns | [Mozambique](#mozambique) | 🟠 Awaiting decision |
-| Emergency response | [DRC Health Facility Data Pipeline](#drc-health-facility-data-pipeline) | 🟢 Live |
+| Emergency response | [DRC Health Facility Data Pipeline](#drc-health-facility-data-pipeline) | ⚪ Planned |
 | Data infrastructure | [API](#api) | 🟢 Live |
 | Data infrastructure | [Humanitarian Data Exchange](#humanitarian-data-exchange) | 🟢 Live |
 | Data infrastructure | [Common Geo-Registry (CGR)](#common-geo-registry-cgr) | 🟠 Awaiting decision |

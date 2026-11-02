@@ -29,7 +29,7 @@ We keep this distinction explicit so partners and funders can see what they can 
 | Emergency response | [DRC Health Facility Data Pipeline](#drc-health-facility-data-pipeline) | ⚪ Planned |
 | Data infrastructure | [API](#api) | 🟢 Live |
 | Data infrastructure | [Humanitarian Data Exchange](#humanitarian-data-exchange) | 🟢 Live |
-| Data infrastructure | [Common Geo-Registry (CGR)](#common-geo-registry-cgr) | 🟠 Awaiting decision |
+| Data infrastructure | [Common Geo-Registry (CGR)](#common-geo-registry-cgr) | ⚪ Planned |
 | Data infrastructure | [Mobile data collection](#mobile-data-collection) | ⚪ Planned |
 | Policy | [Open data policy](#open-data-policy) | 🟡 In development |
 | Sustainability | [Sustainable business model](#sustainable-business-model) | 🟡 In development |

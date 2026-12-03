@@ -23,8 +23,8 @@ The API is for organisations and for people using it in the course of their work
 
 | Option | Includes |
 |---|---|
-| **Free** | Up to 50 calls per day |
-| **Paid** | More than 50 calls per day, including bulk downloads |
+| **Free** | Up to 10 calls per day |
+| **Paid** | More than 10 calls per day, including bulk downloads |
 
 Fees, limits and payment terms for paid use are set out in your subscription confirmation.
 

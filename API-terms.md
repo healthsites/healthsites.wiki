@@ -1,6 +1,6 @@
 # healthsites.io API terms
 
-**Version 1.0, 29 October 2026**
+**Version 1.1, 11 December 2026. Takes effect on 11 January 2027.**
 
 These terms apply to everyone who uses the healthsites.io API. By requesting or using an API key, you agree to them. They add to our general [terms of use](https://github.com/healthsites/healthsites/wiki/Healthsites---terms-of-use). Where the two differ, these API terms apply.
 
@@ -10,9 +10,11 @@ The API is provided by **Open Healthsite Consulting**, a sole proprietorship reg
 
 healthsites.io was launched in 2016 with support from the International Committee of the Red Cross (ICRC). Its purpose is to support humanitarian and public health use of health facility data.
 
-## 2. Professional use only
+## 2. Who can use the API
 
-The API is for organisations and for people using it in the course of their work, research or business. By using it, you confirm that you are not using it as a consumer.
+The free tier is open to anyone, including students and individuals, within the limits in section 4. Paid access is only available to organisations, and to individuals using the API in their trade or profession. Paid access is not offered for private or household use.
+
+Higher limits and bulk access for student projects are arranged through the student's university.
 
 ## 3. The data and the service
 
@@ -48,9 +50,11 @@ You must not use the API or its data to:
 - mislead people about the source, completeness or accuracy of the data
 - overload, disrupt or bypass the limits of the service
 
+Our [data responsibility policy](https://github.com/healthsites/healthsites/wiki/Data-responsibility-policy) sets out the uses we do not provide services for and how we review requests.
+
 ## 7. Data availability
 
-Coverage and completeness vary by country. We may withhold or remove data for a country or area where publishing it could put people or facilities at risk. This applies to all users.
+Coverage and completeness vary by country. We may withhold or remove data for a country or area where publishing it could put people or facilities at risk. This applies to all users. Section 6 of our [data responsibility policy](https://github.com/healthsites/healthsites/wiki/Data-responsibility-policy) explains how we decide.
 
 ## 8. AI and machine learning
 
@@ -59,7 +63,7 @@ Coverage and completeness vary by country. We may withhold or remove data for a 
 
 ## 9. No guarantees
 
-- The data is created by a community of volunteers and partners. It is provided **"as is"**. It may be incomplete, out of date or wrong.
+- The data is created by OpenStreetMap contributors, data stewards and partners. It is provided **"as is"**. It may be incomplete, out of date or wrong.
 - We do not guarantee that the API will be available, uninterrupted, error-free or suitable for your purpose, unless we have agreed a service level with you in writing.
 - Do not rely on the data as the only source for decisions where a mistake could cause harm. Verify locations before using them for emergency, clinical or safety purposes. You are responsible for how you use the data.
 
@@ -86,7 +90,7 @@ You will compensate us for any claims, losses and reasonable costs (including le
 
 ## 13. Suspension and termination
 
-We may limit, suspend or end your access at any time if you breach these terms, put people at risk, exceed your limits or do not pay. Where possible, we will tell you first. We may also change or stop the API service, with reasonable notice where we can. If we stop a paid service, we will refund any fees paid in advance for the period not provided.
+We may limit, suspend or end your access at any time if you breach these terms or our data responsibility policy, put people at risk, exceed your limits or do not pay. Where possible, we will tell you first. We may also change or stop the API service, with reasonable notice where we can. If we stop a paid service, we will refund any fees paid in advance for the period not provided.
 
 You can end your subscription at any time by contacting us.
 
@@ -110,3 +114,8 @@ These terms are governed by Dutch law. Disputes will be handled by the competent
 
 Open Healthsite Consulting, Amsterdam, Netherlands
 [healthsites.io/contact](https://healthsites.io/contact) or sharehealthdata@healthsites.io
+
+## Version history
+
+- **1.1, 11 December 2026:** who can use the API (section 2); links to the data responsibility policy (sections 6, 7 and 13); wording on who creates the data (section 9).
+- **1.0, 29 October 2026:** first version.

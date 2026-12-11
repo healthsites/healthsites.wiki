@@ -30,3 +30,5 @@
 [Terms of use](https://github.com/healthsites/healthsites/wiki/Healthsites---terms-of-use)
 
 [Privacy policy](https://github.com/healthsites/healthsites/wiki/healthsites---privacy-policy)
+
+[Data responsibility policy](https://github.com/healthsites/healthsites/wiki/Data-responsibility-policy)

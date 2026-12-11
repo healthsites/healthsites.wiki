@@ -1,6 +1,6 @@
 # HEALTHSITES API DOCUMENTATION
 
-Use of the API is subject to the [API terms](https://github.com/healthsites/healthsites/wiki/API-terms) and our [privacy policy](https://github.com/healthsites/healthsites/wiki/healthsites---privacy-policy).
+Use of the API is subject to the [API terms](https://github.com/healthsites/healthsites/wiki/API-terms), our [privacy policy](https://github.com/healthsites/healthsites/wiki/healthsites---privacy-policy) and our [data responsibility policy](https://github.com/healthsites/healthsites/wiki/Data-responsibility-policy).
 
 Step 1 - Establish an OpenStreetMap account:
 https://www.openstreetmap.org/user/new
